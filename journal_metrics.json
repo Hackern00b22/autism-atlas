@@ -1351,11 +1351,11 @@
  },
  "pcn reports : psychiatry and clinical neurosciences": {
   "name": "PCN reports : psychiatry and clinical neurosciences",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "the australian and new zealand journal of psychiatry": {
   "name": "The Australian and New Zealand journal of psychiatry",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "zeitschrift fur kinder- und jugendpsychiatrie und psychotherapie": {
   "name": "Zeitschrift fur Kinder- und Jugendpsychiatrie und Psychotherapie",
@@ -1429,7 +1429,7 @@
  },
  "hgg advances": {
   "name": "HGG advances",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "international medical case reports journal": {
   "name": "International medical case reports journal",
@@ -1463,11 +1463,11 @@
  },
  "the american journal of occupational therapy : official publication of the american occupational therapy association": {
   "name": "The American journal of occupational therapy : official publication of the American Occupational Therapy Association",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "zhonghua yi xue yi chuan xue za zhi = zhonghua yixue yichuanxue zazhi = chinese journal of medical genetics": {
   "name": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "balkan journal of medical genetics : bjmg": {
   "name": "Balkan journal of medical genetics : BJMG",
@@ -1541,7 +1541,7 @@
  },
  "proceedings of the national academy of sciences of the united states of america": {
   "name": "Proceedings of the National Academy of Sciences of the United States of America",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "american journal of medical genetics. part a": {
   "name": "American journal of medical genetics. Part A",
@@ -1695,11 +1695,11 @@
  },
  "canadian journal of psychiatry. revue canadienne de psychiatrie": {
   "name": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "child psychiatry and human development": {
   "name": "Child psychiatry and human development",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "journal of psychopharmacology (oxford, england)": {
   "name": "Journal of psychopharmacology (Oxford, England)",
@@ -1713,7 +1713,7 @@
  },
  "journal of the formosan medical association = taiwan yi zhi": {
   "name": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "sleep": {
   "name": "Sleep",
@@ -1737,7 +1737,7 @@
  },
  "the journal of neuroscience : the official journal of the society for neuroscience": {
   "name": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "the journal of pediatrics": {
   "name": "The Journal of pediatrics",
@@ -1781,11 +1781,11 @@
  },
  "pharmacology": {
   "name": "Pharmacology",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "plastic and reconstructive surgery": {
   "name": "Plastic and reconstructive surgery",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "probiotics and antimicrobial proteins": {
   "name": "Probiotics and antimicrobial proteins",
@@ -1799,7 +1799,7 @@
  },
  "psychiatry": {
   "name": "Psychiatry",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
  },
  "the neuroscientist : a review journal bringing neurobiology, neurology and psychiatry": {
   "name": "The Neuroscientist : a review journal bringing neurobiology, neurology and psychiatry",
@@ -1820,5 +1820,105 @@
   "worksCount": 6053,
   "hIndex": 107,
   "citedness2y": 3.5
+ },
+ "acta psychologica": {
+  "name": "Acta psychologica",
+  "fetched": "2026-12-01",
+  "openalexId": "S180067919",
+  "openalexName": "Acta Psychologica",
+  "type": "journal",
+  "worksCount": 10785,
+  "hIndex": 201,
+  "citedness2y": 8.07
+ },
+ "advanced science (weinheim, baden-wurttemberg, germany)": {
+  "name": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+  "fetched": "2026-12-01",
+  "openalexId": "S2737737698",
+  "openalexName": "Advanced Science",
+  "type": "journal",
+  "worksCount": 23121,
+  "hIndex": 297,
+  "citedness2y": 13.55
+ },
+ "bmc medical genomics": {
+  "name": "BMC medical genomics",
+  "fetched": "2026-12-01",
+  "openalexId": "S119250532",
+  "openalexName": "BMC Medical Genomics",
+  "type": "journal",
+  "worksCount": 2996,
+  "hIndex": 111,
+  "citedness2y": 3.2
+ },
+ "catheterization and cardiovascular interventions : official journal of the society for cardiac angiography & interventions": {
+  "name": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+  "fetched": "2026-12-01",
+  "openalexId": "S41314575",
+  "openalexName": "Catheterization and Cardiovascular Interventions",
+  "type": "journal",
+  "worksCount": 14073,
+  "hIndex": 151,
+  "citedness2y": 1.85
+ },
+ "genes": {
+  "name": "Genes",
+  "fetched": "2026-12-01",
+  "openalexId": "S194631498",
+  "openalexName": "Genes",
+  "type": "journal",
+  "worksCount": 15466,
+  "hIndex": 161,
+  "citedness2y": 4.15
+ },
+ "global heart": {
+  "name": "Global heart",
+  "fetched": "2026-12-01",
+  "openalexId": "S2764804524",
+  "openalexName": "Global Heart",
+  "type": "journal",
+  "worksCount": 3798,
+  "hIndex": 79,
+  "citedness2y": 8.44
+ },
+ "ieee transactions on neural systems and rehabilitation engineering : a publication of the ieee engineering in medicine and biology society": {
+  "name": "IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society",
+  "fetched": "2026-12-01",
+  "openalexId": "S98183460",
+  "openalexName": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+  "type": "journal",
+  "worksCount": 5344,
+  "hIndex": 202,
+  "citedness2y": 8.83
+ },
+ "interdisciplinary sciences, computational life sciences": {
+  "name": "Interdisciplinary sciences, computational life sciences",
+  "fetched": "2026-12-01",
+  "openalexId": "S188962457",
+  "openalexName": "Interdisciplinary Sciences Computational Life Sciences",
+  "type": "journal",
+  "worksCount": 1112,
+  "hIndex": 54,
+  "citedness2y": 6.62
+ },
+ "journal of clinical medicine": {
+  "name": "Journal of clinical medicine",
+  "fetched": "2026-12-01",
+  "openalexId": "S2737969411",
+  "openalexName": "Journal of Clinical Medicine",
+  "type": "journal",
+  "worksCount": 55008,
+  "hIndex": 216,
+  "citedness2y": 4.8
+ },
+ "proteomics": {
+  "name": "Proteomics",
+  "fetched": "2026-12-01",
+  "openalexId": "S182655450",
+  "openalexName": "PROTEOMICS",
+  "type": "journal",
+  "worksCount": 9998,
+  "hIndex": 229,
+  "citedness2y": 2.99
  }
 }

@@ -43996,7 +43996,8 @@
    "firstAuthor": "Song W",
    "lastAuthor": "Salzer MS",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43072537",
@@ -44018,7 +44019,8 @@
    "alsoBranches": [
     "immunology",
     "behavioral"
-   ]
+   ],
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43072538",
@@ -44036,7 +44038,8 @@
    },
    "firstAuthor": "Gargus M",
    "lastAuthor": "Tremblay ME",
-   "journalKey": "bbi"
+   "journalKey": "bbi",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43108383",
@@ -44055,7 +44058,8 @@
    "firstAuthor": "Sherwood KL",
    "lastAuthor": "Smith MJ",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43108380",
@@ -44074,7 +44078,8 @@
    "firstAuthor": "Stewart CE",
    "lastAuthor": "Male I",
    "journalKey": "autism",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43108378",
@@ -44093,7 +44098,8 @@
    "firstAuthor": "Terol AK",
    "lastAuthor": "Talbott MR",
    "journalKey": "autism",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43108360",
@@ -44112,7 +44118,8 @@
    "firstAuthor": "Adams D",
    "lastAuthor": "Simpson K",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43106062",
@@ -44131,7 +44138,8 @@
    "firstAuthor": "Drye M",
    "lastAuthor": "Messinger D",
    "journalKey": "autism-res",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43104680",
@@ -44150,7 +44158,8 @@
    "firstAuthor": "Matz Vaisman T",
    "lastAuthor": "Koller J",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43099073",
@@ -44169,7 +44178,8 @@
    "firstAuthor": "Fiennes E",
    "lastAuthor": "Baron-Cohen S",
    "journalKey": "mol-psych",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43079003",
@@ -44188,7 +44198,8 @@
    "firstAuthor": "Moon H",
    "lastAuthor": "Kim E",
    "journalKey": "mol-psych",
-   "branchKey": "neuroscience"
+   "branchKey": "neuroscience",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43076988",
@@ -44207,7 +44218,8 @@
    "firstAuthor": "Okuyucu M",
    "lastAuthor": "Kavakci M",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43076987",
@@ -44226,7 +44238,8 @@
    "firstAuthor": "Akyurek G",
    "lastAuthor": "Çaydaş S",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43071312",
@@ -44248,7 +44261,8 @@
    "branchKey": "neuroscience",
    "alsoBranches": [
     "behavioral"
-   ]
+   ],
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43069550",
@@ -44267,7 +44281,8 @@
    "firstAuthor": "Hou Y",
    "lastAuthor": "Song X",
    "journalKey": "autism",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43099075",
@@ -44286,7 +44301,8 @@
    "firstAuthor": "Tseng CJ",
    "lastAuthor": "Zürcher NR",
    "journalKey": "mol-psych",
-   "branchKey": "neuroscience"
+   "branchKey": "neuroscience",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43104677",
@@ -44305,7 +44321,8 @@
    "firstAuthor": "Smith PH",
    "lastAuthor": "Schendel DE",
    "journalKey": "autism",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43102768",
@@ -44324,7 +44341,8 @@
    "firstAuthor": "Klein J",
    "lastAuthor": "Falligant JM",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43097080",
@@ -44343,7 +44361,8 @@
    "firstAuthor": "Crown MJ",
    "lastAuthor": "Orsmond GI",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43097079",
@@ -44362,7 +44381,8 @@
    "firstAuthor": "Ledford JR",
    "lastAuthor": "Throne LB",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43072539",
@@ -44380,7 +44400,8 @@
    },
    "firstAuthor": "Singh Solorzano C",
    "lastAuthor": "Cattaneo A",
-   "journalKey": "bbi"
+   "journalKey": "bbi",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43071311",
@@ -44399,7 +44420,8 @@
    "firstAuthor": "McGhee Hassrick E",
    "lastAuthor": "Wieckowski AT",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43073210",
@@ -44419,7 +44441,8 @@
    "lastAuthor": "Guerrini R",
    "branchKey": "genetics",
    "viaOpenVenue": true,
-   "journalDisplay": "American journal of medical genetics. Part A"
+   "journalDisplay": "American journal of medical genetics. Part A",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43099605",
@@ -44577,7 +44600,8 @@
    "lastAuthor": "Ren Z",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society"
+   "journalDisplay": "IEEE transactions on neural systems and rehabilitation engineering : a publication of the IEEE Engineering in Medicine and Biology Society",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43068962",
@@ -44597,7 +44621,8 @@
    "lastAuthor": "Wang W",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)"
+   "journalDisplay": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43077016",
@@ -44617,7 +44642,8 @@
    "lastAuthor": "Peng S",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "Interdisciplinary sciences, computational life sciences"
+   "journalDisplay": "Interdisciplinary sciences, computational life sciences",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43105752",
@@ -44633,7 +44659,8 @@
    "lastAuthor": "Wang J",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "General psychiatry"
+   "journalDisplay": "General psychiatry",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43091104",
@@ -44653,7 +44680,8 @@
    "lastAuthor": "Vicari S",
    "branchKey": "behavioral",
    "viaOpenVenue": true,
-   "journalDisplay": "Journal of clinical medicine"
+   "journalDisplay": "Journal of clinical medicine",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43068879",
@@ -44676,7 +44704,8 @@
    "journalDisplay": "Proteomics",
    "alsoBranches": [
     "intervention"
-   ]
+   ],
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43103171",
@@ -44696,7 +44725,8 @@
    "lastAuthor": "González-Contreras AI",
    "branchKey": "behavioral",
    "viaOpenVenue": true,
-   "journalDisplay": "Acta psychologica"
+   "journalDisplay": "Acta psychologica",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43105385",
@@ -44777,7 +44807,8 @@
    "lastAuthor": "Patsourakos N",
    "branchKey": "intervention",
    "viaOpenVenue": true,
-   "journalDisplay": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions"
+   "journalDisplay": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43069436",
@@ -44795,7 +44826,8 @@
     "city": "Seoul"
    },
    "firstAuthor": "Kim H",
-   "lastAuthor": "Yoon S"
+   "lastAuthor": "Yoon S",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43102769",
@@ -44813,7 +44845,8 @@
     "city": "Singapore"
    },
    "firstAuthor": "Lim N",
-   "lastAuthor": "Kamarudin TB"
+   "lastAuthor": "Kamarudin TB",
+   "meshChecked": "2026-12-01"
   },
   {
    "id": "pm-43097078",
@@ -44831,7 +44864,8 @@
     "city": "Clayton"
    },
    "firstAuthor": "Howells K",
-   "lastAuthor": "Mantilla A"
+   "lastAuthor": "Mantilla A",
+   "meshChecked": "2026-12-01"
   }
  ]
 }
