@@ -53,7 +53,7 @@
     --down: #e0566b;
     --gold: #ffd97a;
     --accent: var(--neon-behav);
-    /* lane hues — the map mixes these into the base surface by count */
+    /* lane hues — swatches, tooltips and city dots; region fills use the heat ramp */
     --lane-pubs-rgb:    0, 240, 255;
     --lane-nih-rgb:     122, 92, 255;
     --lane-trials-rgb:  182, 255, 60;
@@ -386,7 +386,8 @@
           <button data-view="usa" title="United States only, state by state">USA</button>
         </div>
         <div class="seg" id="scaleseg" role="group" aria-label="Colour scale">
-          <button data-scale="sqrt" class="on" title="Square-root scale — keeps small places visible next to the biggest ones">√ scale</button>
+          <button data-scale="log" class="on" title="Log scale — spreads the heat across countries even when one dwarfs the rest">Log</button>
+          <button data-scale="sqrt" title="Square-root scale — keeps small places visible next to the biggest ones">√ scale</button>
           <button data-scale="linear" title="Linear scale">Linear</button>
         </div>
       </div>
@@ -449,8 +450,8 @@ const fmt = n => Number(n || 0).toLocaleString('en-US');
 const money = n => n >= 1e6 ? '$' + (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? '$' + Math.round(n / 1e3) + 'K' : '$' + n;
 
 // ---------- lanes ----------
-// Each lane is one record type with its own hue. "all" colours a state by the
-// lane that dominates it and shades by the total.
+// Each lane is one record type with its own hue (lane swatches, tooltips, city
+// dots). The map itself is a heat map: regions are coloured by count, see heat().
 const LANES = {
   pubs:    { label: 'Publications', one: 'Publication', var: '--lane-pubs-rgb',    glyph: '▣' },
   nih:     { label: 'NIH grants',   one: 'NIH grant',   var: '--lane-nih-rgb',     glyph: '◎' },
@@ -470,7 +471,7 @@ let VIEW = 'world';      // 'world' (globe, by country) | 'usa' (state map)
 const VIEW_KEY = 'geo-view-v1';
 let PUBLIC = false;
 let LANE = 'all';
-let SCALE = 'sqrt';
+let SCALE = 'log';
 let MOD_ON = new Set();
 let SEL = '';            // selected region: a country name (world) or a state code (usa)
 let Y_FROM = null, Y_TO = null;
@@ -508,6 +509,20 @@ function cssRGB(name) {
 function mix(base, hue, t) {
   return `rgb(${base.map((b, i) => Math.round(b + (hue[i] - b) * t)).join(',')})`;
 }
+
+// Heat ramp: every region is coloured by how many records it holds, cold to
+// hot, whatever the lane. Dark theme runs indigo → magenta → orange → pale
+// yellow; light theme runs pale yellow → orange → red → maroon, so "more" is
+// always the colour furthest from the land.
+const HEAT_DARK  = [[52, 28, 128], [126, 34, 150], [203, 50, 112], [245, 108, 48], [253, 190, 46], [252, 255, 170]];
+const HEAT_LIGHT = [[255, 240, 170], [254, 196, 79], [245, 120, 40], [214, 45, 45], [150, 15, 60], [80, 5, 50]];
+function heatStops() { return document.documentElement.dataset.theme === 'light' ? HEAT_LIGHT : HEAT_DARK; }
+function heat(t) {
+  const S = heatStops(), x = Math.max(0, Math.min(1, t)) * (S.length - 1);
+  const i = Math.min(S.length - 2, Math.floor(x)), f = x - i;
+  return `rgb(${S[i].map((a, k) => Math.round(a + (S[i + 1][k] - a) * f)).join(',')})`;
+}
+const heatT = (v, max) => 0.06 + 0.94 * (SCALE === 'log' ? Math.log(v + 1) / Math.log(max + 1) : SCALE === 'sqrt' ? Math.sqrt(v / max) : v / max);
 
 function setStatus(msg, cls) {
   const el = $('global-status');
@@ -662,7 +677,6 @@ function paint() {
   const f = filtered();
   const { per, tot } = counts(f);
   const base = cssRGB('--map-base-rgb');
-  const hues = {}; for (const k of LANE_ORDER) hues[k] = cssRGB(LANES[k].var);
   const val = s => LANE === 'all' ? (tot[s] || 0) : ((per[s] || {})[LANE] || 0);
   const max = Math.max(1, ...regions().map(s => val(s.id)));
   CUR = { f, per, tot, max };
@@ -674,27 +688,21 @@ function paint() {
     for (const c of WORLD.countries) {
       const v = val(c.id);
       if (!v) continue;
-      const t = 0.22 + 0.78 * (SCALE === 'sqrt' ? Math.sqrt(v / max) : v / max);
       G.vals[c.id] = v;
-      G.fills[c.id] = mix(base, hues[LANE === 'all' ? dominant(per[c.id]) : LANE], t);
+      G.fills[c.id] = heat(heatT(v, max));
     }
     drawGlobe();
   } else for (const s of GEO.states) {
     const v = val(s.id);
-    const t = v ? 0.18 + 0.82 * (SCALE === 'sqrt' ? Math.sqrt(v / max) : v / max) : 0;
-    let hue = hues[LANE === 'all' ? dominant(per[s.id]) : LANE];
     const el = $('st-' + s.id);
-    el.style.fill = v ? mix(base, hue, t) : mix(base, base, 0);
+    el.style.fill = v ? heat(heatT(v, max)) : mix(base, base, 0);
     el.classList.toggle('sel', SEL === s.id);
     el.setAttribute('aria-label', `${s.name}: ${fmt(v)} ${LANE === 'all' ? 'records' : LANES[LANE].label.toLowerCase()}`);
   }
   // legend
-  const hue = LANE === 'all' ? null : hues[LANE];
-  const ramp = hue ? `background: linear-gradient(90deg, ${mix(base, hue, 0.18)}, ${mix(base, hue, 1)})` : '';
-  $('legend').innerHTML = (LANE === 'all'
-    ? LANE_ORDER.filter(k => (D[k] || []).length).map(k => `<span><span class="sw" style="background:rgb(var(${LANES[k].var}))"></span>${LANES[k].label}</span>`).join('')
-      + `<span>· shade = total records (${SCALE === 'sqrt' ? '√' : 'linear'})</span>`
-    : `<span>${LANES[LANE].label}</span><span class="ramp" style="${ramp}"></span><span>1 → ${fmt(max)} per ${isUSA() ? 'state' : 'country'}</span>`)
+  const ramp = `background: linear-gradient(90deg, ${[0, 0.2, 0.4, 0.6, 0.8, 1].map(heat).join(', ')})`;
+  $('legend').innerHTML = (isFlat() ? ''
+    : `<span>${LANE === 'all' ? 'All records' : LANES[LANE].label}</span><span>1</span><span class="ramp" style="${ramp}"></span><span>${fmt(max)} per ${isUSA() ? 'state' : 'country'} · ${SCALE === 'log' ? 'log' : SCALE === 'sqrt' ? '√' : 'linear'} scale</span>`)
     + '<span class="sp"></span>'
     + (isFlat() && CITY ? `<button class="sel" id="clear-city" type="button">✕ ${esc(CITY)}</button>` : '')
     + (isUSA() ? `<button class="go" id="go-world" type="button">← World</button>` : '')
@@ -769,8 +777,8 @@ function renderLanes() {
          : `US study sites from ClinicalTrials.gov. A multi-site trial counts once in <em>each</em> state it recruits in, so state totals exceed the ${fmt(c.trialsUS != null ? c.trialsUS : c.trialsLocated)} located studies.`)
     : LANE === 'patents'
     ? (D.patentsNeedKey ? `Dormant — the patent lane needs a USPTO Open Data Portal API key (see Trials &amp; Patents).` : `First US correspondence address (inventor or applicant) for US patents and applications${W ? ' — a US-only lane' : ''}.`)
-    : (W ? `Every lane together. Each country takes the hue of the lane that dominates it and is shaded by its total. Drag the globe to turn it, hover for the breakdown, click a country to list its records. <b>USA</b> switches to the state map.`
-         : `Every lane together. Each state takes the hue of the lane that dominates it and is shaded by its total. Hover for the breakdown; click a state to list its records.`);
+    : (W ? `Every lane together, as a heat map: the more records a country holds, the hotter its colour. Drag the globe to turn it, hover for the breakdown, click a country to list its records. <b>USA</b> switches to the state map.`
+         : `Every lane together, as a heat map: the more records a state holds, the hotter its colour. Hover for the breakdown; click a state to list its records.`);
   if (isFlat()) $('lane-note').innerHTML = `Each dot is a city in <b>${esc(SEL)}</b>, sized by how many records it holds: trial sites from ClinicalTrials.gov and the first author's city for publications. Hover a dot for the breakdown, click it to list that city's records. <b>← Globe</b> goes back.`;
 }
 
