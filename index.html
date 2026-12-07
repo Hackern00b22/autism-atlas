@@ -3442,12 +3442,59 @@ function ensureTrackedAuthors() {
     })
     .catch(() => { trackedState = 'unavailable'; });
 }
+// Anyone else: the Author Tracker can look any PubMed author up, so a question
+// that reads like a person's name is checked against PubMed's author index
+// (E-utilities answer cross-origin, as authors.html's quick look relies on) and,
+// if PubMed knows the name, offered as a row that runs that lookup there.
+const PM_AUTHOR = { cache: new Map(), timer: null };
+function nameCandidate(q) {
+  const w = q.split(/\s+/).filter(Boolean);
+  if (!ASK || !w.length || w.length > 4) return null;
+  if (!w.every(t => /^[a-z\u00c0-\u024f][a-z\u00c0-\u024f'.\-]*$/.test(t)) || w.some(t => ASK.stop.has(t))) return null;
+  // Words the library's own vocabulary knows are a topic, not a surname.
+  const unknown = w.filter(t => t.length >= 4 && !ASK.df.has(askNorm(t)) && !ASK.df.has(t));
+  if (!unknown.length) return null;
+  return w;
+}
+function pubmedAuthorHtml(q) {
+  const w = nameCandidate(q);
+  if (!w) return '';
+  const key = w.join(' ');
+  const display = w.map(t => t.replace(/(^|[\-'])([a-z\u00c0-\u024f])/g, (m, p, c) => p + c.toUpperCase())).join(' ');
+  if (PM_AUTHOR.cache.has(key)) {
+    const n = PM_AUTHOR.cache.get(key);
+    if (!n) return '';
+    return `<a class="author-hit" href="authors.html?lookup=${encodeURIComponent(display)}" title="Look ${escapeHtml(display)} up in the Author Tracker">
+      <span class="ah-tag">◈ Author on PubMed</span>
+      <span class="ah-name">${escapeHtml(display)}</span>
+      <span class="ah-meta">${n.toLocaleString()} PubMed paper${n === 1 ? '' : 's'} under this name · not tracked yet</span>
+      <span class="ah-go">Open in Author Tracker →</span>
+    </a>`;
+  }
+  clearTimeout(PM_AUTHOR.timer);
+  PM_AUTHOR.timer = setTimeout(() => {
+    const term = w.length === 1 ? `${w[0]}[Author]`
+      : `(${w[w.length - 1]} ${w.slice(0, -1).join(' ')}[Author]) OR (${w.join(' ')}[Author])`;
+    fetch('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?' +
+          new URLSearchParams({ db: 'pubmed', retmode: 'json', retmax: '0', tool: 'autism-atlas', term }))
+      .then(r => r.json())
+      .then(d => {
+        PM_AUTHOR.cache.set(key, parseInt((d.esearchresult || {}).count || '0', 10) || 0);
+        if (GLOBAL_SEARCH && backdrop.classList.contains('open') &&
+            searchEl.value.trim().toLowerCase().split(/\s+/).join(' ') === key) renderArticles();
+      })
+      .catch(() => {});
+  }, 600);
+  return '';
+}
 // A typed word of three letters or more that starts one of the author's names.
 function authorHitsHtml(q) {
   if (!GLOBAL_SEARCH || !TRACKED_AUTHORS) return '';
   const terms = q.split(/\s+/).filter(t => t.length >= 3 && !t.includes(':') && !(ASK && ASK.stop.has(t)));
   if (!terms.length) return '';
-  return TRACKED_AUTHORS.filter(au => terms.some(t => au.words.some(w => w.startsWith(t)))).map(au =>
+  const tracked = TRACKED_AUTHORS.filter(au => terms.some(t => au.words.some(w => w.startsWith(t))));
+  if (!tracked.length) return pubmedAuthorHtml(q);
+  return tracked.map(au =>
     `<a class="author-hit" href="authors.html?author=${encodeURIComponent(au.key)}" title="Open ${escapeHtml(au.name)} in the Author Tracker">
       <span class="ah-tag">◈ Tracked author</span>
       <span class="ah-name">${escapeHtml(au.name)}</span>
@@ -3637,7 +3684,7 @@ function openGlobalSearch(prefill) {
   subEl.innerHTML =
     ARTICLES.length + ' articles across ' + Object.keys(BRANCHES).length + ' nodes. ' +
     'Ask in plain English — every paper is ranked on its title, MeSH headings and abstract, and related MeSH vocabulary is searched too. ' +
-    'A name, journal or PMID still finds the exact paper, and a tracked author’s name links to their profile. ' +
+    'A name, journal or PMID still finds the exact paper, and an author’s name links to them in the Author Tracker. ' +
     'Narrow by provenance with <code>is:preprint</code>, <code>is:via</code>, ' +
     '<code>is:new</code>, <code>is:shared</code> or <code>via:name</code>.' +
     '<div class="ask-examples">' + ASK_EXAMPLES.map(q =>
@@ -5581,7 +5628,7 @@ const DEMO_STEPS = [
   },
   {
     title: 'Ask',
-    text: 'The large ⌕ Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, a tracked author’s name adds a row that opens their profile in the Author Tracker, and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
+    text: 'The large ⌕ Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, an author’s name adds a row that opens them in the Author Tracker — tracked or not — and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
     target: () => document.getElementById('modal'),
     run(state) {
       openGlobalSearch();

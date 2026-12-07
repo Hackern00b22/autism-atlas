@@ -855,6 +855,11 @@ function bindTip(el, text) {
   el.addEventListener('mouseleave', hideTip);
 }
 
+// Deep links from the atlas's Ask, each honoured once: ?author=<key> lands on a
+// tracked profile, ?lookup=<name> searches PubMed for anyone else.
+const DEEP_LINK = (() => { const u = new URLSearchParams(location.search);
+  return { author: u.get('author'), lookup: (u.get('lookup') || '').trim() }; })();
+
 // ---------- load ----------
 async function load() {
   // Live server first; on static hosting (GitHub Pages) /api/authors 404s and
@@ -870,10 +875,7 @@ async function load() {
   }
   DATA = await res.json();
   await loadSaved();
-  // Deep link: authors.html?author=<key> lands on that profile — the atlas's
-  // Ask sends a tracked author's name here.
-  const want = new URLSearchParams(location.search).get('author');
-  if (want && DATA.authors[want]) SELECTED = want;
+  if (DEEP_LINK.author && DATA.authors[DEEP_LINK.author]) { SELECTED = DEEP_LINK.author; DEEP_LINK.author = null; }
   renderRoster();
   renderMeta();
   const keys = Object.keys(DATA.authors);
@@ -2196,7 +2198,15 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') demoEnd(); }
 addEventListener('resize', () => { if (DEMO) demoPlace(DEMO.steps[DEMO.i]); });
 bindTip($('demo-fab'), 'PLAY GUIDED DEMO');
 
-load().catch(e => setStatus('global-status', 'Could not load: ' + e.message + ' — is serve.py running?', 'err'));
+load().then(async () => {
+  // …and ?lookup=<name> runs the PubMed author search for someone who is not
+  // tracked, opening the person straight away when the name is unambiguous.
+  const name = DEEP_LINK.lookup; DEEP_LINK.lookup = null;
+  if (!name) return;
+  $('pm-q').value = name;
+  await doAuthorLookup();
+  if (PREVIEW && PREVIEW.query === name && PREVIEW.identities && PREVIEW.identities.length === 1 && !PREVIEW.chosen) previewIdentity(0);
+}).catch(e => setStatus('global-status', 'Could not load: ' + e.message + ' — is serve.py running?', 'err'));
 </script>
 
 <script>
