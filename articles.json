@@ -1,7 +1,7 @@
 {
  "_meta": {
   "schema_version": 5,
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "description": "Article store for the Autism Research Network Atlas.",
   "schema": {
    "id": "unique string id",
@@ -65,8 +65,8 @@
    "alpha": 1.0
   },
   "last_run": {
-   "at": "2026-11-30T11:32:47",
-   "added": 40,
+   "at": "2026-12-07T07:41:27",
+   "added": 57,
    "mode": "weekly"
   },
   "last_sync": "2026-10-12T11:19:05"
@@ -355,7 +355,7 @@
     "neg_events": 0,
     "updatedAt": "2026-08-05"
    },
-   "lastFetched": "2026-11-30"
+   "lastFetched": "2026-12-07"
   },
   "cytokines": {
    "color": "#ff2bd6",
@@ -364,7 +364,7 @@
    "pubmedQuery": "(\"IL-17\"[Title/Abstract] OR \"IL17\"[Title/Abstract] OR \"interleukin-17\"[Title/Abstract] OR \"interleukin 17\"[Title/Abstract] OR \"IL-17A\"[Title/Abstract] OR \"IL-17a\"[Title/Abstract] OR \"IL-17E\"[Title/Abstract] OR \"interleukin\"[Title/Abstract] OR \"interleukins\"[Title/Abstract] OR \"cytokine\"[Title/Abstract] OR \"cytokines\"[Title/Abstract] OR \"Th17\"[Title/Abstract] OR \"T helper 17\"[Title/Abstract] OR \"TNF-alpha\"[Title/Abstract] OR \"tumor necrosis factor\"[Title/Abstract] OR \"IL-6\"[Title/Abstract] OR \"IL-1\"[Title/Abstract] OR \"IL-1beta\"[Title/Abstract] OR \"IL-1β\"[Title/Abstract] OR \"IL-8\"[Title/Abstract] OR \"IL-10\"[Title/Abstract] OR \"IL-22\"[Title/Abstract] OR \"IL-33\"[Title/Abstract] OR \"neuroinflammation\"[Title/Abstract] OR \"neuroimmune\"[Title/Abstract] OR \"maternal immune activation\"[Title/Abstract] OR \"MIA\"[Title/Abstract] OR \"pro-inflammatory\"[Title/Abstract] OR \"proinflammatory\"[Title/Abstract] OR \"inflammatory\"[Title/Abstract] OR \"inflammation\"[Title/Abstract])",
    "minYear": 2021,
    "broadAutism": true,
-   "lastFetched": "2026-11-30",
+   "lastFetched": "2026-12-07",
    "learned": {
     "include": {
      "Oxytocin": {
@@ -427,7 +427,7 @@
     "neg_events": 4,
     "updatedAt": "2026-11-18"
    },
-   "lastFetched": "2026-11-30"
+   "lastFetched": "2026-12-07"
   },
   "neuroscience": {
    "color": "#ffb020",
@@ -453,7 +453,7 @@
     "neg_events": 0,
     "updatedAt": "2026-10-29"
    },
-   "lastFetched": "2026-11-30"
+   "lastFetched": "2026-12-07"
   },
   "genetics": {
    "color": "#7a5cff",
@@ -484,7 +484,7 @@
     "neg_events": 0,
     "updatedAt": "2026-09-29"
    },
-   "lastFetched": "2026-11-30"
+   "lastFetched": "2026-12-07"
   },
   "intervention": {
    "color": "#ff5757",
@@ -505,7 +505,7 @@
     "neg_events": 1,
     "updatedAt": "2026-11-18"
    },
-   "lastFetched": "2026-11-30"
+   "lastFetched": "2026-12-07"
   }
  },
  "articles": [
@@ -30179,7 +30179,32 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42669314/",
    "priority": "clinical-trial",
    "addedBy": "agent-2026-08-31",
-   "mesh": [],
+   "mesh": [
+    "Female",
+    "Humans",
+    "Pregnancy",
+    "Norway",
+    "Cohort Studies",
+    "Mendelian Randomization Analysis",
+    "Inflammation",
+    "Child",
+    "Child, Preschool",
+    "C-Reactive Protein",
+    "Male",
+    "Genetic Risk Score",
+    "Multifactorial Inheritance",
+    "Adult",
+    "Neurodevelopment",
+    "Prenatal Exposure Delayed Effects",
+    "Interleukin-6",
+    "Mothers",
+    "Attention Deficit Disorder with Hyperactivity",
+    "Fathers",
+    "Autistic Disorder",
+    "Pregnancy Complications",
+    "Genetic Predisposition to Disease",
+    "Neurodevelopmental Disorders"
+   ],
    "journalKey": "bbi",
    "geo": {
     "country": "Denmark",
@@ -30937,7 +30962,15 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42647690/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-08-31",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Magnetic Resonance Imaging",
+    "Brain",
+    "Supervised Machine Learning",
+    "Neuroimaging",
+    "Alzheimer Disease",
+    "Convolutional Neural Networks"
+   ],
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
    "journalDisplay": "IEEE transactions on medical imaging",
@@ -31518,7 +31551,22 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42670045/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-09-07",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Anorexia Nervosa",
+    "Female",
+    "Cognitive Behavioral Therapy",
+    "Prospective Studies",
+    "Adult",
+    "Adolescent",
+    "Middle Aged",
+    "Young Adult",
+    "Treatment Outcome",
+    "Aged",
+    "Body Mass Index",
+    "Male",
+    "Autistic Disorder"
+   ],
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "The International journal of eating disorders",
@@ -34535,7 +34583,10 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42747846/",
    "priority": "review",
    "addedBy": "agent-2026-09-21",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Mental Disorders"
+   ],
    "journalKey": "jama-psych",
    "branchKey": "behavioral",
    "geo": {
@@ -44866,6 +44917,1335 @@
    "firstAuthor": "Howells K",
    "lastAuthor": "Mantilla A",
    "meshChecked": "2026-12-01"
+  },
+  {
+   "id": "pm-43120856",
+   "title": "Increased Prevalence of Autism in the Children of Fibromyalgia Patients.",
+   "date": "2026-12-01",
+   "authors": "Hirst A, Mountford R, Berwick R, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120856/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Liverpool"
+   },
+   "firstAuthor": "Hirst A",
+   "lastAuthor": "Goebel A",
+   "journalKey": "autism-res",
+   "branchKey": "behavioral",
+   "alsoBranches": [
+    "intervention"
+   ]
+  },
+  {
+   "id": "pm-43110004",
+   "title": "Postnatal antibiotic administration alters gut microbiota trajectories and attenuates MIA-induced behavioral deficits in a mouse model of autism and schizophrenia.",
+   "date": "2026-11-29",
+   "authors": "Paola CB, Diego AG, Selvasankar M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110004/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Colombia",
+    "state": "",
+    "city": "Ibagué"
+   },
+   "firstAuthor": "Paola CB",
+   "lastAuthor": "Gustavo PL",
+   "journalKey": "bbi",
+   "alsoBranches": [
+    "behavioral"
+   ]
+  },
+  {
+   "id": "pm-43110002",
+   "title": "Risk of neurodevelopmental delay in offspring of mothers infected with COVID-19 during pregnancy.",
+   "date": "2026-11-30",
+   "authors": "Fallach N, Taub T, Shrem G, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43110002/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Israel",
+    "state": "",
+    "city": "Ariel"
+   },
+   "firstAuthor": "Fallach N",
+   "lastAuthor": "Lax E",
+   "journalKey": "bbi"
+  },
+  {
+   "id": "pm-40498254",
+   "title": "Brain Cortical Volume and Thickness Abnormalities in Autism Spectrum Disorder Aged 2-4 Years: a Structural MRI Comparative Study.",
+   "date": "2025-06-11",
+   "authors": "Yao Y, Guo LL, Gao JQ, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40498254/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Child, Preschool",
+    "Male",
+    "Magnetic Resonance Imaging",
+    "Female",
+    "Autism Spectrum Disorder",
+    "Cerebral Cortex",
+    "Developmental Disabilities",
+    "Brain Cortical Thickness",
+    "Organ Size"
+   ],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Jinan"
+   },
+   "firstAuthor": "Yao Y",
+   "lastAuthor": "Cao AH",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "neuroscience"
+  },
+  {
+   "id": "pm-43145647",
+   "title": "Pain Conditions in Medicare-Enrolled Autistic Older Adults by Intellectual Disability Status.",
+   "date": "2026-12-06",
+   "authors": "Failla MD, Gothard A, Deitsch A, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145647/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "OH",
+    "city": "Columbus",
+    "country": "United States"
+   },
+   "firstAuthor": "Failla MD",
+   "lastAuthor": "Hand BN",
+   "journalKey": "autism-res",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43145600",
+   "title": "Examining Accessibility of the Values in Action Inventory of Strengths - Youth Survey to Identify Character Strengths in Autistic Young People Through Multiple Informant Perspectives: A Cognitive Interview Study.",
+   "date": "2026-12-06",
+   "authors": "Lei J, Krouzkova D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145600/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Oxford"
+   },
+   "firstAuthor": "Lei J",
+   "lastAuthor": "Krouzkova D",
+   "journalKey": "autism",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43135994",
+   "title": "Exploring the Experiences of Autistic Men in the Irish Prison Service.",
+   "date": "2026-12-04",
+   "authors": "Scully M, Byrne G, Hevey D, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43135994/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Ireland",
+    "state": "",
+    "city": "Dublin"
+   },
+   "firstAuthor": "Scully M",
+   "lastAuthor": "Hume S",
+   "journalKey": "autism",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43132084",
+   "title": "Autism.",
+   "date": "2026-12-03",
+   "authors": "Lord C, Kim SH, Page NF, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43132084/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "CA",
+    "city": "Los Angeles",
+    "country": "United States"
+   },
+   "firstAuthor": "Lord C",
+   "lastAuthor": "Wilson RB",
+   "journalKey": "lancet",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43127828",
+   "title": "Alpha Power in Autistic Youth: Links to Age, Sex, Cortical Volume, and Sensory Traits.",
+   "date": "2026-12-02",
+   "authors": "Seczon DL, Rea HM, Santhosh M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127828/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "WA",
+    "city": "Seattle",
+    "country": "United States"
+   },
+   "firstAuthor": "Seczon DL",
+   "lastAuthor": "GENDAAR consortium",
+   "journalKey": "autism-res",
+   "branchKey": "neuroscience"
+  },
+  {
+   "id": "pm-40553249",
+   "title": "Auditory Global-Local Processing in Autism Spectrum Disorder: A Systematic Review and Meta-Analysis.",
+   "date": "2025-06-24",
+   "authors": "Zhu M, Chen F, Zhang Y, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40553249/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Autism Spectrum Disorder",
+    "Pitch Perception",
+    "Child"
+   ],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Changsha"
+   },
+   "firstAuthor": "Zhu M",
+   "lastAuthor": "Guo C",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-40549283",
+   "title": "Project ImPACT Reduces Social Hyporesponsiveness and Translates to More Optimal Expressive Language Outcomes in Some Infants at Increased Likelihood of Autism.",
+   "date": "2025-06-23",
+   "authors": "Markfeld JE, Feldman JI, Bush CT, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40549283/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Male",
+    "Female",
+    "Infant",
+    "Behavior Therapy",
+    "Autistic Disorder",
+    "Siblings",
+    "Social Behavior",
+    "Language Development Disorders"
+   ],
+   "geo": {
+    "state": "TN",
+    "city": "Nashville",
+    "country": "United States"
+   },
+   "firstAuthor": "Markfeld JE",
+   "lastAuthor": "Woynaroski TG",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-40516002",
+   "title": "Empathic Behavior and Behavioral Synchrony During Video Conversations in Autistic and Non-autistic Adolescents.",
+   "date": "2025-06-14",
+   "authors": "Zadok E, Ben-Moshe Z, Gordon I, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40516002/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Male",
+    "Adolescent",
+    "Facial Expression",
+    "Empathy",
+    "Autistic Disorder",
+    "Social Interaction",
+    "Video Recording",
+    "Adolescent Behavior",
+    "Child",
+    "Emotions",
+    "Interpersonal Relations"
+   ],
+   "geo": {
+    "country": "Israel",
+    "state": "",
+    "city": "Ramat-Gan"
+   },
+   "firstAuthor": "Zadok E",
+   "lastAuthor": "Golan O",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-40498260",
+   "title": "Effects of Rhythmic Motor and Behavioral Intervention on Motor and Social Performance in Preschool Children with Autism Spectrum Disorder: A Pilot Randomized Controlled Study.",
+   "date": "2025-06-11",
+   "authors": "Cheong PL, Wu YT, Xie LN, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40498260/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Male",
+    "Child, Preschool",
+    "Autism Spectrum Disorder",
+    "Pilot Projects",
+    "Female",
+    "Motor Skills",
+    "Behavior Therapy",
+    "Social Behavior",
+    "Treatment Outcome",
+    "Music Therapy",
+    "Social Skills",
+    "Parents"
+   ],
+   "geo": {
+    "country": "Taiwan",
+    "state": "",
+    "city": "Hsinchu"
+   },
+   "firstAuthor": "Cheong PL",
+   "lastAuthor": "Yang PY",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-40498259",
+   "title": "Social Communication Training Using a Computer Graphics Avatar in a Real City Street Environment for Individuals with Autism Spectrum Disorder.",
+   "date": "2025-06-11",
+   "authors": "Kanchi N, Yoshikawa Y, Kawata M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40498259/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Japan",
+    "state": "",
+    "city": "Nagasaki"
+   },
+   "firstAuthor": "Kanchi N",
+   "lastAuthor": "Kumazaki H",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-40488923",
+   "title": "Randomized Controlled Trial of Developmental Reciprocity Treatment in Young Children with Autism.",
+   "date": "2025-06-09",
+   "authors": "Gengoux GW, Paszek K, Millan ME, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40488923/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Child, Preschool",
+    "Male",
+    "Female",
+    "Autism Spectrum Disorder",
+    "Social Behavior",
+    "Social Interaction",
+    "Language Development Disorders",
+    "Treatment Outcome",
+    "Interpersonal Relations",
+    "Pilot Projects",
+    "Parents",
+    "Behavior Therapy",
+    "Social Skills",
+    "Communication"
+   ],
+   "geo": {
+    "state": "CA",
+    "city": "Stanford",
+    "country": "United States"
+   },
+   "firstAuthor": "Gengoux GW",
+   "lastAuthor": "Hardan AY",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-40465073",
+   "title": "Music Education for Autistic Children with Intellectual Disability: Parental Attitudes and Support.",
+   "date": "2025-06-04",
+   "authors": "Liang DC, Yum YN",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40465073/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Male",
+    "Female",
+    "Child",
+    "Intellectual Disability",
+    "Parents",
+    "Autistic Disorder",
+    "Hong Kong",
+    "Music",
+    "Executive Function",
+    "Attitude",
+    "Adult",
+    "Surveys and Questionnaires",
+    "Adolescent",
+    "Child, Preschool",
+    "Autism Spectrum Disorder"
+   ],
+   "geo": {
+    "country": "Hong Kong",
+    "state": "",
+    "city": "Hong Kong"
+   },
+   "firstAuthor": "Liang DC",
+   "lastAuthor": "Yum YN",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-39994178",
+   "title": "Social motor synchrony and interactive rapport in autistic, non-autistic, and mixed-neurotype dyads.",
+   "date": "2025-02-24",
+   "authors": "Efthimiou TN, Wilks CE, Foster S, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39994178/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Male",
+    "Social Interaction",
+    "Female",
+    "Autistic Disorder",
+    "Interpersonal Relations",
+    "Adult",
+    "Young Adult",
+    "Adolescent",
+    "Communication"
+   ],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Edinburgh"
+   },
+   "firstAuthor": "Efthimiou TN",
+   "lastAuthor": "Crompton CJ",
+   "journalKey": "autism",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-39210156",
+   "title": "Brief Report: Under-Identification of Symptomatic Menopause in Publicly-Insured Autistic People.",
+   "date": "2024-08-29",
+   "authors": "Benevides TW, Cook B, Klinger LG, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39210156/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Female",
+    "Middle Aged",
+    "Menopause",
+    "Autistic Disorder",
+    "United States",
+    "Adult",
+    "Aged",
+    "Medicaid",
+    "Medicare",
+    "Comorbidity",
+    "Prevalence",
+    "Intellectual Disability"
+   ],
+   "geo": {
+    "state": "GA",
+    "city": "Augusta",
+    "country": "United States"
+   },
+   "firstAuthor": "Benevides TW",
+   "lastAuthor": "Shea L",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43130941",
+   "title": "Optimizing Participation in Experimental Research: Implementation of a Mobile Lab for Young Autistic Children.",
+   "date": "2026-12-03",
+   "authors": "Maes P, Demurie E, van Esch L, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130941/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "MA",
+    "city": "Boston",
+    "country": "United States"
+   },
+   "firstAuthor": "Maes P",
+   "lastAuthor": "BeLAS Consortium",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "neuroscience"
+  },
+  {
+   "id": "pm-40540162",
+   "title": "Investigating Resting-State Brain Activity in Adolescents with High-Functioning Autism Spectrum Disorder: Linking Fractional Amplitude of Low-Frequency Fluctuation to Clinical Symptoms.",
+   "date": "2025-06-20",
+   "authors": "Zhao X, Zhu S, Cao Y, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40540162/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Shanghai"
+   },
+   "firstAuthor": "Zhao X",
+   "lastAuthor": "Du Y",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "neuroscience"
+  },
+  {
+   "id": "pm-43142589",
+   "title": "Correction: Improving Student-Teacher Relationships for Autistic Children: Pilot Randomized Controlled Trial of a Professional Development Program.",
+   "date": "2026-12-05",
+   "authors": "Blacher J, Eisenhower A, Bolourian Y, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142589/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "CA",
+    "city": "Riverside",
+    "country": "United States"
+   },
+   "firstAuthor": "Blacher J",
+   "lastAuthor": "Ledoux Galligan M",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43137670",
+   "title": "Transition Readiness and Depression Among Autistic Young Adults.",
+   "date": "2026-12-04",
+   "authors": "Algaze Z, Hemming P, White SW",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137670/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "AL",
+    "city": "Tuscaloosa",
+    "country": "United States"
+   },
+   "firstAuthor": "Algaze Z",
+   "lastAuthor": "White SW",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43137669",
+   "title": "A Pilot Randomized Clinical Trial Examining the Efficacy of a Group-Based Adaptation of Parent Child Interaction Therapy With Autistic Children.",
+   "date": "2026-12-04",
+   "authors": "Kiefer JL, Quetsch LB, Shah EN, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137669/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "AR",
+    "city": "Fayetteville",
+    "country": "United States"
+   },
+   "firstAuthor": "Kiefer JL",
+   "lastAuthor": "Family and Community Intervention Lab: Autism Community Advisory Board",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43130940",
+   "title": "The Pikaichi Program: A Hospitalization-Based School-Transition Program for Children With Autism Spectrum Disorder: A Non-Randomized Controlled Trial.",
+   "date": "2026-12-03",
+   "authors": "Hasegawa M, Tsukamoto Y, Nomura K, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130940/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Japan",
+    "state": "",
+    "city": "Nagoya"
+   },
+   "firstAuthor": "Hasegawa M",
+   "lastAuthor": "Nagai Y",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43120379",
+   "title": "Autism Prevalence associated with Higher-Intensity Childhood Vaccination Schedules: Cross-Country Evidence.",
+   "date": "2026-12-01",
+   "authors": "Coccia M",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120379/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Italy",
+    "state": "",
+    "city": "Turin"
+   },
+   "firstAuthor": "Coccia M",
+   "journalKey": "autism",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-40544382",
+   "title": "Effectiveness of a Peer-Mediated Intervention During iPad-Based Academic Tasks on Social Behaviors of Four Students with Autism Spectrum Disorder.",
+   "date": "2025-06-22",
+   "authors": "Briet G, Le Maner-Idrissi G, Seveno T, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40544382/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Autism Spectrum Disorder",
+    "Peer Group",
+    "Male",
+    "Social Behavior",
+    "Child",
+    "Computers, Handheld",
+    "Female",
+    "Students",
+    "Mainstreaming, Education"
+   ],
+   "geo": {
+    "country": "France",
+    "state": "",
+    "city": "Nîmes"
+   },
+   "firstAuthor": "Briet G",
+   "lastAuthor": "Le Sourn-Bissaoui S",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-40540161",
+   "title": "Cultural and Linguistic Adaptation of an Autism Parent Mediated Intervention for Spanish Speaking Latinos.",
+   "date": "2025-06-20",
+   "authors": "Ramirez AC, Montenegro MC, Villalobos BT, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40540161/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "TX",
+    "city": "Edinburg",
+    "country": "United States"
+   },
+   "firstAuthor": "Ramirez AC",
+   "lastAuthor": "Montiel-Nava C",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-40531266",
+   "title": "Parental Concerns About their Child's Development During the First Year of Life and a Subsequent Autism Spectrum Disorder Diagnosis.",
+   "date": "2025-06-18",
+   "authors": "Kerub O, Alhozyel E, Blaaum R, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40531266/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Autism Spectrum Disorder",
+    "Parents",
+    "Male",
+    "Female",
+    "Infant",
+    "Child Development",
+    "Child, Preschool"
+   ],
+   "geo": {
+    "country": "Israel",
+    "state": "",
+    "city": "Beer-Sheva"
+   },
+   "firstAuthor": "Kerub O",
+   "lastAuthor": "Menashe I",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-40500588",
+   "title": "Dyadic Synchrony and Responsiveness Within the Context of Elevated Autism Likelihood: Applying Time-Varying Effect Models.",
+   "date": "2025-06-11",
+   "authors": "Kellerman A, Janis A, Piergies A, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40500588/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Female",
+    "Infant",
+    "Male",
+    "Autism Spectrum Disorder",
+    "Mother-Child Relations",
+    "Child, Preschool",
+    "Social Behavior",
+    "Maternal Behavior",
+    "Social Interaction"
+   ],
+   "geo": {
+    "state": "IN",
+    "city": "West Lafayette",
+    "country": "United States"
+   },
+   "firstAuthor": "Kellerman A",
+   "lastAuthor": "Schwichtenberg AJ",
+   "journalKey": "j-autism-dev-disord",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43123828",
+   "title": "Gut Microbiota and the Developing Brain: Neuroimmune Mechanisms in Pediatric Health and Disease.",
+   "date": "2026-12-02",
+   "authors": "Ceri A, Üstüntas T",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123828/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": null,
+   "firstAuthor": "Ceri A",
+   "lastAuthor": "Üstüntas T",
+   "branchKey": "immunology",
+   "viaOpenVenue": true,
+   "journalDisplay": "Developmental neuroscience",
+   "alsoBranches": [
+    "neuroscience"
+   ]
+  },
+  {
+   "id": "pm-43117588",
+   "title": "Histamine H₃ receptor functions and their role in CNS diseases: an updated perspective.",
+   "date": "2026-12-01",
+   "authors": "Samaga R, Bose MM, Govindula A, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117588/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Animals",
+    "Central Nervous System Diseases",
+    "Receptors, Histamine H3",
+    "Histamine H3 Antagonists",
+    "Neurodegenerative Diseases",
+    "Neuroinflammatory Diseases"
+   ],
+   "geo": {
+    "country": "India",
+    "state": "",
+    "city": "Manipal"
+   },
+   "firstAuthor": "Samaga R",
+   "lastAuthor": "Mudgal J",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "Metabolic brain disease"
+  },
+  {
+   "id": "pm-42571262",
+   "title": "Therapeutic potential of edaravone and flurbiprofen in valproic acid-induced autism: Targeting oxidative stress and neuroinflammation.",
+   "date": "2026-07-27",
+   "authors": "Hejazi A, Hajisoltani R, Farbib M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42571262/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Iran",
+    "state": "",
+    "city": "Tehran"
+   },
+   "firstAuthor": "Hejazi A",
+   "lastAuthor": "Mehrabi S",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "IBRO neuroscience reports"
+  },
+  {
+   "id": "pm-43107381",
+   "title": "Evidence for dysfunctional gut permeability in preclinical models of autism.",
+   "date": "2026-11-06",
+   "authors": "Li Y, Saha S, Belz GT, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107381/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Australia",
+    "state": "",
+    "city": "Melbourne"
+   },
+   "firstAuthor": "Li Y",
+   "lastAuthor": "Hill-Yardin EL",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "Brain, behavior, & immunity - health"
+  },
+  {
+   "id": "pm-43112670",
+   "title": "Between the gums and the mind: A preclinical in vivo model of schizophrenia and periodontitis.",
+   "date": "2026-11-30",
+   "authors": "Robledo-Montaña J, Martínez M, Martín-Hernández D, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112670/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Spain",
+    "state": "",
+    "city": "Madrid"
+   },
+   "firstAuthor": "Robledo-Montaña J",
+   "lastAuthor": "Leza JC",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology"
+  },
+  {
+   "id": "pm-42831136",
+   "title": "Investigating the effects of missense mutations on the dual Ras/Rap activation mechanism of SYNGAP1 using molecular modelling.",
+   "date": "2026-09-10",
+   "authors": "Ali AE, Liljeblad A, Lehtonen JV, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42831136/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Finland",
+    "state": "",
+    "city": "Turku"
+   },
+   "firstAuthor": "Ali AE",
+   "lastAuthor": "Postila PA",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "Journal of structural biology: X"
+  },
+  {
+   "id": "pm-42905476",
+   "title": "Single-Cell Integration of Mouse Models of Autism Reveals Conserved Transcriptomic Signatures of Excitatory-Inhibitory Imbalance and Glial Dysfunction.",
+   "date": "2026-12-01",
+   "authors": "Nani JV, Duque VJ, Muotri AR, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42905476/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Animals",
+    "Mice",
+    "Transcriptome",
+    "Disease Models, Animal",
+    "Neuroglia",
+    "Humans",
+    "Kcnj10 Channel",
+    "Brain",
+    "Single-Cell Gene Expression Analysis",
+    "Autistic Disorder",
+    "Single-Cell Analysis",
+    "Autism Spectrum Disorder"
+   ],
+   "geo": {
+    "country": "Brazil",
+    "state": "",
+    "city": "Paulista"
+   },
+   "firstAuthor": "Nani JV",
+   "lastAuthor": "Mecawi AS",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "Glia"
+  },
+  {
+   "id": "pm-42319587",
+   "title": "Systems biology and single-cell transcriptome analysis identify potential therapeutic targets and impaired neurogenesis in human cortical development related to autism spectrum disorder.",
+   "date": "2026-06-19",
+   "authors": "Akela MA, Tahir Ul Qamar M, Alamri MA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42319587/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Autism Spectrum Disorder",
+    "Neurogenesis",
+    "Systems Biology",
+    "Single-Cell Analysis",
+    "Single-Cell Gene Expression Analysis",
+    "Gene Expression Profiling",
+    "Neurexins",
+    "Receptors for Activated C Kinase",
+    "Tretinoin",
+    "Neurodevelopment",
+    "Cerebral Cortex",
+    "Protein Interaction Maps",
+    "Molecular Docking Simulation",
+    "Gene Regulatory Networks",
+    "Transcriptome",
+    "Molecular Targeted Therapy",
+    "Calcium-Binding Proteins",
+    "Neural Cell Adhesion Molecules"
+   ],
+   "geo": {
+    "country": "Saudi Arabia",
+    "state": "",
+    "city": "Al-Kharj"
+   },
+   "firstAuthor": "Akela MA",
+   "lastAuthor": "Alamri MA",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "Molecular diversity",
+   "alsoBranches": [
+    "neuroscience"
+   ]
+  },
+  {
+   "id": "pm-43116830",
+   "title": "Short-Term ABA for Challenging Behavior in Youth: A 10-Year Consecutive Controlled Case Series.",
+   "date": "2026-12-01",
+   "authors": "O'Brien MJ, Pauls AM, Freiburger E, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43116830/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "IA",
+    "city": "Iowa City",
+    "country": "United States"
+   },
+   "firstAuthor": "O'Brien MJ",
+   "lastAuthor": "Mamillapalli S",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "Journal of developmental and behavioral pediatrics : JDBP"
+  },
+  {
+   "id": "pm-43022349",
+   "title": "Therapist-supported versus self-guided digital CBT for chronic pain with neurodevelopmental traits: A pilot feasibility randomized controlled trial.",
+   "date": "2026-11-04",
+   "authors": "Taguchi K, Miyoshi M, Takanashi R, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43022349/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Japan",
+    "state": "",
+    "city": "Chiba"
+   },
+   "firstAuthor": "Taguchi K",
+   "lastAuthor": "Shimizu E",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "Internet interventions"
+  },
+  {
+   "id": "pm-43042787",
+   "title": "Current practice in paediatric occupational therapy in Australia: A descriptive study.",
+   "date": "2026-12-01",
+   "authors": "Gougousidis MC, Cooper A, Froude EH",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43042787/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Occupational Therapy",
+    "Australia",
+    "Child",
+    "Surveys and Questionnaires",
+    "Pediatrics",
+    "Female",
+    "Occupational Therapists",
+    "Male"
+   ],
+   "geo": {
+    "country": "Australia",
+    "state": "",
+    "city": "New South Wales"
+   },
+   "firstAuthor": "Gougousidis MC",
+   "lastAuthor": "Froude EH",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "Australian occupational therapy journal"
+  },
+  {
+   "id": "pm-42840224",
+   "title": "Mapping the knowledge structure and emerging trends of blood-based biomarkers in autism spectrum disorder: A bibliometric analysis (2016-2026).",
+   "date": "2026-09-24",
+   "authors": "Xu L, Zhang JY, Huang HB, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42840224/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Suzhou"
+   },
+   "firstAuthor": "Xu L",
+   "lastAuthor": "Jin H",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "IBRO neuroscience reports",
+   "alsoBranches": [
+    "cytokines"
+   ]
+  },
+  {
+   "id": "pm-42691573",
+   "title": "Graph neural network-based modeling of functional brain connectivity in autism spectrum disorder using the ABIDE-I and II datasets.",
+   "date": "2026-08-22",
+   "authors": "Lee JW, Shayan H, Jo HG",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42691573/",
+   "priority": "translational",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Autism Spectrum Disorder",
+    "Graph Neural Networks",
+    "Magnetic Resonance Imaging",
+    "Connectome",
+    "Male",
+    "Female",
+    "Brain",
+    "Nerve Net",
+    "Child",
+    "Adolescent",
+    "Adult",
+    "Young Adult"
+   ],
+   "geo": {
+    "country": "South Korea",
+    "state": "",
+    "city": "Gunsan"
+   },
+   "firstAuthor": "Lee JW",
+   "lastAuthor": "Jo HG",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "Psychiatry research. Neuroimaging"
+  },
+  {
+   "id": "pm-43121870",
+   "title": "Individualised dynamic brain states in autism spectrum disorder: Candidate dynamic-state correlates of symptom variation and exploratory subgroup differences.",
+   "date": "2026-12-01",
+   "authors": "Chen Y, Wei Z, Ren J, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121870/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": null,
+   "firstAuthor": "Chen Y",
+   "lastAuthor": "Zhang X",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "General psychiatry"
+  },
+  {
+   "id": "pm-43125912",
+   "title": "Temporal and striatal resting-state connectivity in autism: ABIDE I discovery and ABIDE II external assessment.",
+   "date": "2026-11-28",
+   "authors": "Yu Z, Xue P, Lu L, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43125912/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Guangzhou"
+   },
+   "firstAuthor": "Yu Z",
+   "lastAuthor": "Qu C",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "Psychiatry research. Neuroimaging"
+  },
+  {
+   "id": "pm-43131247",
+   "title": "Generalizability of Self-Supervised Learning Methods for Brain Disorder Classification Using Resting-State fMRI.",
+   "date": "2026-12-03",
+   "authors": "Lamprou C, Alshehhi A, Hadjileontiadis LJ, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131247/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": null,
+   "firstAuthor": "Lamprou C",
+   "lastAuthor": "Seghier ML",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "IEEE journal of biomedical and health informatics"
+  },
+  {
+   "id": "pm-43065839",
+   "title": "Guidelines to Assist in Autism Diagnostic Assessments with Females: A Delphi Study.",
+   "date": "2025-06-30",
+   "authors": "Trundle G, Chester V, Alexander Z, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43065839/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Northampton"
+   },
+   "firstAuthor": "Trundle G",
+   "lastAuthor": "Crump I",
+   "branchKey": "behavioral",
+   "viaOpenVenue": true,
+   "journalDisplay": "Autism in adulthood"
+  },
+  {
+   "id": "pm-43128877",
+   "title": "A Multidimensional Model of Social Autistic Function and Its Effects on Quality of Life.",
+   "date": "2025-06-30",
+   "authors": "Pieslinger JF, Igelström E, Igelström K",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128877/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Sweden",
+    "state": "",
+    "city": "Linköping"
+   },
+   "firstAuthor": "Pieslinger JF",
+   "lastAuthor": "Igelström K",
+   "branchKey": "behavioral",
+   "viaOpenVenue": true,
+   "journalDisplay": "Autism in adulthood"
+  },
+  {
+   "id": "pm-42266199",
+   "title": "Social communication and brain network properties: cognitive predictors and modulation by autistic traits.",
+   "date": "2026-06-08",
+   "authors": "Valles-Capetillo E, Angeles-Valdez D, Giordano M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42266199/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "AL",
+    "city": "Birmingham",
+    "country": "United States"
+   },
+   "firstAuthor": "Valles-Capetillo E",
+   "lastAuthor": "Kana RK",
+   "branchKey": "behavioral",
+   "viaOpenVenue": true,
+   "journalDisplay": "Cognitive neurodynamics"
+  },
+  {
+   "id": "pm-43014906",
+   "title": "Systematic toxicology reveals dioctyl terephthalate as a hazardous agent on autism spectrum disorder-like behaviors: Evidence from network toxicology and zebrafish models.",
+   "date": "2026-03-07",
+   "authors": "Wei Y, Tian Y, Han X, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43014906/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Animals",
+    "Zebrafish",
+    "Phthalic Acids",
+    "Autism Spectrum Disorder",
+    "Environmental Pollutants",
+    "Hazardous Substances",
+    "Behavior, Animal",
+    "Disease Models, Animal",
+    "Plasticizers"
+   ],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Jiamusi"
+   },
+   "firstAuthor": "Wei Y",
+   "lastAuthor": "Jiang Z",
+   "branchKey": "behavioral",
+   "viaOpenVenue": true,
+   "journalDisplay": "Journal of environmental sciences (China)"
+  },
+  {
+   "id": "pm-43126128",
+   "title": "A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk.",
+   "journalKey": "cell",
+   "date": "2026-12-02",
+   "authors": "Zhao X, Liu S, Yang R, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43126128/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Shanghai"
+   },
+   "firstAuthor": "Zhao X",
+   "lastAuthor": "He D"
+  },
+  {
+   "id": "pm-41581551",
+   "title": "Second-Generation Antipsychotics and Real-World Outcomes in Youth With On- and Off-Label Indications.",
+   "journalKey": "jaacap",
+   "date": "2026-01-23",
+   "authors": "Zhang L, Quinn PD, Bjureberg J, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41581551/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [
+    "Humans",
+    "Adolescent",
+    "Male",
+    "Child",
+    "Female",
+    "Antipsychotic Agents",
+    "Sweden",
+    "Hospitalization",
+    "Self-Injurious Behavior",
+    "Psychotic Disorders",
+    "Off-Label Use",
+    "Attention Deficit Disorder with Hyperactivity",
+    "Violence",
+    "Crime",
+    "Mental Disorders",
+    "Intellectual Disability"
+   ],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Shenzhen"
+   },
+   "firstAuthor": "Zhang L",
+   "lastAuthor": "Chang Z"
+  },
+  {
+   "id": "pm-43127772",
+   "title": "Difficulties in Temporal Judgments in ASC: Task or Stimulus Related?",
+   "journalKey": "autism-res",
+   "date": "2026-12-02",
+   "authors": "Kasten K, Ahissar M",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127772/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Israel",
+    "state": "",
+    "city": "Jerusalem"
+   },
+   "firstAuthor": "Kasten K",
+   "lastAuthor": "Ahissar M"
+  },
+  {
+   "id": "pm-43137672",
+   "title": "Correction: Feasibility, Acceptability, and Efficacy of an Ecological Momentary Intervention for Autistic Adults.",
+   "journalKey": "j-autism-dev-disord",
+   "date": "2026-12-04",
+   "authors": "Parenteau CI, Nahmias AS, Lerner MD",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137672/",
+   "priority": "other",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "PA",
+    "city": "Philadelphia",
+    "country": "United States"
+   },
+   "firstAuthor": "Parenteau CI",
+   "lastAuthor": "Lerner MD"
+  },
+  {
+   "id": "pm-43137671",
+   "title": "Information Quality of French-Language TikTok Videos on Autism, ADHD, and Dyslexia: an Evaluation by Specialized Clinicians.",
+   "journalKey": "j-autism-dev-disord",
+   "date": "2026-12-04",
+   "authors": "Guégan E, Cordonier L, Bronner G, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137671/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "France",
+    "state": "",
+    "city": "Paris"
+   },
+   "firstAuthor": "Guégan E",
+   "lastAuthor": "Vulser H"
+  },
+  {
+   "id": "pm-43137668",
+   "title": "Inclusive Conversations: Understanding Parental Views on Gender and Sexuality for Autistic Youth.",
+   "journalKey": "j-autism-dev-disord",
+   "date": "2026-12-04",
+   "authors": "Poole H, Middleton C, Thompson T, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137668/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "United States",
+    "state": "",
+    "city": ""
+   },
+   "firstAuthor": "Poole H",
+   "lastAuthor": "De Vries L"
+  },
+  {
+   "id": "pm-43117494",
+   "title": "Between Policy and Reality: Parental Experiences of Kindergarten Transition for Children With Autism in Saudi Arabia.",
+   "journalKey": "j-autism-dev-disord",
+   "date": "2026-12-01",
+   "authors": "Alsaidalani R, Rakap S",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43117494/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "state": "NC",
+    "city": "",
+    "country": "United States"
+   },
+   "firstAuthor": "Alsaidalani R",
+   "lastAuthor": "Rakap S"
+  },
+  {
+   "id": "pm-43113857",
+   "title": "Atypical Switching, Not Local Bias: Divided and Focused Attention in Navon Letters Task Among ASD Participants When Salience is Controlled.",
+   "journalKey": "j-autism-dev-disord",
+   "date": "2026-11-30",
+   "authors": "Baisa A, Shalev L",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43113857/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-07",
+   "mesh": [],
+   "geo": {
+    "country": "Israel",
+    "state": "",
+    "city": "Tel-Aviv"
+   },
+   "firstAuthor": "Baisa A",
+   "lastAuthor": "Shalev L"
   }
  ]
 }
