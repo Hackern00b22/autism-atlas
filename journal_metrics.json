@@ -1351,11 +1351,11 @@
  },
  "pcn reports : psychiatry and clinical neurosciences": {
   "name": "PCN reports : psychiatry and clinical neurosciences",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "the australian and new zealand journal of psychiatry": {
   "name": "The Australian and New Zealand journal of psychiatry",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "zeitschrift fur kinder- und jugendpsychiatrie und psychotherapie": {
   "name": "Zeitschrift fur Kinder- und Jugendpsychiatrie und Psychotherapie",
@@ -1429,7 +1429,7 @@
  },
  "hgg advances": {
   "name": "HGG advances",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "international medical case reports journal": {
   "name": "International medical case reports journal",
@@ -1463,11 +1463,11 @@
  },
  "the american journal of occupational therapy : official publication of the american occupational therapy association": {
   "name": "The American journal of occupational therapy : official publication of the American Occupational Therapy Association",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "zhonghua yi xue yi chuan xue za zhi = zhonghua yixue yichuanxue zazhi = chinese journal of medical genetics": {
   "name": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "balkan journal of medical genetics : bjmg": {
   "name": "Balkan journal of medical genetics : BJMG",
@@ -1541,7 +1541,7 @@
  },
  "proceedings of the national academy of sciences of the united states of america": {
   "name": "Proceedings of the National Academy of Sciences of the United States of America",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "american journal of medical genetics. part a": {
   "name": "American journal of medical genetics. Part A",
@@ -1695,11 +1695,11 @@
  },
  "canadian journal of psychiatry. revue canadienne de psychiatrie": {
   "name": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "child psychiatry and human development": {
   "name": "Child psychiatry and human development",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "journal of psychopharmacology (oxford, england)": {
   "name": "Journal of psychopharmacology (Oxford, England)",
@@ -1713,7 +1713,7 @@
  },
  "journal of the formosan medical association = taiwan yi zhi": {
   "name": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "sleep": {
   "name": "Sleep",
@@ -1737,7 +1737,7 @@
  },
  "the journal of neuroscience : the official journal of the society for neuroscience": {
   "name": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "the journal of pediatrics": {
   "name": "The Journal of pediatrics",
@@ -1781,11 +1781,11 @@
  },
  "pharmacology": {
   "name": "Pharmacology",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "plastic and reconstructive surgery": {
   "name": "Plastic and reconstructive surgery",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "probiotics and antimicrobial proteins": {
   "name": "Probiotics and antimicrobial proteins",
@@ -1799,7 +1799,7 @@
  },
  "psychiatry": {
   "name": "Psychiatry",
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-07"
  },
  "the neuroscientist : a review journal bringing neurobiology, neurology and psychiatry": {
   "name": "The Neuroscientist : a review journal bringing neurobiology, neurology and psychiatry",
@@ -1920,5 +1920,85 @@
   "worksCount": 9998,
   "hIndex": 229,
   "citedness2y": 2.99
+ },
+ "australian occupational therapy journal": {
+  "name": "Australian occupational therapy journal",
+  "fetched": "2026-12-07",
+  "openalexId": "S74916569",
+  "openalexName": "Australian Occupational Therapy Journal",
+  "type": "journal",
+  "worksCount": 3911,
+  "hIndex": 91,
+  "citedness2y": 2.91
+ },
+ "glia": {
+  "name": "Glia",
+  "fetched": "2026-12-07",
+  "openalexId": "S147407642",
+  "openalexName": "Glia",
+  "type": "journal",
+  "worksCount": 5781,
+  "hIndex": 250,
+  "citedness2y": 5.5
+ },
+ "ibro neuroscience reports": {
+  "name": "IBRO neuroscience reports",
+  "fetched": "2026-12-07",
+  "openalexId": "S4210237554",
+  "openalexName": "IBRO Neuroscience Reports",
+  "type": "journal",
+  "worksCount": 2985,
+  "hIndex": 34,
+  "citedness2y": 0.4
+ },
+ "ieee journal of biomedical and health informatics": {
+  "name": "IEEE journal of biomedical and health informatics",
+  "fetched": "2026-12-07",
+  "openalexId": "S2495854775",
+  "openalexName": "IEEE Journal of Biomedical and Health Informatics",
+  "type": "journal",
+  "worksCount": 6943,
+  "hIndex": 185,
+  "citedness2y": 9.0
+ },
+ "journal of environmental sciences (china)": {
+  "name": "Journal of environmental sciences (China)",
+  "fetched": "2026-12-07",
+  "openalexId": "S35825460",
+  "openalexName": "Journal of Environmental Sciences",
+  "type": "journal",
+  "worksCount": 9234,
+  "hIndex": 172,
+  "citedness2y": 6.99
+ },
+ "journal of structural biology: x": {
+  "name": "Journal of structural biology: X",
+  "fetched": "2026-12-07",
+  "openalexId": "S4210234285",
+  "openalexName": "Journal of Structural Biology X",
+  "type": "journal",
+  "worksCount": 161,
+  "hIndex": 26,
+  "citedness2y": 3.42
+ },
+ "molecular diversity": {
+  "name": "Molecular diversity",
+  "fetched": "2026-12-07",
+  "openalexId": "S105791650",
+  "openalexName": "Molecular Diversity",
+  "type": "journal",
+  "worksCount": 3087,
+  "hIndex": 83,
+  "citedness2y": 4.99
+ },
+ "psychiatry research. neuroimaging": {
+  "name": "Psychiatry research. Neuroimaging",
+  "fetched": "2026-12-07",
+  "openalexId": "S4210222969",
+  "openalexName": "Psychiatry Research Neuroimaging",
+  "type": "journal",
+  "worksCount": 3866,
+  "hIndex": 158,
+  "citedness2y": 2.94
  }
 }
