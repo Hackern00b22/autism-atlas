@@ -1914,6 +1914,24 @@
     font-size: 11.5px; letter-spacing: 0.04em; color: var(--ink-1); line-height: 1.6;
   }
   .funder-note a { color: var(--gold); }
+  /* A tracked author named in an Ask question: one row that leaves for their
+     profile in the Author Tracker. */
+  .author-hit {
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap; text-decoration: none;
+    margin: 2px 0 10px; padding: 11px 14px; border-radius: 4px;
+    border: 1px solid color-mix(in srgb, var(--neon-cyto) 55%, transparent);
+    background: color-mix(in srgb, var(--neon-cyto) 7%, transparent);
+    transition: background-color 0.15s, border-color 0.15s;
+  }
+  .author-hit:hover { background: color-mix(in srgb, var(--neon-cyto) 16%, transparent); border-color: var(--neon-cyto); }
+  .author-hit .ah-name { color: var(--ink-0); font-size: 15.5px; font-weight: 500; }
+  .author-hit .ah-tag, .author-hit .ah-go, .author-hit .ah-meta {
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  .author-hit .ah-tag { color: var(--neon-cyto); }
+  .author-hit .ah-meta { color: var(--ink-2); text-transform: none; letter-spacing: 0.04em; font-size: 11.5px; flex: 1; min-width: 180px; }
+  .author-hit .ah-go { color: var(--neon-cyto); white-space: nowrap; }
   .funder-note .src { color: var(--ink-2); }
   /* ---- Export ---- */
   .exp-open {
@@ -3403,6 +3421,41 @@ const ARTICLE_BY_ID = { _n: -1, _m: new Map(),
     if (this._n !== ARTICLES.length) { this._m = new Map(ARTICLES.map(a => [a.id, a])); this._n = ARTICLES.length; }
     return this._m.get(id) || this._m.get(String(id).toLowerCase());
   } };
+// Tracked authors (the Author Tracker's roster). A question that names one
+// gets a row above the papers that opens their profile there.
+let TRACKED_AUTHORS = null;
+let trackedState = 'idle';
+function ensureTrackedAuthors() {
+  if (trackedState !== 'idle') return;
+  trackedState = 'loading';
+  fetch(PUBLIC_MODE ? 'authors-data.json' : '/api/authors', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('unavailable'); return r.json(); })
+    .then(d => {
+      TRACKED_AUTHORS = Object.entries(d.authors || {}).map(([key, p]) => ({
+        key, name: p.displayName || key, note: p.note || '',
+        papers: (p.papers || []).length,
+        words: [p.lastName || '', ...(p.foreNames || []), p.displayName || '']
+          .join(' ').toLowerCase().split(/[^a-z\u00c0-\u024f]+/).filter(w => w.length > 1),
+      }));
+      trackedState = 'ready';
+      if (GLOBAL_SEARCH && backdrop.classList.contains('open') && searchEl.value.trim()) renderArticles();
+    })
+    .catch(() => { trackedState = 'unavailable'; });
+}
+// A typed word of three letters or more that starts one of the author's names.
+function authorHitsHtml(q) {
+  if (!GLOBAL_SEARCH || !TRACKED_AUTHORS) return '';
+  const terms = q.split(/\s+/).filter(t => t.length >= 3 && !t.includes(':') && !(ASK && ASK.stop.has(t)));
+  if (!terms.length) return '';
+  return TRACKED_AUTHORS.filter(au => terms.some(t => au.words.some(w => w.startsWith(t)))).map(au =>
+    `<a class="author-hit" href="authors.html?author=${encodeURIComponent(au.key)}" title="Open ${escapeHtml(au.name)} in the Author Tracker">
+      <span class="ah-tag">◈ Tracked author</span>
+      <span class="ah-name">${escapeHtml(au.name)}</span>
+      <span class="ah-meta">${au.papers} paper${au.papers === 1 ? '' : 's'}${au.note ? ' · ' + escapeHtml(au.note) : ''}</span>
+      <span class="ah-go">Open profile →</span>
+    </a>`).join('');
+}
+
 let ASK = null;                // the ranking index, once loaded
 let askIndexState = 'idle';    // idle | loading | ready | unavailable
 let ASK_HITS = {};             // id -> {rel, matched, literal} for the current question
@@ -3575,6 +3628,7 @@ function openGlobalSearch(prefill) {
   ensureAbstracts();
   ensureFunders();
   ensureAskIndex();
+  ensureTrackedAuthors();
   askModeUI(true);
   currentBranch = Object.keys(BRANCHES)[0];
   eyebrowEl.textContent = '// ASK · ALL NODES';
@@ -3583,7 +3637,7 @@ function openGlobalSearch(prefill) {
   subEl.innerHTML =
     ARTICLES.length + ' articles across ' + Object.keys(BRANCHES).length + ' nodes. ' +
     'Ask in plain English — every paper is ranked on its title, MeSH headings and abstract, and related MeSH vocabulary is searched too. ' +
-    'A name, journal or PMID still finds the exact paper. ' +
+    'A name, journal or PMID still finds the exact paper, and a tracked author’s name links to their profile. ' +
     'Narrow by provenance with <code>is:preprint</code>, <code>is:via</code>, ' +
     '<code>is:new</code>, <code>is:shared</code> or <code>via:name</code>.' +
     '<div class="ask-examples">' + ASK_EXAMPLES.map(q =>
@@ -3803,7 +3857,7 @@ function renderArticles() {
         nodes.map(n => escapeHtml(n)).join(', ') + '.' +
         '<br><button onclick="setSearchScope(true)">Search all nodes</button></div>';
     } else {
-      listEl.innerHTML = ask ? askSummaryHtml(ask, list) : '<div class="empty-state">// NO ARTICLES MATCH YOUR FILTERS</div>';
+      listEl.innerHTML = authorHitsHtml(q) + (ask ? askSummaryHtml(ask, list) : '<div class="empty-state">// NO ARTICLES MATCH YOUR FILTERS</div>');
     }
     return;
   }
@@ -3839,7 +3893,7 @@ function renderArticles() {
     }
     html += renderArticleCard(a, allNodes, viewTagSet());
   }
-  listEl.innerHTML = (ask ? askSummaryHtml(ask, list) : '') + funderNoteHtml(allNodes) + html;
+  listEl.innerHTML = authorHitsHtml(q) + (ask ? askSummaryHtml(ask, list) : '') + funderNoteHtml(allNodes) + html;
 }
 
 // With a funder chip on, say how far the atlas's slice falls short of Europe
@@ -5527,7 +5581,7 @@ const DEMO_STEPS = [
   },
   {
     title: 'Ask',
-    text: 'The large ⌕ Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
+    text: 'The large ⌕ Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, a tracked author’s name adds a row that opens their profile in the Author Tracker, and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
     target: () => document.getElementById('modal'),
     run(state) {
       openGlobalSearch();

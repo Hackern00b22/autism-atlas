@@ -870,6 +870,10 @@ async function load() {
   }
   DATA = await res.json();
   await loadSaved();
+  // Deep link: authors.html?author=<key> lands on that profile — the atlas's
+  // Ask sends a tracked author's name here.
+  const want = new URLSearchParams(location.search).get('author');
+  if (want && DATA.authors[want]) SELECTED = want;
   renderRoster();
   renderMeta();
   const keys = Object.keys(DATA.authors);
