@@ -1828,6 +1828,24 @@
     margin: 4px 0 6px; padding-left: 10px;
     border-left: 2px solid var(--line);
   }
+  /* Ask (library-wide): the summary above the list, the why-line on a card
+     and the example chips under the header. */
+  .ask-summary { margin: 2px 0 14px; }
+  .ask-why {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px; letter-spacing: 0.06em; color: var(--ink-2); margin: 3px 0 6px;
+  }
+  .ask-why em { color: var(--neon-cyto); font-style: normal; }
+  .ask-why .ask-rel { --hit-color: var(--neon-immuno); }
+  .modal-sub .ask-examples { margin-top: 10px; }
+  .like-toggle {
+    cursor: pointer; user-select: none; color: var(--ink-2);
+    border: 1px solid rgba(var(--line-rgb), 0.3); border-radius: 4px;
+    padding: 1px 7px; font-size: 11.5px; letter-spacing: 0.08em; white-space: nowrap;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .like-toggle:hover { color: var(--neon-immuno); border-color: var(--neon-immuno); }
   .abs-snip mark {
     background: color-mix(in srgb, var(--neon-immuno) 22%, transparent);
     color: var(--ink-0); border-radius: 2px; padding: 0 2px;
@@ -2000,7 +2018,9 @@
     position: fixed; right: 90px; bottom: 26px; z-index: 90;
     width: 52px; height: 52px; border-radius: 50%; cursor: pointer;
     background: var(--surface-1); border: 1px solid var(--neon-immuno);
-    color: var(--neon-immuno); font-size: 19px; line-height: 1;
+    color: var(--neon-immuno); font-size: 12px; line-height: 1;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
     display: flex; align-items: center; justify-content: center;
     transition: background 0.18s, color 0.18s, box-shadow 0.18s;
   }
@@ -2195,9 +2215,9 @@
   <span class="pipe-bubble-hint" aria-hidden="true">&#9656; Click to open</span>
 </a>
 
-<div class="hint">CLICK A BRANCH NODE · ◈ AUTHORS · ⚕ TRIALS + PATENTS · ◉ WORLD MAP · ⬢ AGENT LAB · ◆ WHAT'S NEW · ⌕ SEARCH · ⇩ EXPORT · ⇩ WEEKLY EXPORT · ESC TO CLOSE</div>
+<div class="hint">CLICK A BRANCH NODE · ◈ AUTHORS · ⚕ TRIALS + PATENTS · ◉ WORLD MAP · ⬢ AGENT LAB · ◆ WHAT'S NEW · ASK · ⇩ EXPORT · ⇩ WEEKLY EXPORT · ESC TO CLOSE</div>
 
-<button class="search-fab" id="search-fab" aria-label="Search every node" title="Search the whole library  ( / )">⌕</button>
+<button class="search-fab" id="search-fab" aria-label="Ask the library" title="Ask — a plain-English question or a keyword, across every node  ( / )">Ask</button>
 <button class="export-fab" id="export-fab" aria-label="Export runs as a table" title="Export runs as CSV, Excel or PDF">&#8615;</button>
 <button class="theme-fab" id="theme-fab" aria-label="Switch between light and dark">&#9682;</button>
 <button class="demo-fab" id="demo-fab" aria-label="Play a guided demo of this page"><span>▶</span></button>
@@ -2426,7 +2446,7 @@
     </div>
 
     <div class="modal-filters">
-      <span class="filter-label">SEARCH</span>
+      <span class="filter-label" id="filter-search-label">SEARCH</span>
       <input type="search" id="filter-search" placeholder="Title, author, abstract, MeSH, PMID, or is:preprint · is:via · is:new · is:shared · funder:marcus" autocomplete="off">
       <label class="scope-toggle" id="filter-scope-label" title="Search every node, not just this one">
         <input type="checkbox" id="filter-scope"> All nodes
@@ -2442,6 +2462,7 @@
       <div class="result-count">
         <span><span id="result-count-n">0</span> ARTICLES</span>
         <div class="sort-toggle">
+          <button class="sort-btn" data-sort="relevance" id="sort-relevance" style="display:none;" title="Best match for the question first">Relevance</button>
           <button class="sort-btn active" data-sort="priority">Priority</button>
           <button class="sort-btn" data-sort="date-desc">Newest</button>
           <button class="sort-btn" data-sort="date-asc">Oldest</button>
@@ -2483,7 +2504,7 @@ const TIER_COLORS = new Proxy({}, { get: (_, k) => tierColor(k) });
 // Each node shows the tabs that fit its topic (NODE_TAGS) — sets overlap
 // where the science does, e.g. microglia sits under both immune nodes and
 // Neuroscience. The eight THERAPEUTIC keys are the cross-node set: they are
-// what What's New, the library search and Bookmarks draw, and they mirror
+// what What's New, Ask (the library-wide search) and Bookmarks draw, and they mirror
 // modality.py, which tags the funding / trials / press lanes server-side —
 // extend those eight in both places in step. Patterns lean inclusive: an
 // over-tag shows one odd paper, an under-tag silently hides a relevant one.
@@ -3320,6 +3341,7 @@ function renderBranchSub(branchKey) {
 }
 function openBranchModal(branchKey) {
   GLOBAL_SEARCH = false;
+  askModeUI(false);
   ensureAbstracts();
   ensureFunders();
   scopeLabelEl.style.display = '';   // restore the toggle global search hides
@@ -3340,26 +3362,230 @@ function openBranchModal(branchKey) {
   backdrop.classList.add('open');
 }
 
-// Library-wide search. Reuses the results modal rather than duplicating it, so
-// tier chips, date range, sorting and the provenance tokens all behave exactly
-// as they do inside a node. `currentBranch` is still set because the render
-// path guards on it, but with scope forced on it is never used for filtering —
-// and the scope toggle is hidden, since "all nodes" is the whole mode here.
+// Ask — the library-wide search. Reuses the results modal rather than
+// duplicating it, so tier chips, date range, sorting and the provenance tokens
+// all behave exactly as they do inside a node. `currentBranch` is still set
+// because the render path guards on it, but with scope forced on it is never
+// used for filtering — and the scope toggle is hidden, since "all nodes" is
+// the whole mode here.
+//
+// What makes it Ask rather than a filter box: free text is ranked, not ANDed.
+// The Agent Lab's Ask tab posts the question to recommend.py; that needs a
+// server and an owner, so here the same BM25 (title ×3, MeSH ×2, abstract ×1,
+// one round of MeSH feedback) runs in the page over ask-index.json — served
+// by serve.py, baked by publish.py — and works on the static public copy too.
 let GLOBAL_SEARCH = false;
+const SEARCH_PLACEHOLDER = searchEl.getAttribute('placeholder');
+const ASK_PLACEHOLDER = 'Ask in plain English, or type a name, journal or PMID — e.g. does inflammation cause autism';
+const ASK_EXAMPLES = ['gut bacteria and behaviour', 'does inflammation cause autism',
+                      'oxytocin randomized trial', 'eye tracking in toddlers'];
+
+function setSort(key) {
+  currentSort = key;
+  document.querySelectorAll('.sort-btn').forEach(b => b.classList.toggle('active', b.dataset.sort === key));
+}
+function askModeUI(on) {
+  document.getElementById('sort-relevance').style.display = on ? '' : 'none';
+  searchEl.setAttribute('placeholder', on ? ASK_PLACEHOLDER : SEARCH_PLACEHOLDER);
+  document.getElementById('filter-search-label').textContent = on ? 'ASK' : 'SEARCH';
+  if (on) setSort('relevance');
+  else if (currentSort === 'relevance') setSort('priority');
+}
+
+// id -> article, rebuilt whenever the library changes size (an Agent Lab add).
+const ARTICLE_BY_ID = { _n: -1, _m: new Map(),
+  get(id) {
+    if (this._n !== ARTICLES.length) { this._m = new Map(ARTICLES.map(a => [a.id, a])); this._n = ARTICLES.length; }
+    return this._m.get(id) || this._m.get(String(id).toLowerCase());
+  } };
+let ASK = null;                // the ranking index, once loaded
+let askIndexState = 'idle';    // idle | loading | ready | unavailable
+let ASK_HITS = {};             // id -> {rel, matched, literal} for the current question
+function ensureAskIndex() {
+  if (askIndexState !== 'idle') return;
+  askIndexState = 'loading';
+  fetch('ask-index.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('unavailable'); return r.json(); })
+    .then(d => {
+      const terms = d.terms, docs = new Map(), df = new Map();
+      let total = 0;
+      for (const [id, flat] of Object.entries(d.docs)) {
+        const tf = new Map(); let len = 0;
+        for (let i = 0; i < flat.length; i += 2) {
+          const w = terms[flat[i]];
+          tf.set(w, flat[i + 1]); len += flat[i + 1];
+          df.set(w, (df.get(w) || 0) + 1);
+        }
+        docs.set(id, { tf, len: len || 1 });
+        total += len || 1;
+      }
+      ASK = { docs, df, n: docs.size, avglen: docs.size ? total / docs.size : 1,
+              stop: new Set(d.stop), block: new Set(d.block),
+              k1: d.k1, b: d.b, expandFrom: d.expandFrom, expandTerms: d.expandTerms, expandWeight: d.expandWeight };
+      askIndexState = 'ready';
+      if (GLOBAL_SEARCH && backdrop.classList.contains('open')) renderArticles();
+    })
+    // Without the index Ask still works as the plain all-nodes filter.
+    .catch(() => { askIndexState = 'unavailable'; });
+}
+
+// Mirrors recommend.py's _norm/_tokens — the index was built with those, so a
+// question has to be folded the same way or it silently misses.
+function askNorm(w) {
+  if (w.length > 4 && w.endsWith('ies')) w = w.slice(0, -3) + 'y';
+  else if (w.length > 3 && w.endsWith('s') && !/(ss|us|is)$/.test(w)) w = w.slice(0, -1);
+  if (w.length > 5) {
+    if (w.endsWith('isation')) w = w.slice(0, -7) + 'ization';
+    else if (w.endsWith('ised')) w = w.slice(0, -4) + 'ized';
+    else if (w.endsWith('ise')) w = w.slice(0, -3) + 'ize';
+    else if (w.endsWith('oural')) w = w.slice(0, -5) + 'oral';
+    else if (w.endsWith('our')) w = w.slice(0, -3) + 'or';
+    else if (w.startsWith('pae')) w = 'pe' + w.slice(3);
+    else if (w.startsWith('oes') || w.startsWith('hae')) w = w.slice(1);
+  }
+  return w;
+}
+function askTokens(text) {
+  return ((text || '').toLowerCase().match(/[a-z0-9][a-z0-9\-]*/g) || [])
+    .filter(w => w.length > 2 && !ASK.stop.has(w)).map(askNorm);
+}
+function askScore(weights) {          // Map(term -> weight) -> Map(id -> {score, matched})
+  const out = new Map();
+  for (const [id, d] of ASK.docs) {
+    let total = 0; const matched = [];
+    for (const [term, weight] of weights) {
+      const f = d.tf.get(term);
+      if (!f) continue;
+      const n = ASK.df.get(term) || 0;
+      const idf = Math.log(1 + (ASK.n - n + 0.5) / (n + 0.5));
+      total += weight * idf * (f * (ASK.k1 + 1)) / (f + ASK.k1 * (1 - ASK.b + ASK.b * d.len / ASK.avglen));
+      if (weight >= 1) matched.push(term);
+    }
+    if (total > 0) out.set(id, { score: total, matched });
+  }
+  return out;
+}
+function askRank(text, expand) {
+  const typed = [...new Set(askTokens(text))];
+  if (!typed.length) return { terms: [], expanded: [], scores: new Map() };
+  const weights = new Map(typed.map(t => [t, 1]));
+  let scores = askScore(weights);
+  let expanded = [];
+  if (expand && scores.size) {
+    // MeSH descriptors recurring across the top hits, minus what was typed.
+    const top = [...scores.entries()].sort((a, b) => b[1].score - a[1].score).slice(0, ASK.expandFrom);
+    const counts = new Map();
+    for (const [id] of top) {
+      const a = ARTICLE_BY_ID.get(id);
+      for (const heading of (a && a.mesh) || []) {
+        for (const w of askTokens(heading)) {
+          if (!weights.has(w) && !ASK.block.has(w)) counts.set(w, (counts.get(w) || 0) + 1);
+        }
+      }
+    }
+    expanded = [...counts.entries()].filter(([, c]) => c >= 2)
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, ASK.expandTerms).map(([w]) => w);
+    if (expanded.length) {
+      expanded.forEach(t => weights.set(t, ASK.expandWeight));
+      scores = askScore(weights);
+    }
+  }
+  return { terms: typed, expanded, scores };
+}
+
+// One question -> who is in the result set and how well each fits. Tokens with
+// a colon stay hard filters (is:preprint, via:name, funder:…); `like:<id>` is
+// More-like-this; everything else is the question. A paper that literally
+// contains every typed word — a surname, a journal, a PMID — always makes the
+// list and outranks the merely related, so nothing the old exact search found
+// is lost.
+function askQuery(q) {
+  const parts = q.split(/\s+/).filter(Boolean);
+  const likeTok = parts.find(t => t.startsWith('like:'));
+  const filters = parts.filter(t => t.includes(':') && !t.startsWith('like:'));
+  const text = parts.filter(t => !t.includes(':'));
+  const seed = likeTok ? ARTICLE_BY_ID.get(q.slice(q.indexOf('like:') + 5).split(/\s+/)[0]) : null;
+  if (!seed && !text.length) return null;          // filters only — nothing to rank
+  const rank = seed
+    ? askRank(seed.title + ' ' + (seed.mesh || []).join(' '), false)
+    : askRank(text.join(' '), true);
+  let best = 0;
+  rank.scores.forEach(v => { if (v.score > best) best = v.score; });
+  const hits = new Map();
+  for (const a of ARTICLES) {
+    if (seed && a.id === seed.id) continue;
+    if (!filters.every(t => matchesTerm(a, t))) continue;
+    const r = rank.scores.get(a.id);
+    const literal = !seed && text.every(t => matchesTerm(a, t));
+    // A paper reached only through the feedback vocabulary has to earn its
+    // place — otherwise one broad MeSH word ("behavior") lists half the library.
+    if (r && !r.matched.length && !literal && r.score < 0.3 * best) continue;
+    const score = (r ? r.score : 0) + (literal ? (best || 1) : 0);
+    if (score > 0) hits.set(a.id, { score, matched: r ? r.matched : [], literal });
+  }
+  // A long title shares some word with nearly every paper; the neighbours
+  // worth reading are the closest few.
+  if (seed && hits.size > 30) {
+    [...hits.entries()].sort((a, b) => b[1].score - a[1].score).slice(30).forEach(([id]) => hits.delete(id));
+  }
+  let top = 0;
+  hits.forEach(v => { if (v.score > top) top = v.score; });
+  hits.forEach(v => { v.rel = top ? v.score / top : 0; });
+  return { hits, terms: rank.terms, expanded: rank.expanded, seed, text };
+}
+
+// Says what was found in words, the way the Agent Lab's Ask does.
+function askSummaryHtml(ask, list) {
+  const what = ask.seed
+    ? 'papers most like <b>' + escapeHtml(ask.seed.title.replace(/\.$/, '')) + '</b>'
+    : '<span class="ask-terms">' + (ask.terms.length ? ask.terms : ask.text).map(escapeHtml).join(', ') + '</span>';
+  if (!list.length) {
+    return '<div class="ask-a-text ask-summary">Nothing in the library matches ' + what +
+           '. Try fewer or more common words' + (activeTiers.size || activeMods.size || activeFunders.size || fromEl.value || toEl.value ? ', or clear the filters above' : '') + '.</div>';
+  }
+  const per = {};
+  list.forEach(a => { per[a.branch] = (per[a.branch] || 0) + 1; });
+  const byBranch = Object.entries(per).filter(([k]) => BRANCHES[k]).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  let s = '<b>' + list.length + '</b> of ' + ARTICLES.length + ' articles ' + (ask.seed ? 'shown as the ' : 'match ') + what;
+  if (ask.expanded.length) s += ' <span class="ask-dim">(also searched ' + ask.expanded.map(escapeHtml).join(', ') + ')</span>';
+  s += '. ';
+  if (byBranch.length) {
+    s += 'Concentrated in ' + byBranch.map(([k, v]) => '<b>' + escapeHtml(BRANCHES[k].label) + '</b> (' + v + ')').join(', ') + '. ';
+  }
+  s += '<span class="ask-dim">' + (currentSort === 'relevance' ? 'Best match first.' : 'Sort by Relevance for best match first.') + '</span>';
+  return '<div class="ask-a-text ask-summary">' + s + '</div>';
+}
+
+function askMoreLike(id) {
+  searchEl.value = 'like:' + id;
+  setSort('relevance');
+  renderArticles();
+  listEl.scrollTop = 0;
+  const body = listEl.closest('.modal-body'); if (body) body.scrollTop = 0;
+}
 
 function openGlobalSearch(prefill) {
   GLOBAL_SEARCH = true;
   ensureAbstracts();
   ensureFunders();
+  ensureAskIndex();
+  askModeUI(true);
   currentBranch = Object.keys(BRANCHES)[0];
-  eyebrowEl.textContent = '// SEARCH · ALL NODES';
+  eyebrowEl.textContent = '// ASK · ALL NODES';
   eyebrowEl.style.color = 'var(--neon-immuno)';
-  titleEl.textContent = 'Search the whole library';
+  titleEl.textContent = 'Ask the library';
   subEl.innerHTML =
-    ARTICLES.length + ' articles across ' + Object.keys(BRANCHES).length + ' nodes — ' +
-    'matched on title, authors, journal, MeSH headings and full abstracts. ' +
-    'Filter by provenance with <code>is:preprint</code>, <code>is:via</code>, ' +
-    '<code>is:new</code>, <code>is:shared</code> or <code>via:name</code> — terms combine.';
+    ARTICLES.length + ' articles across ' + Object.keys(BRANCHES).length + ' nodes. ' +
+    'Ask in plain English — every paper is ranked on its title, MeSH headings and abstract, and related MeSH vocabulary is searched too. ' +
+    'A name, journal or PMID still finds the exact paper. ' +
+    'Narrow by provenance with <code>is:preprint</code>, <code>is:via</code>, ' +
+    '<code>is:new</code>, <code>is:shared</code> or <code>via:name</code>.' +
+    '<div class="ask-examples">' + ASK_EXAMPLES.map(q =>
+      '<button class="ask-chip" data-q="' + escapeHtml(q) + '">' + escapeHtml(q) + '</button>').join('') + '</div>';
+  subEl.querySelectorAll('.ask-chip').forEach(c => c.addEventListener('click', () => {
+    searchEl.value = c.dataset.q; setSort('relevance'); renderArticles(); searchEl.focus();
+  }));
   modal.style.setProperty('--accent', 'var(--neon-immuno)');
   searchEl.value = prefill || '';
   fromEl.value = ''; toEl.value = '';
@@ -3532,11 +3758,20 @@ function renderArticles() {
   if (activeTiers.size > 0) list = list.filter(a => activeTiers.has(a.priority));
   if (activeMods.size > 0) list = list.filter(a => (a.tags || []).some(m => activeMods.has(m)));
   if (activeFunders.size > 0) list = list.filter(a => a.funders && [...activeFunders].some(k => a.funders[k]));
-  if (q) list = list.filter(a => matchesQuery(a, q));
+  // Ask mode ranks the question instead of ANDing its words (see askQuery).
+  const ask = (q && GLOBAL_SEARCH && ASK) ? askQuery(q) : null;
+  ASK_HITS = {};
+  if (ask) {
+    list = list.filter(a => ask.hits.has(a.id));
+    ask.hits.forEach((v, id) => { ASK_HITS[id] = v; });
+  } else if (q) list = list.filter(a => matchesQuery(a, q));
   if (fromD) list = list.filter(a => new Date(a.date) >= fromD);
   if (toD)   list = list.filter(a => new Date(a.date) <= toD);
 
-  switch (currentSort) {
+  // Relevance only means something while a question is being ranked.
+  const sortKey = (currentSort === 'relevance' && !ask) ? 'priority' : currentSort;
+  switch (sortKey) {
+    case 'relevance': list.sort((a, b) => ASK_HITS[b.id].score - ASK_HITS[a.id].score || b.date.localeCompare(a.date)); break;
     case 'priority': list.sort((a, b) => a.priorityRank - b.priorityRank || b.date.localeCompare(a.date)); break;
     case 'date-desc': list.sort((a, b) => b.date.localeCompare(a.date)); break;
     case 'date-asc':  list.sort((a, b) => a.date.localeCompare(b.date)); break;
@@ -3563,7 +3798,7 @@ function renderArticles() {
         nodes.map(n => escapeHtml(n)).join(', ') + '.' +
         '<br><button onclick="setSearchScope(true)">Search all nodes</button></div>';
     } else {
-      listEl.innerHTML = '<div class="empty-state">// NO ARTICLES MATCH YOUR FILTERS</div>';
+      listEl.innerHTML = ask ? askSummaryHtml(ask, list) : '<div class="empty-state">// NO ARTICLES MATCH YOUR FILTERS</div>';
     }
     return;
   }
@@ -3571,7 +3806,9 @@ function renderArticles() {
   // Cards that matched only in deep fields get their evidence attached.
   SNIPS = {};
   if (q) {
-    const terms = q.split(/\s+/).filter(Boolean);
+    // In Ask the evidence should be a word that carried the question, not "and".
+    let terms = q.split(/\s+/).filter(Boolean);
+    if (ask) terms = terms.filter(t => t.length > 2 && !ASK.stop.has(t));
     for (const a of list) {
       const s = deepMatchSnippet(a, terms);
       if (s) SNIPS[a.id] = s;
@@ -3581,7 +3818,7 @@ function renderArticles() {
   // When sorting by priority, insert a divider between boosted and non-boosted
   let html = '';
   let dividerInserted = false;
-  const showDivider = currentSort === 'priority' && activeTiers.size === 0;
+  const showDivider = sortKey === 'priority' && activeTiers.size === 0;
   const anyBoosted = list.some(a => a.isBoosted);
 
   for (const a of list) {
@@ -3597,7 +3834,7 @@ function renderArticles() {
     }
     html += renderArticleCard(a, allNodes, viewTagSet());
   }
-  listEl.innerHTML = funderNoteHtml(allNodes) + html;
+  listEl.innerHTML = (ask ? askSummaryHtml(ask, list) : '') + funderNoteHtml(allNodes) + html;
 }
 
 // With a funder chip on, say how far the atlas's slice falls short of Europe
@@ -3727,6 +3964,7 @@ function renderArticleCard(a, showNode, tagSet) {
     <a class="article tier-${a.priority}${a.isBoosted ? ' boosted' : ''}" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
       <div class="priority-badge${a.isBoosted ? ' boosted' : ''}">${escapeHtml(tierLabel)}</div>
       <div class="article-title">${escapeHtml(a.title)}</div>
+      ${ASK_HITS[a.id] ? `<div class="ask-why"><span class="ask-rel" title="relevance ${Math.round(ASK_HITS[a.id].rel * 100)}%"><i style="width:${Math.round(ASK_HITS[a.id].rel * 100)}%"></i></span><span>${ASK_HITS[a.id].matched.length ? 'matched ' + ASK_HITS[a.id].matched.map(t => `<em>${escapeHtml(t)}</em>`).join(', ') : (ASK_HITS[a.id].literal ? 'exact match' : 'related by topic')}${ASK_HITS[a.id].literal && ASK_HITS[a.id].matched.length ? ' · every word present' : ''}</span></div>` : ''}
       ${SNIPS[a.id] ? `<div class="abs-snip"><span class="snip-kind">${SNIPS[a.id].kind === 'mesh' ? 'MeSH' : SNIPS[a.id].kind === 'authors' ? 'Authors' : 'Abstract'}</span>${escapeHtml(SNIPS[a.id].pre)}<mark>${escapeHtml(SNIPS[a.id].hit)}</mark>${escapeHtml(SNIPS[a.id].post)}</div>` : ''}
       <div class="article-meta">
         <span class="bm-toggle${isBookmarked(a.id) ? ' on' : ''}" role="button" aria-label="Bookmark this article" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();this.click();}" title="Bookmark this article"
@@ -3737,6 +3975,8 @@ function renderArticleCard(a, showNode, tagSet) {
           <span class="fb-down${fbState(a.id) === -1 ? ' on' : ''}" role="button" aria-label="Mark not relevant" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();this.click();}" title="Not relevant — teach this node to avoid these"
                 onclick="event.preventDefault();event.stopPropagation();nodeFeedback('${a.id}',-1,this);">👎</span>
         </span>
+        ${GLOBAL_SEARCH && ASK ? `<span class="like-toggle" role="button" aria-label="Find papers like this one" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();this.click();}" title="Rank the library against this paper's title and MeSH headings"
+              onclick="event.preventDefault();event.stopPropagation();askMoreLike('${a.id}');">≈ More like this</span>` : ''}
         ${node ? `<span class="node-badge">${escapeHtml(node)}</span>` : ''}
         ${homeNode ? `<span class="node-badge also" title="Also relevant here — filed under ${escapeHtml(homeNode)}">◇ ${escapeHtml(homeNode)}</span>` : ''}
         <span class="journal">${escapeHtml(a.journalName)}</span>
@@ -3781,9 +4021,7 @@ clearEl.addEventListener('click', () => {
 
 document.querySelectorAll('.sort-btn').forEach(btn => {
   btn.addEventListener('click', () => {
-    document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    currentSort = btn.dataset.sort;
+    setSort(btn.dataset.sort);
     renderArticles();
   });
 });
@@ -5209,7 +5447,7 @@ const demoBigBranch = () => nodes.filter(n => n.type === 'branch' && isActive(n)
 const DEMO_STEPS = [
   {
     title: 'ASD Research Atlas',
-    text: 'A live map of autism research: six branches of the field orbiting one core, fed weekly from PubMed. This tour visits every module — the map, the branch views, search, bookmarks, exports and the Authors, Press, NIH, Trials + Patents and World Map tabs. Click anywhere to skip ahead, Esc to leave.',
+    text: 'A live map of autism research: six branches of the field orbiting one core, fed weekly from PubMed. This tour visits every module — the map, the branch views, Ask, bookmarks, exports and the Authors, Press, NIH, Trials + Patents and World Map tabs. Click anywhere to skip ahead, Esc to leave.',
   },
   {
     title: 'Live totals & weekly export',
@@ -5283,14 +5521,21 @@ const DEMO_STEPS = [
     run() { closeModal(); },
   },
   {
-    title: 'Search the whole library',
-    text: 'The ⌕ button (or the / key) searches every node at once — titles, every listed author, journal, MeSH headings and full abstracts, with a snippet showing why a card matched. is:preprint, is:new, is:via and via:name narrow by provenance.',
+    title: 'Ask',
+    text: 'The Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
     target: () => document.getElementById('modal'),
-    run(state) { openGlobalSearch(); state.undo.push(() => closeModal()); },
+    run(state) {
+      openGlobalSearch();
+      state.timers.push(setTimeout(() => {
+        searchEl.value = 'gut bacteria and behaviour';
+        renderArticles();
+      }, 1500));
+      state.undo.push(() => closeModal());
+    },
   },
   {
     title: 'Bookmarks',
-    text: 'Papers you star — in a branch, in search, or from the Author Tracker — collect in one reading list that survives between visits. On the hosted copy the owner’s list is shared with every account; members add their own on top.',
+    text: 'Papers you star — in a branch, in Ask, or from the Author Tracker — collect in one reading list that survives between visits. On the hosted copy the owner’s list is shared with every account; members add their own on top.',
     target: () => document.getElementById('bm-button'),
   },
   {
@@ -5310,7 +5555,7 @@ const DEMO_STEPS = [
   },
   {
     title: 'Agent Lab',
-    text: 'The owner’s console, in three tabs: Agent Run previews what the weekly agent would add before anything is saved; Manual Search queries PubMed directly and files results into any branch; Ask answers a plain-language question from the library and shows why each paper matched.',
+    text: 'The owner’s console, in three tabs: Agent Run previews what the weekly agent would add before anything is saved; Manual Search queries PubMed directly and files results into any branch; Ask is the same library ranking as the Ask button, as a running question-and-answer log.',
     when: () => !PUBLIC_MODE,
     target: () => document.querySelector('#lab-backdrop .lab-modal'),
     run(state) {
@@ -5515,7 +5760,7 @@ document.getElementById('theme-fab').addEventListener('click', () => {
   applyTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
 });
 document.getElementById('demo-fab').addEventListener('click', demoStart);
-// "/" opens library-wide search, unless you're already typing somewhere.
+// "/" opens Ask (library-wide search), unless you're already typing somewhere.
 document.addEventListener('keydown', (e) => {
   if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
   const t = e.target;
