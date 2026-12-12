@@ -2175,6 +2175,178 @@
       transition-duration: 0.01ms !important;
     }
   }
+
+  /* FIRST-VISIT POINTER — shown once per account, right after the first
+     sign-in: a small callout whose arrow sits on the ▶ tour button. */
+  .tour-hint {
+    position: fixed; z-index: 95; width: 300px; max-width: calc(100vw - 24px);
+    background: var(--bg-1); border: 1px solid var(--neon-cyto); border-radius: 8px;
+    padding: 14px 16px 12px; box-shadow: 0 0 34px rgba(255, 43, 214, 0.28), 0 14px 40px rgba(0, 0, 0, 0.45);
+    opacity: 0; transform: translateY(8px); transition: opacity 0.3s, transform 0.3s;
+  }
+  .tour-hint.show { opacity: 1; transform: none; }
+  .tour-hint::after {
+    content: ''; position: absolute; bottom: -7px; left: var(--arrow-x, 50%); width: 12px; height: 12px;
+    margin-left: -6px; background: var(--bg-1); transform: rotate(45deg);
+    border-right: 1px solid var(--neon-cyto); border-bottom: 1px solid var(--neon-cyto);
+  }
+  .tour-hint .th-eyebrow { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--neon-cyto); }
+  .tour-hint .th-title { font-size: 16px; font-weight: 500; color: var(--ink-0); margin: 5px 0 4px; }
+  .tour-hint .th-text { font-size: 13.5px; line-height: 1.5; color: var(--ink-1); }
+  .tour-hint .th-row { display: flex; gap: 8px; margin-top: 12px; }
+  .tour-hint button {
+    font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase;
+    padding: 9px 12px; border-radius: 4px; cursor: pointer; background: transparent; white-space: nowrap;
+    border: 1px solid rgba(var(--line-rgb), 0.3); color: var(--ink-1);
+  }
+  .tour-hint button.go { background: var(--neon-cyto); border-color: var(--neon-cyto); color: var(--on-accent); flex: 1; }
+  .demo-fab.hinted { animation: fab-hint 1.4s ease-in-out infinite; }
+  @keyframes fab-hint {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255, 43, 214, 0.55), 0 0 18px rgba(255, 43, 214, 0.4); }
+    50%      { box-shadow: 0 0 0 12px rgba(255, 43, 214, 0), 0 0 30px rgba(255, 43, 214, 0.6); }
+  }
+  body.demo-on .tour-hint { display: none; }
+  @media (prefers-reduced-motion: reduce) { .demo-fab.hinted { animation: none; box-shadow: 0 0 0 3px rgba(255, 43, 214, 0.6); } }
+
+  /* ================= RESPONSIVE ================= */
+  /* Wide monitors: the graph itself scales in resize(); the chrome grows a
+     little so it doesn't look stranded in the corners of a 27"+ display. */
+  .lg-short { display: none; }
+  @media (min-width: 2000px) {
+    .hud { padding: 28px 44px; }
+    .brand { font-size: 14px; } .brand .title { font-size: 27px; }
+    .meta { font-size: 13px; }
+    .hud .nav-toolbar > * { font-size: 13.5px; padding: 10px 15px; }
+    .legend { left: 44px; bottom: 44px; padding: 22px 24px; min-width: 300px; }
+    .legend h3 { font-size: 12.5px; } .legend-item { font-size: 15.5px; padding: 6px 0; } .legend-count { font-size: 13px; }
+    .pipe-bubble { left: 52px; top: 150px; width: 170px; }
+    .pipe-bubble.geo { top: 350px; }
+    .pipe-bubble-disc { width: 84px; height: 84px; font-size: 36px; }
+    .geo-icon { width: 62px; height: 40px; }
+    .pipe-bubble-label { font-size: 13.5px; }
+    .hint { font-size: 12.5px; }
+  }
+  /* Tablets and small laptops: the toolbar is on its own row(s), so the
+     satellites hang from wherever the header actually ends. */
+  @media (max-width: 1150px) {
+    .hud { padding: 18px 24px; }
+    .legend { left: 24px; bottom: 24px; }
+    /* satellites become two pills under the header, one at each edge */
+    .pipe-bubble, .pipe-bubble.geo {
+      top: calc(var(--hud-h, 190px) + 2px); width: auto; flex-direction: row; gap: 9px; align-items: center;
+    }
+    .pipe-bubble { left: 24px; }
+    .pipe-bubble.geo { left: auto; right: 24px; }
+    .pipe-bubble-disc { width: 44px; height: 44px; font-size: 20px; animation: none; }
+    .pipe-bubble-disc::after { inset: 4px; }
+    .geo-icon { width: 34px; height: 22px; }
+    .pipe-bubble-label { font-size: 11.5px; }
+    .pipe-bubble-hint { display: none; }
+  }
+  @media (hover: none) {
+    .pipe-bubble-hint { display: none; }
+    /* comfortable touch targets */
+    .hud .nav-toolbar > * { min-height: 40px; }
+    .modal-close { min-width: 40px; min-height: 40px; }
+  }
+  /* Phones (and a phone on its side). */
+  @media (max-width: 720px), (max-height: 520px) {
+    .corner { display: none; }
+    .hud { padding: 10px 14px 8px; gap: 6px 10px; flex-wrap: wrap; row-gap: 6px; align-items: flex-end; }
+    .hud .brand { flex: 1 1 0; min-width: 0; font-size: 9px; letter-spacing: 0.16em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand .title { font-size: 17px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hud .meta { order: 2; flex: 0 1 auto; font-size: 9.5px; letter-spacing: 0.1em; line-height: 1.55; }
+    .hud .meta .ml, .hud .meta .wk-export, .hud .meta .acct-links { display: block; white-space: nowrap; }
+    .hud .meta br, .hud .meta .ml.ml-opt { display: none; }
+    .hud .meta .ml-user { max-width: 44vw; overflow: hidden; text-overflow: ellipsis; }
+    /* one swipeable row of buttons, bleeding to both screen edges */
+    .hud > .nav-toolbar {
+      order: 3; flex: 0 0 auto; width: calc(100% + 28px); margin: 0 -14px; padding: 2px 14px 4px;
+      flex-wrap: nowrap; justify-content: flex-start; gap: 8px;
+      overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;
+      scrollbar-width: none; pointer-events: auto;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 26px), transparent 100%);
+              mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 26px), transparent 100%);
+    }
+    .hud > .nav-toolbar::-webkit-scrollbar { display: none; }
+    .hud .nav-toolbar > * { font-size: 11px; letter-spacing: 0.1em; padding: 8px 11px; white-space: nowrap; }
+    .pipe-bubble, .pipe-bubble.geo { top: calc(var(--hud-h, 130px) + 6px); gap: 7px; }
+    .pipe-bubble { left: 14px; }
+    .pipe-bubble.geo { right: 14px; }
+    .pipe-bubble-disc { width: 34px; height: 34px; font-size: 16px; }
+    .pipe-bubble-disc::after { inset: 3px; }
+    .geo-icon { width: 26px; height: 17px; }
+    .pipe-bubble-label { font-size: 10px; letter-spacing: 0.06em; padding: 4px 7px; }
+    .pipe-bubble-hint { display: none; }
+    /* legend: a pill bottom-left that opens upward into the full list */
+    .legend { left: 12px; bottom: 12px; padding: 0; min-width: 0; max-width: calc(100vw - 24px); border-radius: 22px; }
+    .legend h3 { margin: 0; padding: 0 14px; height: 44px; display: flex; align-items: center; cursor: pointer;
+                 font-size: 10.5px; letter-spacing: 0.16em; color: var(--ink-1); }
+    .lg-full { display: none; } .lg-short { display: inline; }
+    .lg-short i { font-style: normal; display: inline-block; margin-left: 4px; transition: transform 0.2s; }
+    .legend .legend-item { display: none; }
+    .legend.open { z-index: 96; border-radius: 10px; width: calc(100vw - 24px); display: flex; flex-direction: column-reverse; padding: 6px 0 0;
+                   background: var(--bg-1); max-height: calc(100dvh - 24px); overflow-y: auto; }
+    .legend.open h3 { border-top: 1px solid rgba(var(--line-rgb), 0.12); margin-top: 4px; }
+    .legend.open .lg-short i { transform: rotate(180deg); }
+    .legend.open .legend-item { display: flex; padding: 11px 16px; font-size: 15px; order: 1; }
+    .legend.open { flex-direction: column; }
+    .legend.open h3 { order: 2; }
+    /* round buttons: one compact row bottom-right, Ask above it */
+    .rep-fab, .export-fab, .theme-fab, .demo-fab { width: 44px; height: 44px; bottom: 12px; font-size: 16px; }
+    .rep-fab { right: 12px; } .export-fab { right: 62px; } .theme-fab { right: 112px; } .demo-fab { right: 162px; font-size: 14px; }
+    .search-fab { right: 12px; bottom: 66px; width: 58px; height: 58px; }
+    .search-fab svg { width: 24px; height: 24px; }
+    .search-fab small { font-size: 8.5px; }
+    /* pop-ups fill the screen */
+    .modal-backdrop { padding: 0; align-items: stretch; }
+    .modal-backdrop > * { max-width: none !important; max-height: none !important; height: 100%; border-radius: 0 !important; border-left: 0; border-right: 0; }
+    .modal-header { padding: 12px 16px; flex-wrap: wrap; gap: 8px; align-items: flex-start; position: relative; }
+    .modal-header .modal-title-block { flex: 1 1 100%; min-width: 0; padding-right: 52px; }
+    .modal-header .modal-close { position: absolute; top: 10px; right: 12px; margin: 0; }
+    .modal-title { font-size: 20px; }
+    /* The node pop-up stacks a header, four filter rows and the list. With
+       only the list scrolling there was no room left for it on a phone, so
+       the whole sheet scrolls and each chip row swipes sideways instead. */
+    .modal-backdrop > .modal { display: block; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+    .modal > .modal-header { position: sticky; top: 0; z-index: 3; background: var(--bg-1); }
+    .modal .modal-body { overflow: visible; max-height: none; }
+    .modal .agent-banner { display: none; }
+    .priority-filters { padding: 9px 16px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .priority-filters::-webkit-scrollbar { display: none; }
+    .priority-filters > * { flex: none; white-space: nowrap; }
+    .modal-filters { padding: 10px 16px; gap: 8px; }
+    .modal-filters input[type="search"] { flex: 1 1 100%; min-width: 0; }
+    .modal-filters input[type="date"] { flex: 1 1 0; min-width: 0; }
+    .modal-body, .def-body, .lab-body { padding-left: 16px !important; padding-right: 16px !important; }
+    .lab-tabs { padding: 0 8px; }
+    .lab-ssl-bar { flex-wrap: wrap; margin-left: 16px; margin-right: 16px; }
+    .lab-ssl-text, .lab-ssl-text code { overflow-wrap: anywhere; word-break: break-word; min-width: 0; }
+    .lab-controls input[type="search"], .ask-controls input[type="search"] { min-width: 0; flex: 1 1 100%; }
+    .result-count { flex-wrap: wrap; gap: 8px; }
+    .sort-toggle { overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+    .sort-toggle > * { flex: none; }
+    .exp-controls { flex-wrap: wrap; }
+    .exp-field { flex: 1 1 100%; min-width: 0; }
+    .exp-field select { min-width: 0; max-width: 100%; flex: 1 1 0; }
+    .exp-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .rep-item { grid-template-columns: 1fr; gap: 2px; }
+    /* iOS zooms the page when a focused field's text is under 16px */
+    input, select, textarea { font-size: 16px !important; }
+    .demo-card { width: auto !important; left: 12px !important; right: 12px !important; max-width: none; }
+  }
+  @media (max-width: 350px) {
+    .theme-fab { display: none; } .demo-fab { right: 112px; }
+  }
+  /* A phone on its side has almost no height: drop the eyebrow and the
+     stats so the graph keeps most of the screen. */
+  @media (max-height: 520px) {
+    .hud { flex-wrap: nowrap; align-items: center; }
+    .hud .brand { font-size: 0; flex: 0 0 auto; } .brand .title { font-size: 17px; margin: 0; }
+    .hud .meta .ml { display: none; }
+    .hud > .nav-toolbar { order: 2; flex: 1 1 0; min-width: 0; width: auto; margin: 0; padding: 2px 0; }
+    .hud .meta { order: 3; flex: 0 0 auto; }
+  }
 </style>
 </head>
 <body>
@@ -2213,17 +2385,17 @@
     <button class="def-button" id="def-button" aria-label="Open definitions">Definitions</button>
   </div>
   <div class="meta">
-    <span class="dot"></span>BRANCHES: <span id="branch-count">—</span><br>
-    JOURNALS: <span id="journal-count">—</span><br>
-    ARTICLES: <span id="article-count">—</span><br>
-    UPDATED: <span id="last-updated">—</span><br>
+    <span class="ml ml-opt"><span class="dot"></span>BRANCHES: <span id="branch-count">—</span></span><br>
+    <span class="ml ml-opt">JOURNALS: <span id="journal-count">—</span></span><br>
+    <span class="ml">ARTICLES: <span id="article-count">—</span></span><br>
+    <span class="ml">UPDATED: <span id="last-updated">—</span></span><br>
     <a class="wk-export" id="wk-export" href="/api/export/weekly?days=7" download
        title="This week's briefing as one Excel file: top papers ranked with the reason each surfaced, lane totals against last week, then every row — publications with modalities, tags, citations and abstracts, NIH grants, clinical trials, patents, press &amp; media, tracked authors">&#8615; Weekly export</a>
   </div>
 </div>
 
 <div class="legend" id="legend">
-  <h3>// Click a branch to explore</h3>
+  <h3 id="legend-toggle"><span class="lg-full">// Click a branch to explore</span><span class="lg-short">Branches <i aria-hidden="true">▴</i></span></h3>
 </div>
 
 <a class="pipe-bubble" id="pipe-bubble" href="pipeline.html" aria-label="Open clinical trials and patents" title="Clinical trials and patents">
@@ -2715,16 +2887,58 @@ function initApp() {
 
 const canvas = document.getElementById('network');
 const ctx = canvas.getContext('2d');
+// On a phone the legend is a small "Branches" pill that opens upward.
+document.getElementById('legend-toggle').addEventListener('click', () => {
+  document.getElementById('legend').classList.toggle('open');
+});
+document.addEventListener('click', (e) => {
+  const lg = document.getElementById('legend');
+  if (lg.classList.contains('open') && (!lg.contains(e.target) || e.target.closest('.legend-item'))) {
+    lg.classList.remove('open');
+  }
+});
+// The header's height changes when its buttons wrap or the account line is
+// added; the graph's free area and the satellites' position follow it.
+if (window.ResizeObserver) {
+  new ResizeObserver(() => { if (core) resize(); }).observe(document.querySelector('.hud'));
+}
 let W, H, DPR;
+// RESPONSIVE GRAPH. The simulation and draw() keep working in the "world"
+// units they were tuned in on a laptop (spokes 270 long, nodes 60–120 in
+// radius); the canvas transform scales that world by S so the same graph
+// fits a phone and fills a 4K monitor. W/H are the WORLD size (viewport / S),
+// GCX/GCY the centre of the area the fixed chrome leaves free, FREE_TOP /
+// FREE_BOT its vertical bounds, and TS keeps canvas text legible when S
+// shrinks (labels would otherwise drop to 6px on a phone).
+let S = 1, TS = 1, GCX = 0, GCY = 0, FREE_TOP = 0, FREE_BOT = 0;
 function resize() {
   DPR = window.devicePixelRatio || 1;
-  W = window.innerWidth; H = window.innerHeight;
-  canvas.width = W * DPR; canvas.height = H * DPR;
-  canvas.style.width = W + 'px'; canvas.style.height = H + 'px';
-  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const hud = document.querySelector('.hud');
+  const hudBottom = hud ? hud.getBoundingClientRect().bottom : 0;
+  document.documentElement.style.setProperty('--hud-h', Math.round(hudBottom) + 'px');
+  const short = vh <= 520, narrow = vw <= 1150, phone = vw <= 720 && !short;
+  // Space the chrome takes: the header row(s) on top; below 1150px also the
+  // satellite pills under it; on a phone the button row along the bottom; on
+  // an upright tablet the legend.
+  const lg = document.getElementById('legend');
+  const top = short ? hudBottom + 2 : narrow ? hudBottom + (phone ? 50 : 62) : Math.min(hudBottom, 90) * 0.6;
+  const bot = short ? 6 : phone ? 70 : (narrow && vh > vw) ? (lg ? lg.offsetHeight : 240) + 34 : 0;
+  const freeW = vw, freeH = Math.max(200, vh - top - bot);
+  const m = Math.min(freeW, freeH), ref = narrow || short ? 760 : 880;
+  S = m < ref ? Math.max(0.36, m / ref) : m > 1000 ? Math.min(1.9, m / 1000) : 1;
+  TS = Math.max(1, 0.78 / S);
+  W = vw / S; H = vh / S;
+  FREE_TOP = top / S; FREE_BOT = (vh - bot) / S;
+  GCX = W / 2; GCY = (FREE_TOP + FREE_BOT) / 2;
+  canvas.width = vw * DPR; canvas.height = vh * DPR;
+  canvas.style.width = vw + 'px'; canvas.style.height = vh + 'px';
+  ctx.setTransform(DPR * S, 0, 0, DPR * S, 0, 0);
   cacheReservedRects();
 }
 window.addEventListener('resize', resize);
+window.addEventListener('orientationchange', () => setTimeout(resize, 250));
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (core) resize(); });
 
 // Fixed chrome the node layout must flow around. The simulation only ever
 // knew about the viewport edges (a uniform pad), so the legend sat on top of
@@ -2736,7 +2950,7 @@ function cacheReservedRects() {
     const el = document.querySelector(sel);
     if (!el) continue;
     const r = el.getBoundingClientRect();
-    if (r.width && r.height) RESERVED_RECTS.push({ x0: r.left, y0: r.top, x1: r.right, y1: r.bottom });
+    if (r.width && r.height) RESERVED_RECTS.push({ x0: r.left / S, y0: r.top / S, x1: r.right / S, y1: r.bottom / S });
   }
 }
 
@@ -2753,7 +2967,7 @@ let core = null;
 function buildNetwork() {
   core = {
     id: 'core', type: 'core', label: 'Autism\nResearch',
-    x: W / 2, y: H / 2, vx: 0, vy: 0, r: 64,
+    x: GCX, y: GCY, vx: 0, vy: 0, r: 64,
     color: '#f5f7ff', branch: null, fixed: true,
   };
   nodes.push(core);
@@ -2769,8 +2983,8 @@ function buildNetwork() {
     const r = 42 + journalCount * 4 + Math.sqrt(articleCount) * 2;
     const node = {
       id: 'b_' + key, type: 'branch', label: BRANCHES[key].label,
-      x: W / 2 + Math.cos(angle) * dist,
-      y: H / 2 + Math.sin(angle) * dist,
+      x: GCX + Math.cos(angle) * dist,
+      y: GCY + Math.sin(angle) * dist,
       vx: 0, vy: 0, r,
       color: branchColor(key), branch: key, angle,
       journalCount, articleCount, boostedCount,
@@ -2808,7 +3022,7 @@ let dragOffset = { x: 0, y: 0 };
 let dragMoved = false;
 
 function simulate() {
-  const cx = W / 2, cy = H / 2;
+  const cx = GCX, cy = GCY;
   for (let i = 0; i < nodes.length; i++) {
     const a = nodes[i];
     if (!isActive(a)) continue;
@@ -2819,7 +3033,9 @@ function simulate() {
       let d2 = dx * dx + dy * dy;
       if (d2 < 1) d2 = 1;
       const d = Math.sqrt(d2);
-      const minD = a.r + b.r + 20;
+      // The label plate hangs below each disc, so nodes stacked vertically
+      // need more room than nodes side by side.
+      const minD = a.r + b.r + 20 + 34 * TS * Math.abs(dy) / d;
       const longF = 6000 / d2;
       const collide = d < minD ? (minD - d) * 0.5 : 0;
       const fx = (dx / d) * (longF + collide);
@@ -2850,11 +3066,14 @@ function simulate() {
     if (!isActive(n)) continue;
     n.vx *= 0.82; n.vy *= 0.82;
     n.x += n.vx; n.y += n.vy;
-    const pad = 80;
+    // Keep the whole disc (and its label plate below) on screen, inside the
+    // band the header and the bottom controls leave free.
+    const pad = Math.max(80, n.r + 14);
+    const yTop = FREE_TOP + n.r + 14, yBot = FREE_BOT - n.r - 44 * TS;
     if (n.x < pad) n.vx += (pad - n.x) * 0.05;
     if (n.x > W - pad) n.vx -= (n.x - (W - pad)) * 0.05;
-    if (n.y < pad) n.vy += (pad - n.y) * 0.05;
-    if (n.y > H - pad) n.vy -= (n.y - (H - pad)) * 0.05;
+    if (n.y < yTop) n.vy += (yTop - n.y) * 0.05;
+    if (n.y > yBot) n.vy -= (n.y - yBot) * 0.05;
     // Soft push out of the legend / FAB footprints. The clearance covers the
     // circle plus the label plate drawn below it (r + ~46px).
     for (const rect of RESERVED_RECTS) {
@@ -2865,7 +3084,7 @@ function simulate() {
       const clear = n.r + 46;
       if (d === 0) {
         // Centre landed inside the rect — push toward the viewport centre.
-        dx = (W / 2) - n.x; dy = (H / 2) - n.y;
+        dx = GCX - n.x; dy = GCY - n.y;
         d = Math.sqrt(dx * dx + dy * dy) || 1;
         n.vx += (dx / d) * 2; n.vy += (dy / d) * 2;
       } else if (d < clear) {
@@ -2964,7 +3183,7 @@ function draw() {
     if (hot) {
       ctx.setLineDash([]);
       ctx.fillStyle = themeVar('--canvas-node-label');
-      ctx.font = '11.5px ui-monospace, monospace';
+      ctx.font = `${11.5 * TS}px ui-monospace, monospace`;
       ctx.textAlign = 'center';
       ctx.fillText(`${link.shared} shared`, (a.x + b.x) / 2, (a.y + b.y) / 2 - 6);
       ctx.setLineDash([4, 6]);
@@ -3065,13 +3284,13 @@ function draw() {
       // article count badge (top-right) — total
       ctx.fillStyle = themeVar('--canvas-bg');
       ctx.beginPath();
-      ctx.arc(n.x + n.r * 0.65, n.y - n.r * 0.65, 14, 0, Math.PI * 2);
+      ctx.arc(n.x + n.r * 0.65, n.y - n.r * 0.65, 14 * TS, 0, Math.PI * 2);
       ctx.fill();
       ctx.strokeStyle = n.color;
       ctx.lineWidth = solid ? 1.5 : 1;
       ctx.stroke();
       ctx.fillStyle = n.color;
-      ctx.font = '600 12.5px "JetBrains Mono", monospace';
+      ctx.font = `600 ${12.5 * TS}px "JetBrains Mono", monospace`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText(String(n.articleCount), n.x + n.r * 0.65, n.y - n.r * 0.65);
@@ -3080,7 +3299,7 @@ function draw() {
       if (n.boostedCount > 0) {
         ctx.fillStyle = themeVar('--canvas-bg');
         ctx.beginPath();
-        ctx.arc(n.x - n.r * 0.65, n.y - n.r * 0.65, 14, 0, Math.PI * 2);
+        ctx.arc(n.x - n.r * 0.65, n.y - n.r * 0.65, 14 * TS, 0, Math.PI * 2);
         ctx.fill();
         ctx.strokeStyle = themeVar('--gold');
         ctx.shadowColor = themeVar('--gold');
@@ -3089,7 +3308,7 @@ function draw() {
         ctx.stroke();
         ctx.shadowBlur = 0;
         ctx.fillStyle = themeVar('--gold');
-        ctx.font = '600 11px "JetBrains Mono", monospace';
+        ctx.font = `600 ${11 * TS}px "JetBrains Mono", monospace`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText('★' + n.boostedCount, n.x - n.r * 0.65, n.y - n.r * 0.65);
@@ -3102,15 +3321,15 @@ function draw() {
       // solid disc, so the label needs the contrast the gradient used to give
       // it for free at the centre.
       ctx.fillStyle = themeVar('--core-label');
-      ctx.font = '600 15px "Space Grotesk", sans-serif';
+      ctx.font = `600 ${15 * Math.min(TS, 1.45)}px "Space Grotesk", sans-serif`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       const lines = n.label.split('\n');
       lines.forEach((line, i) => {
-        ctx.fillText(line, n.x, n.y + (i - (lines.length - 1) / 2) * 16);
+        ctx.fillText(line, n.x, n.y + (i - (lines.length - 1) / 2) * 16 * Math.min(TS, 1.45));
       });
     } else {
-      ctx.font = '500 13.5px "JetBrains Mono", monospace';
+      ctx.font = `500 ${13.5 * TS}px "JetBrains Mono", monospace`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'top';
       const words = n.label.toUpperCase().split(' ');
@@ -3121,11 +3340,11 @@ function draw() {
         line2 = words.slice(mid).join(' ');
       } else { line1 = words[0]; }
 
-      const pad = 8;
+      const pad = 8 * TS;
       const m1 = ctx.measureText(line1).width;
       const m2 = ctx.measureText(line2).width;
       const mw = Math.max(m1, m2);
-      const ph = line2 ? 32 : 18;
+      const ph = (line2 ? 32 : 18) * TS;
       ctx.fillStyle = solid ? '#FFFFFF' : `rgba(${themeVar('--void-rgb')}, 0.85)`;
       ctx.fillRect(n.x - mw / 2 - pad, n.y + n.r + 10, mw + pad * 2, ph);
       ctx.strokeStyle = n.color + (solid ? 'b3' : '66');
@@ -3133,13 +3352,13 @@ function draw() {
       ctx.strokeRect(n.x - mw / 2 - pad, n.y + n.r + 10, mw + pad * 2, ph);
 
       ctx.fillStyle = n.color;
-      ctx.fillText(line1, n.x, n.y + n.r + 13);
-      if (line2) ctx.fillText(line2, n.x, n.y + n.r + 27);
+      ctx.fillText(line1, n.x, n.y + n.r + 10 + 3 * TS);
+      if (line2) ctx.fillText(line2, n.x, n.y + n.r + 10 + 17 * TS);
 
       if (isHover) {
-        ctx.font = '400 11px "JetBrains Mono", monospace';
+        ctx.font = `400 ${11 * TS}px "JetBrains Mono", monospace`;
         ctx.fillStyle = n.color;
-        ctx.fillText('▸ CLICK TO OPEN', n.x, n.y + n.r + (line2 ? 46 : 32));
+        ctx.fillText('▸ CLICK TO OPEN', n.x, n.y + n.r + 10 + (line2 ? 36 : 22) * TS);
       }
     }
   }
@@ -3159,7 +3378,7 @@ function nodeAt(x, y) {
 
 canvas.addEventListener('mousemove', (e) => {
   if (!core) return;
-  const x = e.clientX, y = e.clientY;
+  const x = e.clientX / S, y = e.clientY / S;
   if (dragNode) {
     dragNode.x = x - dragOffset.x;
     dragNode.y = y - dragOffset.y;
@@ -3176,12 +3395,12 @@ canvas.addEventListener('mousemove', (e) => {
 
 canvas.addEventListener('mousedown', (e) => {
   if (!core) return;
-  const n = nodeAt(e.clientX, e.clientY);
+  const n = nodeAt(e.clientX / S, e.clientY / S);
   if (n && n.type !== 'core') {
     dragNode = n;
     dragMoved = false;
-    dragOffset.x = e.clientX - n.x;
-    dragOffset.y = e.clientY - n.y;
+    dragOffset.x = e.clientX / S - n.x;
+    dragOffset.y = e.clientY / S - n.y;
   }
 });
 
@@ -3192,17 +3411,19 @@ canvas.addEventListener('mouseup', () => {
   dragNode = null;
 });
 
+let TOUCH_START = { x: 0, y: 0 };
 canvas.addEventListener('touchstart', (e) => {
   if (!core || !e.touches[0]) return;
   const tt = e.touches[0];
-  const n = nodeAt(tt.clientX, tt.clientY);
+  const n = nodeAt(tt.clientX / S, tt.clientY / S);
+  TOUCH_START = { x: tt.clientX, y: tt.clientY };
   if (n) {
     hoverNode = n;
     if (n.type !== 'core') {
       dragNode = n;
       dragMoved = false;
-      dragOffset.x = tt.clientX - n.x;
-      dragOffset.y = tt.clientY - n.y;
+      dragOffset.x = tt.clientX / S - n.x;
+      dragOffset.y = tt.clientY / S - n.y;
     }
   }
 }, { passive: true });
@@ -3210,11 +3431,14 @@ canvas.addEventListener('touchstart', (e) => {
 canvas.addEventListener('touchmove', (e) => {
   if (!e.touches[0] || !dragNode) return;
   const tt = e.touches[0];
-  dragNode.x = tt.clientX - dragOffset.x;
-  dragNode.y = tt.clientY - dragOffset.y;
+  e.preventDefault();
+  // A fingertip always jitters a few pixels; without a threshold almost every
+  // tap counted as a drag and the node never opened.
+  if (!dragMoved && Math.hypot(tt.clientX - TOUCH_START.x, tt.clientY - TOUCH_START.y) < 9) return;
+  dragNode.x = tt.clientX / S - dragOffset.x;
+  dragNode.y = tt.clientY / S - dragOffset.y;
   dragNode.vx = 0; dragNode.vy = 0;
   dragMoved = true;
-  e.preventDefault();
 }, { passive: false });
 
 canvas.addEventListener('touchend', () => {
@@ -5532,8 +5756,8 @@ document.addEventListener('keydown', (e) => {
 // Canvas nodes drift on the physics sim, so canvas steps re-track their
 // spotlight while they are on screen. Demo state is restored on exit.
 const demoNodeRect = n => ({
-  left: n.x - n.r - 16, top: n.y - n.r - 18,
-  right: n.x + n.r + 16, bottom: n.y + n.r + 62,   // room for badges + label
+  left: (n.x - n.r - 16) * S, top: (n.y - n.r - 18) * S,
+  right: (n.x + n.r + 16) * S, bottom: (n.y + n.r + 16 + 46 * TS) * S,   // room for badges + label
 });
 function demoGraphRect() {
   const act = nodes.filter(isActive);
@@ -5541,9 +5765,9 @@ function demoGraphRect() {
   let l = 1e9, t = 1e9, r = -1e9, b = -1e9;
   act.forEach(n => {
     l = Math.min(l, n.x - n.r); t = Math.min(t, n.y - n.r);
-    r = Math.max(r, n.x + n.r); b = Math.max(b, n.y + n.r + 44);
+    r = Math.max(r, n.x + n.r); b = Math.max(b, n.y + n.r + 44 * TS);
   });
-  return { left: l - 12, top: t - 16, right: r + 12, bottom: b };
+  return { left: Math.max(4, (l - 12) * S), top: (t - 16) * S, right: Math.min(innerWidth - 4, (r + 12) * S), bottom: b * S };
 }
 const demoBigBranch = () => nodes.filter(n => n.type === 'branch' && isActive(n))
   .sort((a, b) => b.articleCount - a.articleCount)[0] || null;
@@ -6052,17 +6276,51 @@ syncWeeklyExportLinks();
 /* Account widget (hosted copy only): shows who is signed in with Sign out /
    Accounts links. On the laptop (accounts off) and on the public static copy
    /api/auth/me is absent or reports enabled:false, so nothing is drawn. */
+/* First sign-in: point at the ▶ tour button, once per account. The server
+   remembers it (auth prefs "seenTour"), so it follows the person across
+   devices instead of reappearing in every browser. */
+function showTourHint() {
+  const fab = document.getElementById('demo-fab');
+  if (!fab || document.querySelector('.tour-hint')) return;
+  const el = document.createElement('div');
+  el.className = 'tour-hint'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Guided tour');
+  el.innerHTML = '<div class="th-eyebrow">// New here?</div>'
+    + '<div class="th-title">Take the guided tour</div>'
+    + '<div class="th-text">This ▶ button walks you through every part of the atlas in a couple of minutes. You can replay it any time.</div>'
+    + '<div class="th-row"><button class="go" type="button">▶ Start the tour</button><button class="no" type="button">Not now</button></div>';
+  document.body.appendChild(el);
+  const place = () => {
+    const r = fab.getBoundingClientRect(), w = el.offsetWidth;
+    const left = Math.max(12, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 12));
+    el.style.left = left + 'px';
+    el.style.bottom = (innerHeight - r.top + 16) + 'px';
+    el.style.setProperty('--arrow-x', (r.left + r.width / 2 - left) + 'px');
+  };
+  let done = false;
+  const finish = () => {
+    if (done) return; done = true;
+    el.remove(); fab.classList.remove('hinted'); removeEventListener('resize', place);
+    fetch('/api/auth/seen-tour', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' }).catch(() => {});
+  };
+  // Wait for the loading screen to clear so the callout isn't hidden under it.
+  setTimeout(() => { place(); fab.classList.add('hinted'); el.classList.add('show'); addEventListener('resize', place); }, 1400);
+  el.querySelector('.go').addEventListener('click', () => { finish(); demoStart(); });
+  el.querySelector('.no').addEventListener('click', finish);
+  fab.addEventListener('click', finish);
+}
+
 (function () {
   if (location.protocol === 'file:') return;
   fetch('/api/auth/me', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
     if (!d || !d.enabled || !d.user) return;
+    if (d.seenTour === false) showTourHint();
     const u = d.user, esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const links = (u.isAdmin ? '<a href="/admin" title="Approve and manage accounts">◈ Accounts</a> · ' : '')
                 + '<a href="/account" title="Change your password">Account</a> · '
                 + '<a href="#" id="atlas-signout" title="Sign out of the atlas">⏻ Sign out</a>';
     const meta = document.querySelector('.hud .meta');
     if (meta) {
-      meta.insertAdjacentHTML('beforeend', '<br>USER: <span title="' + esc(u.email) + '">' + esc(u.email) + '</span><br><span class="acct-links">' + links + '</span>');
+      meta.insertAdjacentHTML('beforeend', '<br><span class="ml ml-user">USER: <span title="' + esc(u.email) + '">' + esc(u.email) + '</span></span><br><span class="acct-links">' + links + '</span>');
     } else {
       const tb = document.querySelector('.toolbar');
       if (!tb) return;

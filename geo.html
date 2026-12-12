@@ -321,6 +321,55 @@
   .toolbar .acct { margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: var(--ink-2); white-space: nowrap; }
   .toolbar .acct a { color: var(--ink-1); text-decoration: none; }
   .toolbar .acct a:hover { color: var(--accent); }
+
+  /* ================= RESPONSIVE (shared by the five secondary pages) ================= */
+  .cols > *, .hud > * { min-width: 0; }
+  @media (min-width: 1900px) {
+    /* big monitors: use the width instead of a narrow column down the middle */
+    .wrap { max-width: min(1760px, 90vw); padding-top: 30px; }
+    .cols { gap: 26px; }
+    .brand .title { font-size: 30px; }
+  }
+  @media (hover: none) {
+    .btn { min-height: 40px; display: inline-flex; align-items: center; }
+  }
+  @media (max-width: 720px) {
+    .corner { display: none; }
+    .wrap { padding: 14px 14px 96px; }
+    .hud { gap: 12px; }
+    .brand { font-size: 9px; letter-spacing: 0.16em; }
+    .brand .title { font-size: 22px; }
+    .hud .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 8px; width: 100%; }
+    .hud .tile { padding: 8px 10px; min-width: 0; }
+    .hud .tile .tlabel { font-size: 9px; letter-spacing: 0.12em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hud .tile .tval { font-size: 17px !important; }
+    .hud .meta { text-align: left; font-size: 10px; letter-spacing: 0.1em; line-height: 1.7; display: flex; flex-wrap: wrap; gap: 0 12px; width: 100%; }
+    .hud .meta br { display: none; }
+    /* page navigation: one swipeable row bleeding to both screen edges */
+    .navrow, .wrap > .toolbar {
+      flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;
+      margin: 12px -14px 14px; padding: 2px 14px; gap: 8px; scrollbar-width: none;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 26px), transparent 100%);
+              mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 26px), transparent 100%);
+    }
+    .navrow::-webkit-scrollbar, .wrap > .toolbar::-webkit-scrollbar { display: none; }
+    .navrow > *, .wrap > .toolbar > * { flex: none; white-space: nowrap; }
+    .navrow .spacer { display: none; }
+    .navrow .btn, .wrap > .toolbar .btn { font-size: 11px; letter-spacing: 0.1em; padding: 8px 11px; }
+    .wrap > .toolbar .acct { margin-left: 0; }
+    .cols { grid-template-columns: minmax(0, 1fr) !important; gap: 14px; }
+    .panel { padding: 14px; }
+    .panel + .panel { margin-top: 14px; }
+    .roster { position: static !important; max-height: none !important; }
+    .panel .toolbar > input[type=search] { flex: 1 1 100%; min-width: 0; }
+    .card .amt { margin-left: 0; }
+    .demo-fab { width: 44px !important; height: 44px !important; right: 12px !important; bottom: 12px !important; }
+    .demo-card { left: 12px !important; right: 12px !important; width: auto !important; max-width: none !important; }
+    .card .modtag { display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; margin-left: 0; }
+    .card .head > * { min-width: 0; }
+    /* iOS zooms the page when a focused field's text is under 16px */
+    input, select, textarea { font-size: 16px !important; }
+  }
 </style>
 </head>
 <body>
