@@ -1351,7 +1351,7 @@
  },
  "pcn reports : psychiatry and clinical neurosciences": {
   "name": "PCN reports : psychiatry and clinical neurosciences",
-  "fetched": "2026-12-14"
+  "fetched": "2026-12-16"
  },
  "the australian and new zealand journal of psychiatry": {
   "name": "The Australian and New Zealand journal of psychiatry",
@@ -1435,7 +1435,7 @@
  },
  "hgg advances": {
   "name": "HGG advances",
-  "fetched": "2026-12-14"
+  "fetched": "2026-12-16"
  },
  "international medical case reports journal": {
   "name": "International medical case reports journal",
@@ -1479,7 +1479,7 @@
  },
  "zhonghua yi xue yi chuan xue za zhi = zhonghua yixue yichuanxue zazhi = chinese journal of medical genetics": {
   "name": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
-  "fetched": "2026-12-14"
+  "fetched": "2026-12-16"
  },
  "balkan journal of medical genetics : bjmg": {
   "name": "Balkan journal of medical genetics : BJMG",
@@ -1553,7 +1553,7 @@
  },
  "proceedings of the national academy of sciences of the united states of america": {
   "name": "Proceedings of the National Academy of Sciences of the United States of America",
-  "fetched": "2026-12-14"
+  "fetched": "2026-12-16"
  },
  "american journal of medical genetics. part a": {
   "name": "American journal of medical genetics. Part A",
@@ -1707,7 +1707,7 @@
  },
  "canadian journal of psychiatry. revue canadienne de psychiatrie": {
   "name": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-  "fetched": "2026-12-14"
+  "fetched": "2026-12-16"
  },
  "child psychiatry and human development": {
   "name": "Child psychiatry and human development",
@@ -1731,7 +1731,7 @@
  },
  "journal of the formosan medical association = taiwan yi zhi": {
   "name": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-  "fetched": "2026-12-14"
+  "fetched": "2026-12-16"
  },
  "sleep": {
   "name": "Sleep",
@@ -2042,5 +2042,105 @@
   "worksCount": 3866,
   "hIndex": 158,
   "citedness2y": 2.94
+ },
+ "brain research bulletin": {
+  "name": "Brain research bulletin",
+  "fetched": "2026-12-16",
+  "openalexId": "S8119441",
+  "openalexName": "Brain Research Bulletin",
+  "type": "journal",
+  "worksCount": 12254,
+  "hIndex": 220,
+  "citedness2y": 5.12
+ },
+ "cell reports": {
+  "name": "Cell reports",
+  "fetched": "2026-12-16",
+  "openalexId": "S169236886",
+  "openalexName": "Cell Reports",
+  "type": "journal",
+  "worksCount": 17650,
+  "hIndex": 336,
+  "citedness2y": 9.12
+ },
+ "cytotechnology": {
+  "name": "Cytotechnology",
+  "fetched": "2026-12-16",
+  "openalexId": "S78433294",
+  "openalexName": "Cytotechnology",
+  "type": "journal",
+  "worksCount": 3575,
+  "hIndex": 103,
+  "citedness2y": 2.6
+ },
+ "development (cambridge, england)": {
+  "name": "Development (Cambridge, England)",
+  "fetched": "2026-12-16",
+  "openalexId": "S86558740",
+  "openalexName": "Development",
+  "type": "journal",
+  "worksCount": 20801,
+  "hIndex": 510,
+  "citedness2y": 3.96
+ },
+ "gene": {
+  "name": "Gene",
+  "fetched": "2026-12-16",
+  "openalexId": "S75702506",
+  "openalexName": "Gene",
+  "type": "journal",
+  "worksCount": 28318,
+  "hIndex": 320,
+  "citedness2y": 3.03
+ },
+ "nature communications": {
+  "name": "Nature communications",
+  "fetched": "2026-12-16",
+  "openalexId": "S64187185",
+  "openalexName": "Nature Communications",
+  "type": "journal",
+  "worksCount": 94974,
+  "hIndex": 790,
+  "citedness2y": 20.81
+ },
+ "neurodegenerative disease management": {
+  "name": "Neurodegenerative disease management",
+  "fetched": "2026-12-16",
+  "openalexId": "S2764766229",
+  "openalexName": "Neurodegenerative Disease Management",
+  "type": "journal",
+  "worksCount": 915,
+  "hIndex": 52,
+  "citedness2y": 3.06
+ },
+ "pharmacology, biochemistry, and behavior": {
+  "name": "Pharmacology, biochemistry, and behavior",
+  "fetched": "2026-12-16",
+  "openalexId": "S59685179",
+  "openalexName": "Pharmacology Biochemistry and Behavior",
+  "type": "journal",
+  "worksCount": 17068,
+  "hIndex": 226,
+  "citedness2y": 2.69
+ },
+ "sage open pediatrics": {
+  "name": "Sage open pediatrics",
+  "fetched": "2026-12-16",
+  "openalexId": "S5407047350",
+  "openalexName": "Sage Open Pediatrics",
+  "type": "journal",
+  "worksCount": 274,
+  "hIndex": 9,
+  "citedness2y": 0.0
+ },
+ "world journal of clinical pediatrics": {
+  "name": "World journal of clinical pediatrics",
+  "fetched": "2026-12-16",
+  "openalexId": "S2738182854",
+  "openalexName": "World Journal of Clinical Pediatrics",
+  "type": "journal",
+  "worksCount": 588,
+  "hIndex": 46,
+  "citedness2y": 5.12
  }
 }
