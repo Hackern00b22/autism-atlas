@@ -1351,7 +1351,7 @@
  },
  "pcn reports : psychiatry and clinical neurosciences": {
   "name": "PCN reports : psychiatry and clinical neurosciences",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  },
  "the australian and new zealand journal of psychiatry": {
   "name": "The Australian and New Zealand journal of psychiatry",
@@ -1435,7 +1435,7 @@
  },
  "hgg advances": {
   "name": "HGG advances",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  },
  "international medical case reports journal": {
   "name": "International medical case reports journal",
@@ -1479,7 +1479,7 @@
  },
  "zhonghua yi xue yi chuan xue za zhi = zhonghua yixue yichuanxue zazhi = chinese journal of medical genetics": {
   "name": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  },
  "balkan journal of medical genetics : bjmg": {
   "name": "Balkan journal of medical genetics : BJMG",
@@ -1553,7 +1553,7 @@
  },
  "proceedings of the national academy of sciences of the united states of america": {
   "name": "Proceedings of the National Academy of Sciences of the United States of America",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  },
  "american journal of medical genetics. part a": {
   "name": "American journal of medical genetics. Part A",
@@ -1707,7 +1707,7 @@
  },
  "canadian journal of psychiatry. revue canadienne de psychiatrie": {
   "name": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  },
  "child psychiatry and human development": {
   "name": "Child psychiatry and human development",
@@ -1731,7 +1731,7 @@
  },
  "journal of the formosan medical association = taiwan yi zhi": {
   "name": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-22"
  },
  "sleep": {
   "name": "Sleep",
@@ -2142,5 +2142,35 @@
   "worksCount": 588,
   "hIndex": 46,
   "citedness2y": 5.12
+ },
+ "reviews in the neurosciences": {
+  "name": "Reviews in the neurosciences",
+  "fetched": "2026-12-22",
+  "openalexId": "S15160710",
+  "openalexName": "Reviews in the Neurosciences",
+  "type": "journal",
+  "worksCount": 1524,
+  "hIndex": 117,
+  "citedness2y": 5.35
+ },
+ "sexual health": {
+  "name": "Sexual health",
+  "fetched": "2026-12-22",
+  "openalexId": "S11120115",
+  "openalexName": "Sexual Health",
+  "type": "journal",
+  "worksCount": 2191,
+  "hIndex": 72,
+  "citedness2y": 2.15
+ },
+ "technology and health care : official journal of the european society for engineering and medicine": {
+  "name": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+  "fetched": "2026-12-22",
+  "openalexId": "S2501230301",
+  "openalexName": "Technology and Health Care",
+  "type": "journal",
+  "worksCount": 3841,
+  "hIndex": 74,
+  "citedness2y": 2.13
  }
 }

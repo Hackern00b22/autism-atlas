@@ -47647,7 +47647,8 @@
    "firstAuthor": "Civile C",
    "lastAuthor": "Saglamer K",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43216941",
@@ -47666,7 +47667,8 @@
    "firstAuthor": "Grace N",
    "lastAuthor": "Fisher CA",
    "journalKey": "autism",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43209842",
@@ -47685,7 +47687,8 @@
    "firstAuthor": "Hearne B",
    "lastAuthor": "Stewart GR",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43206635",
@@ -47704,7 +47707,8 @@
    "firstAuthor": "Journal F",
    "lastAuthor": "Schaer M",
    "journalKey": "autism",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43197124",
@@ -47723,7 +47727,8 @@
    "firstAuthor": "Yoshikawa R",
    "lastAuthor": "Yoshimura S",
    "journalKey": "j-autism-dev-disord",
-   "branchKey": "behavioral"
+   "branchKey": "behavioral",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43186921",
@@ -47741,7 +47746,8 @@
    },
    "firstAuthor": "Surgent OJ",
    "lastAuthor": "Nordahl CW",
-   "journalKey": "jaacap"
+   "journalKey": "jaacap",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43207298",
@@ -47760,7 +47766,8 @@
    "firstAuthor": "Stanislav BT",
    "lastAuthor": "Stolk A",
    "journalKey": "autism-res",
-   "branchKey": "neuroscience"
+   "branchKey": "neuroscience",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43218195",
@@ -47779,7 +47786,8 @@
    "firstAuthor": "Smith JR",
    "lastAuthor": "Luccarelli J",
    "journalKey": "autism-res",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43218042",
@@ -47798,7 +47806,8 @@
    "firstAuthor": "Shore E",
    "lastAuthor": "Mon-Williams M",
    "journalKey": "autism",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43199540",
@@ -47811,7 +47820,8 @@
    "mesh": [],
    "geo": null,
    "journalKey": "nature",
-   "branchKey": "intervention"
+   "branchKey": "intervention",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43201198",
@@ -47831,7 +47841,8 @@
    "lastAuthor": "Maselko J",
    "branchKey": "intervention",
    "viaOpenVenue": true,
-   "journalDisplay": "Autism in adulthood"
+   "journalDisplay": "Autism in adulthood",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43182839",
@@ -47851,7 +47862,8 @@
    "lastAuthor": "K A",
    "branchKey": "intervention",
    "viaOpenVenue": true,
-   "journalDisplay": "Technology and health care : official journal of the European Society for Engineering and Medicine"
+   "journalDisplay": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43198091",
@@ -47898,7 +47910,8 @@
    "firstAuthor": "Al-Beltagi M",
    "branchKey": "intervention",
    "viaOpenVenue": true,
-   "journalDisplay": "World journal of clinical pediatrics"
+   "journalDisplay": "World journal of clinical pediatrics",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43194238",
@@ -47918,7 +47931,8 @@
    "lastAuthor": "Sepeta LN",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "Epilepsia"
+   "journalDisplay": "Epilepsia",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43211820",
@@ -47938,7 +47952,8 @@
    "lastAuthor": "Xu Z",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "Neuroscience"
+   "journalDisplay": "Neuroscience",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43160158",
@@ -47958,7 +47973,8 @@
    "lastAuthor": "Zhang ZQ",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "Research in developmental disabilities"
+   "journalDisplay": "Research in developmental disabilities",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43148827",
@@ -47978,7 +47994,8 @@
    "lastAuthor": "Zhao Z",
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
-   "journalDisplay": "NeuroImage"
+   "journalDisplay": "NeuroImage",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43103688",
@@ -48032,7 +48049,8 @@
    "lastAuthor": "Stone AL",
    "branchKey": "behavioral",
    "viaOpenVenue": true,
-   "journalDisplay": "Autism in adulthood"
+   "journalDisplay": "Autism in adulthood",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43211215",
@@ -48051,7 +48069,8 @@
    "firstAuthor": "Şahin B",
    "branchKey": "behavioral",
    "viaOpenVenue": true,
-   "journalDisplay": "Research in developmental disabilities"
+   "journalDisplay": "Research in developmental disabilities",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-42427143",
@@ -48100,7 +48119,8 @@
    "lastAuthor": "Tsai SJ",
    "branchKey": "genetics",
    "viaOpenVenue": true,
-   "journalDisplay": "Psychiatry research"
+   "journalDisplay": "Psychiatry research",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43198964",
@@ -48120,7 +48140,8 @@
    "lastAuthor": "Schaaf CP",
    "branchKey": "genetics",
    "viaOpenVenue": true,
-   "journalDisplay": "Clinical genetics"
+   "journalDisplay": "Clinical genetics",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43212030",
@@ -48140,7 +48161,8 @@
    "lastAuthor": "Harel T",
    "branchKey": "genetics",
    "viaOpenVenue": true,
-   "journalDisplay": "Clinical genetics"
+   "journalDisplay": "Clinical genetics",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43199454",
@@ -48191,7 +48213,8 @@
     "city": "London"
    },
    "firstAuthor": "Del Bianco T",
-   "lastAuthor": "Doherty M"
+   "lastAuthor": "Doherty M",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43191048",
@@ -48209,7 +48232,8 @@
     "city": "New Delhi"
    },
    "firstAuthor": "Gulati S",
-   "lastAuthor": "Hameed B"
+   "lastAuthor": "Hameed B",
+   "meshChecked": "2026-12-22"
   },
   {
    "id": "pm-43188712",
@@ -48227,7 +48251,8 @@
     "city": "Haifa"
    },
    "firstAuthor": "Enav Y",
-   "lastAuthor": "Refaeli LB"
+   "lastAuthor": "Refaeli LB",
+   "meshChecked": "2026-12-22"
   }
  ]
 }
