@@ -1517,7 +1517,7 @@
   }
   .modal-backdrop.open { display: flex; opacity: 1; }
   .modal {
-    width: 100%; max-width: 940px; max-height: 90vh;
+    width: 100%; max-width: 1000px; max-height: 92vh;
     background: var(--bg-1);
     border: 1px solid rgba(var(--line-rgb), 0.18);
     border-radius: 6px;
@@ -1533,6 +1533,7 @@
     flex-shrink: 0;
   }
   .modal-title-block { flex: 1; }
+  .modal > .modal-header { padding: 16px 26px 12px; }
   .modal-eyebrow {
     font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 11.5px; letter-spacing: 0.28em;
@@ -1630,7 +1631,7 @@
   }
 
   .modal-filters {
-    padding: 14px 26px;
+    padding: 10px 26px;
     border-bottom: 1px solid rgba(var(--line-rgb), 0.12);
     display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
     flex-shrink: 0;
@@ -1722,6 +1723,83 @@
     color: var(--ink-0);
     border-color: rgba(var(--line-rgb), 0.35);
   }
+  /* ---- streamlined results panel: one search row, everything else behind
+     Filters. The list gets the height the stacked chip rows used to take. ---- */
+  .modal [hidden] { display: none !important; }
+  .filter-btn {
+    display: inline-flex; align-items: center; gap: 7px; flex: none;
+    background: transparent; color: var(--ink-1);
+    border: 1px solid rgba(var(--line-rgb), 0.25); border-radius: 3px;
+    padding: 7px 12px; cursor: pointer;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+  }
+  .filter-btn:hover { color: var(--ink-0); border-color: rgba(var(--line-rgb), 0.45); }
+  .filter-btn[aria-expanded="true"], .filter-btn.on {
+    color: var(--accent, var(--neon-immuno)); border-color: var(--accent, var(--neon-immuno));
+  }
+  .filter-n {
+    min-width: 17px; padding: 0 5px; border-radius: 9px; text-align: center;
+    background: var(--accent, var(--neon-immuno)); color: var(--on-accent);
+    font-size: 11px; font-weight: 600; letter-spacing: 0; line-height: 17px;
+  }
+  .filter-panel {
+    flex-shrink: 0; max-height: 42vh; overflow-y: auto; overscroll-behavior: contain;
+    padding: 6px 0 8px;
+    background: var(--surface-3);
+    border-bottom: 1px solid rgba(var(--line-rgb), 0.12);
+  }
+  .filter-panel .priority-filters { padding: 6px 26px; border-bottom: none; background: none; }
+  .filter-panel .pf-label { flex: none; width: 78px; margin-right: 0; }
+  .filter-panel .sort-toggle { flex-wrap: wrap; }
+  .filter-panel input[type="date"], .filter-panel select {
+    background: var(--bg-2); color: var(--ink-0);
+    border: 1px solid rgba(var(--line-rgb), 0.18); border-radius: 3px;
+    padding: 5px 8px; outline: none; color-scheme: light dark;
+    font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Helvetica, sans-serif;
+    font-size: 13px; max-width: 100%;
+  }
+  .filter-panel input[type="date"]:focus, .filter-panel select:focus { border-color: var(--accent, var(--neon-immuno)); }
+  .filter-panel .scope-toggle, .filter-panel .filter-clear { padding: 5px 10px; }
+  .filter-panel .filter-clear { margin-left: auto; }
+  .filter-tip {
+    padding: 4px 26px 2px 110px; font-size: 11.5px; color: var(--ink-2); line-height: 1.7;
+  }
+  .filter-tip code, .sub-detail code {
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px; color: var(--ink-1);
+    background: rgba(var(--line-rgb), 0.08); padding: 1px 5px; border-radius: 2px;
+  }
+  .lane-tabs {
+    display: flex; gap: 2px; padding: 0 22px; flex-shrink: 0;
+    border-bottom: 1px solid rgba(var(--line-rgb), 0.12);
+  }
+  .lane-tab {
+    background: none; border: none; border-bottom: 2px solid transparent;
+    color: var(--ink-2); cursor: pointer; padding: 9px 12px 8px;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .lane-tab:hover { color: var(--ink-0); }
+  .lane-tab.active { color: var(--accent, var(--neon-immuno)); border-bottom-color: var(--accent, var(--neon-immuno)); }
+  .lane-tab .count { opacity: 0.7; margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .rc-sort { opacity: 0.75; }
+  .rc-clear, .lane-more, .lane-jump {
+    background: none; border: none; cursor: pointer; padding: 0;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent, var(--neon-immuno));
+    text-decoration: underline; text-underline-offset: 3px;
+  }
+  .lane-more { display: block; margin: 14px auto 4px; }
+  .lane-jump { margin: 0 4px; }
+  .lane-card .priority-badge { color: var(--on-accent); }
+  .lane-card.quiet .priority-badge {
+    background: none; color: var(--ink-1);
+    border: 1px solid rgba(var(--line-rgb), 0.3);
+  }
   .modal-body {
     flex: 1; overflow-y: auto;
     padding: 8px 26px 24px;
@@ -1736,9 +1814,8 @@
     font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 11.5px; letter-spacing: 0.2em;
     color: var(--ink-2); text-transform: uppercase;
-    padding: 14px 0 10px;
-    border-bottom: 1px solid rgba(var(--line-rgb), 0.08);
-    margin-bottom: 8px;
+    padding: 8px 0 4px;
+    margin-bottom: 4px;
     display: flex; justify-content: space-between; align-items: center;
   }
   .sort-toggle { display: flex; gap: 4px; }
@@ -2316,8 +2393,13 @@
     .priority-filters::-webkit-scrollbar { display: none; }
     .priority-filters > * { flex: none; white-space: nowrap; }
     .modal-filters { padding: 10px 16px; gap: 8px; }
-    .modal-filters input[type="search"] { flex: 1 1 100%; min-width: 0; }
-    .modal-filters input[type="date"] { flex: 1 1 0; min-width: 0; }
+    .modal-filters input[type="search"] { flex: 1 1 0; min-width: 0; }
+    .filter-panel .priority-filters { padding: 6px 16px; }
+    .filter-panel #sort-row, .filter-panel #date-row, .filter-panel #nih-filters { flex-wrap: wrap; overflow: visible; }
+    .filter-panel .pf-label { width: auto; margin-right: 6px; }
+    .filter-panel input[type="date"] { flex: 1 1 0; min-width: 0; }
+    .filter-tip { padding: 4px 16px 2px; }
+    .lane-tabs { padding: 0 8px; }
     .modal-body, .def-body, .lab-body { padding-left: 16px !important; padding-right: 16px !important; }
     .lab-tabs { padding: 0 8px; }
     .lab-ssl-bar { flex-wrap: wrap; margin-left: 16px; margin-right: 16px; }
@@ -2410,7 +2492,7 @@
   <span class="pipe-bubble-hint" aria-hidden="true">&#9656; Click to open</span>
 </a>
 
-<div class="hint">CLICK A BRANCH NODE · ◈ AUTHORS · ⚕ TRIALS + PATENTS · ◉ WORLD MAP · ⬢ AGENT LAB · ◆ WHAT'S NEW · ⌕ ASK · ⇩ EXPORT · ⇩ WEEKLY EXPORT · ESC TO CLOSE</div>
+<div class="hint">CLICK A BRANCH TO OPEN IT · / TO ASK · ESC TO CLOSE</div>
 
 <button class="search-fab" id="search-fab" aria-label="Ask the library" title="Ask — a plain-English question or a keyword, across every node  ( / )"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><small>ASK</small></button>
 <button class="export-fab" id="export-fab" aria-label="Export runs as a table" title="Export runs as CSV, Excel or PDF">&#8615;</button>
@@ -2623,48 +2705,75 @@
       <button class="modal-close" id="modal-close" aria-label="Close">×</button>
     </div>
 
-    <div class="agent-banner">
-      <span class="dot"></span>
-      <span>Data: <code id="agent-status">articles.json</code> — auto-updated weekly by <code>agent_fetcher.py</code>. ★ = boosted tier (clinical trials, clinical observations, translational research).</span>
-    </div>
-
-    <div class="priority-filters" id="priority-filters">
-      <span class="pf-label">PRIORITY</span>
-    </div>
-
-    <div class="priority-filters" id="modality-filters">
-      <span class="pf-label">MODALITY</span>
-    </div>
-
-    <div class="priority-filters" id="funder-filters">
-      <span class="pf-label">FUNDER</span>
+    <div class="lane-tabs" id="lane-tabs" role="tablist" aria-label="What to search" hidden>
+      <button class="lane-tab active" data-lane="papers" role="tab">Papers <span class="count" id="lane-n-papers"></span></button>
+      <button class="lane-tab" data-lane="nih" role="tab" title="NIH RePORTER projects — autism-related awards">Funding <span class="count" id="lane-n-nih"></span></button>
+      <button class="lane-tab" data-lane="patents" role="tab" title="USPTO patents and applications">Patents <span class="count" id="lane-n-patents"></span></button>
     </div>
 
     <div class="modal-filters">
-      <span class="filter-label" id="filter-search-label">SEARCH</span>
-      <input type="search" id="filter-search" placeholder="Title, author, abstract, MeSH, PMID, or is:preprint · is:via · is:new · is:shared · funder:marcus" autocomplete="off">
-      <label class="scope-toggle" id="filter-scope-label" title="Search every node, not just this one">
-        <input type="checkbox" id="filter-scope"> All nodes
-      </label>
-      <span class="filter-label">FROM</span>
-      <input type="date" id="filter-from">
-      <span class="filter-label">TO</span>
-      <input type="date" id="filter-to">
-      <button class="filter-clear" id="filter-clear">Reset</button>
+      <input type="search" id="filter-search" placeholder="Search this branch — title, author, abstract, MeSH or PMID" autocomplete="off" aria-label="Search">
+      <button class="filter-btn" id="filter-toggle" aria-expanded="false" aria-controls="filter-panel" title="Sort, priority, modality, funder, dates">
+        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M7 12h10M10 18h4"/></svg>
+        Filters <span class="filter-n" id="filter-n" hidden></span>
+      </button>
+    </div>
+
+    <div class="filter-panel" id="filter-panel" hidden>
+      <div class="priority-filters" id="sort-row">
+        <span class="pf-label">SORT</span>
+        <div class="sort-toggle">
+          <button class="sort-btn" data-sort="relevance" data-lanes="papers nih patents" id="sort-relevance" title="Best match for the question first">Best match</button>
+          <button class="sort-btn active" data-sort="date-desc" data-lanes="papers nih patents">Newest</button>
+          <button class="sort-btn" data-sort="date-asc" data-lanes="papers nih patents">Oldest</button>
+          <button class="sort-btn" data-sort="priority" data-lanes="papers" title="Clinical trials, clinical observations and translational work first">Priority</button>
+          <button class="sort-btn" data-sort="award-desc" data-lanes="nih" title="Largest award first">Largest award</button>
+          <button class="sort-btn" data-sort="title-asc" data-lanes="papers nih patents">A–Z</button>
+          <button class="sort-btn" data-sort="if-desc" data-lanes="papers">High IF</button>
+          <button class="sort-btn" data-sort="h-desc" data-lanes="papers">H-index</button>
+        </div>
+      </div>
+      <div class="priority-filters" id="priority-filters" data-lanes="papers">
+        <span class="pf-label">PRIORITY</span>
+      </div>
+      <div class="priority-filters" id="nih-filters" data-lanes="nih">
+        <span class="pf-label">GRANT</span>
+        <select id="nih-fy" aria-label="Fiscal year"></select>
+        <select id="nih-ic" aria-label="Institute"></select>
+        <select id="nih-min" aria-label="Minimum award">
+          <option value="">Any award size</option>
+          <option value="250000">$250K and up</option>
+          <option value="500000">$500K and up</option>
+          <option value="1000000">$1M and up</option>
+          <option value="2500000">$2.5M and up</option>
+        </select>
+      </div>
+      <div class="priority-filters" id="pat-filters" data-lanes="patents">
+        <span class="pf-label">STATUS</span>
+      </div>
+      <div class="priority-filters" id="modality-filters">
+        <span class="pf-label">MODALITY</span>
+      </div>
+      <div class="priority-filters" id="funder-filters" data-lanes="papers">
+        <span class="pf-label">FUNDER</span>
+      </div>
+      <div class="priority-filters" id="date-row">
+        <span class="pf-label">DATES</span>
+        <input type="date" id="filter-from" aria-label="From date">
+        <span class="filter-label">TO</span>
+        <input type="date" id="filter-to" aria-label="To date">
+        <label class="scope-toggle" id="filter-scope-label" title="Search every node, not just this one">
+          <input type="checkbox" id="filter-scope"> All nodes
+        </label>
+        <button class="filter-clear" id="filter-clear">Reset all</button>
+      </div>
+      <div class="filter-tip" id="filter-tip">Also in the search box: <code>is:preprint</code> <code>is:new</code> <code>is:via</code> <code>is:shared</code> <code>via:name</code> <code>funder:marcus</code></div>
     </div>
 
     <div class="modal-body">
       <div class="result-count">
-        <span><span id="result-count-n">0</span> ARTICLES</span>
-        <div class="sort-toggle">
-          <button class="sort-btn" data-sort="relevance" id="sort-relevance" style="display:none;" title="Best match for the question first">Relevance</button>
-          <button class="sort-btn active" data-sort="priority">Priority</button>
-          <button class="sort-btn" data-sort="date-desc">Newest</button>
-          <button class="sort-btn" data-sort="date-asc">Oldest</button>
-          <button class="sort-btn" data-sort="title-asc">A–Z</button>
-          <button class="sort-btn" data-sort="if-desc">High IF</button>
-          <button class="sort-btn" data-sort="h-desc">H-index</button>
-        </div>
+        <span><span id="result-count-n">0</span> <span id="result-count-what">ARTICLES</span> <span class="rc-sort" id="result-sort-label"></span></span>
+        <button class="rc-clear" id="filter-clear-inline" hidden>Clear filters</button>
       </div>
       <div id="article-list"></div>
     </div>
@@ -2709,7 +2818,7 @@ const TAGS = {
   viral: { label: 'Viral vector', re: /\bAAV\d*\b|adeno-associated|dependovirus|lentivir|adenovir|retrovir|viral vector|virus[- ]mediated|genetic vectors/i },
   ab: { label: 'Antibody', re: /antibod|monoclonal|\bmAbs?\b|immunoglobulin|\bIVIG\b|nanobod/i },
   pep: { label: 'Peptide', re: /peptide|oxytocin|vasopressin|insulin-like growth factor|\bIGF-?1\b|secretin|\bGLP-?1\b/i },
-  sm: { label: 'Small molecule', re: /small[- ]molecule|pharmacotherap|pharmacologic(?:al)? (?:treatment|intervention|therap|rescue)|drug (?:repurpos|discovery|screen|candidate|treatment|therapy)|medication|antipsychotic|serotonin uptake inhibitors|bumetanide|arbaclofen|risperidone|aripiprazole|cannabidiol|\bCBD\b|balovaptan|metformin|rapamycin|mTOR inhibitor|\bSSRIs?\b|fluoxetine|sertraline|suramin|memantine|\bketamine\b|psilocybin|psychedelic/i },
+  sm: { label: 'Small molecule', re: /small[- ]molecule|pharmacotherap|pharmacologic(?:al)? (?:treatment|intervention|therap|rescue)|drug (?:repurpos|discovery|screen|candidate|treatment|therapy)|medication|antipsychotic|serotonin uptake inhibitors|bumetanide|arbaclofen|risperidone|aripiprazole|cannabidiol|\bCBD\b|balovaptan|metformin|rapamycin|mTOR inhibitor|\bSSRIs?\b|fluoxetine|sertraline|suramin|memantine|\bketamine\b|psilocybin|psychedelic|antipsychotic|antidepressant|anxiolytic|psychostimulant|stimulant medication|anticonvulsant|antiepileptic|psychotropic|psychopharmacolog|buspirone|cariprazine|lumateperone|brexpiprazole|lurasidone|olanzapine|quetiapine|ziprasidone|paliperidone|haloperidol|clozapine|pimavanserin|xanomeline|KarXT|methylphenidate|atomoxetine|guanfacine|clonidine|amphetamine|lisdexamfetamine|modafinil|citalopram|escitalopram|paroxetine|fluvoxamine|venlafaxine|duloxetine|mirtazapine|bupropion|trazodone|vortioxetine|clomipramine|propranolol|naltrexone|donepezil|galantamine|rivastigmine|amantadine|riluzole|acamprosate|baclofen|gabapentin|pregabalin|lithium|valpro(?:ate|ic acid)|divalproex|lamotrigine|topiramate|levetiracetam|ganaxolone|zuranolone|sevoflurane|dexmedetomidine|melatonin|minocycline|lovastatin|simvastatin|atorvastatin|everolimus|sirolimus|pioglitazone|sulforaphane|N-acetyl ?cysteine|\bNAC\b|d-cycloserine|folinic acid|(?:levo)?leucovorin|pregnenolone|mavoglurant|basimglurant|tideglusib|bryostatin|cannabi(?:noid|divarin)|\bCBDV\b|\bTHC\b|\bMDMA\b|\bLSD\b|esomeprazole|linaclotide|tianeptine|ondansetron|memantine|nicotine|tasimelteon|\b\w+(?:piprazole|peridone|oxetine|azepam|triptyline|setron|racetam|glurant|vaptan)\b/i },
   dev: { label: 'Device / stimulation', re: /\bdevices?\b|neurostimulat|brain stimulation|neuromodulat|transcranial|\bTMS\b|\btDCS\b|\btACS\b|deep brain stimulation|\bDBS\b|vagus nerve|neurofeedback|wearable|implant|brain-computer|\bBCI\b|robot(?:ic)?[- ]assisted/i },
   supports: { label: 'Interventions & supports', re: /intervention|therap|treatment|training|support|program|service|curriculum|coaching/i },
   beh: { label: 'Behavioral', re: /behaviou?ral (?:intervention|therapy|treatment|training)|behavior therapy|applied behavior analysis|\bABA\b|early intervention|parent[- ]mediated|parent training|caregiver-mediated|social skills|cognitive[- ]behaviou?r|\bCBT\b|Early Start Denver|\bESDM\b|naturalistic developmental|speech(?:-language)? therapy|occupational therapy|music therapy|mindfulness|psychosocial (?:intervention|treatment)|play-based|peer-mediated|pivotal response/i },
@@ -3466,7 +3575,7 @@ const modEl = document.getElementById('modality-filters');
 const fundEl = document.getElementById('funder-filters');
 
 let currentBranch = null;
-let currentSort = 'priority';
+let currentSort = 'date-desc';   // recency is the standing default; Filters changes it
 let activeTiers = new Set();
 let activeMods = new Set();   // therapeutic-modality filter, OR semantics
 // Funder filter (see funders.py): article.funders = {marcus: {via, snippet}}
@@ -3577,17 +3686,19 @@ function renderBranchSub(branchKey) {
         '<span class="sub-journals">JOURNALS: ' +
         journalsInBranch.map(j => escapeHtml(j.name) + ' (IF ' + j.if + ')').join(' · ') +
         '</span>' + learnedTermsHtml(branchKey) +
+        '<br><span class="learned-line">Data: <code>articles.json</code>, refreshed weekly by <code>agent_fetcher.py</code>. ★ = boosted tier (clinical trials, clinical observations, translational research).</span>' +
       '</div>'
     : '';
   subEl.innerHTML = escapeHtml(b.blurb) +
     ' <button class="sub-toggle" id="sub-toggle" aria-expanded="' + open + '">' +
-      (open ? '\u25BE hide detail' : '\u25B8 ' + journalsInBranch.length + ' journals, learned terms') +
+      (open ? '\u25BE hide detail' : '\u25B8 ' + journalsInBranch.length + ' journals, learned terms, data source') +
     '</button>' + detail;
   const t = document.getElementById('sub-toggle');
   if (t) t.addEventListener('click', () => setSubDetailOpen(!subDetailOpen()));
 }
 function openBranchModal(branchKey) {
   GLOBAL_SEARCH = false;
+  ASK_LANE = 'papers';
   askModeUI(false);
   ensureAbstracts();
   ensureFunders();
@@ -3602,6 +3713,7 @@ function openBranchModal(branchKey) {
   searchEl.value = ''; fromEl.value = ''; toEl.value = '';
   scopeEl.checked = false;
   scopeLabelEl.classList.remove('on');
+  setFilterPanel(false);
   activeTiers.clear();
   buildPriorityChips();
   buildModalityChips(); buildFunderChips();
@@ -3623,20 +3735,446 @@ function openBranchModal(branchKey) {
 // by serve.py, baked by publish.py — and works on the static public copy too.
 let GLOBAL_SEARCH = false;
 const SEARCH_PLACEHOLDER = searchEl.getAttribute('placeholder');
-const ASK_PLACEHOLDER = 'Ask in plain English, or type a name, journal or PMID — e.g. does inflammation cause autism';
+const ASK_PLACEHOLDER = 'Ask in plain English, or type a name, journal, PMID or grant number — e.g. does inflammation cause autism';
 const ASK_EXAMPLES = ['gut bacteria and behaviour', 'does inflammation cause autism',
                       'oxytocin randomized trial', 'eye tracking in toddlers'];
 
 function setSort(key) {
   currentSort = key;
-  document.querySelectorAll('.sort-btn').forEach(b => b.classList.toggle('active', b.dataset.sort === key));
+  syncSortButtons();
 }
 function askModeUI(on) {
-  document.getElementById('sort-relevance').style.display = on ? '' : 'none';
+  document.getElementById('lane-tabs').hidden = !on;
   searchEl.setAttribute('placeholder', on ? ASK_PLACEHOLDER : SEARCH_PLACEHOLDER);
-  document.getElementById('filter-search-label').textContent = on ? 'ASK' : 'SEARCH';
+  // Ask ranks a typed question best-match-first; with nothing typed (and in
+  // every branch) the list is newest-first — see effectiveSort.
   if (on) setSort('relevance');
-  else if (currentSort === 'relevance') setSort('priority');
+  else if (currentSort === 'relevance') setSort('date-desc');
+}
+
+// ---- Ask lanes: the same question against papers, NIH funding and patents ----
+// Papers rank over ask-index.json (title, MeSH, abstract). Grants and patents
+// have no abstracts in their stores, so their lanes rank over what the rows do
+// carry — title (×3), organisation / assignee, investigators / inventors and
+// identifiers — with the same BM25 and the same word folding. The modality
+// chips and the date range are shared by all three; each lane adds its own.
+let ASK_LANE = 'papers';
+const LANE_PAGE = 60;
+let LANE_SHOWN = LANE_PAGE;
+const LANE_STOP = new Set('the and for with from that this what which does have has had are was were how why who can could about into than then their there autism autistic asd spectrum disorder disorders'.split(' '));
+const SORT_LABELS = { relevance: 'best match first', 'date-desc': 'newest first', 'date-asc': 'oldest first',
+  priority: 'by priority', 'title-asc': 'A–Z', 'if-desc': 'by impact factor', 'h-desc': 'by journal h-index',
+  'award-desc': 'largest award first' };
+const LANE_SORTS = {
+  papers:  ['relevance', 'date-desc', 'date-asc', 'priority', 'title-asc', 'if-desc', 'h-desc'],
+  nih:     ['relevance', 'date-desc', 'date-asc', 'award-desc', 'title-asc'],
+  patents: ['relevance', 'date-desc', 'date-asc', 'title-asc'],
+};
+const LANES = {
+  nih: {
+    noun: 'NIH PROJECTS', one: 'NIH project', many: 'NIH projects',
+    url: () => PUBLIC_MODE ? 'nih-data.json' : '/api/nih',
+    rows: d => d.projects || [],
+    date: r => r.notice || r.start || (r.fy ? r.fy + '-01-01' : ''),
+    text: r => [[r.title, 3], [r.org, 1], [(r.piNames || []).join(' '), 1], [r.icName, 1], [r.ic, 1], [r.num, 1], [r.city, 1], [r.state, 1]],
+    state: 'idle', data: null, fy: '', ic: '', min: '',
+  },
+  patents: {
+    noun: 'PATENTS', one: 'patent', many: 'patents',
+    url: () => PUBLIC_MODE ? 'patents-data.json' : '/api/patents',
+    rows: d => d.patents || [],
+    date: r => r.date || r.filed || '',
+    text: r => [[r.title, 3], [(r.assignees || []).join(' '), 1], [(r.inventors || []).join(' '), 1], [r.id, 1], [r.patNum, 1], [r.appNum, 1], [r.city, 1]],
+    state: 'idle', data: null, status: new Set(),
+  },
+};
+function laneTokens(text) {
+  return (String(text || '').toLowerCase().match(/[a-z0-9][a-z0-9\-]*/g) || []).filter(w => w.length > 2).map(askNorm);
+}
+function ensureLane(k) {
+  const L = LANES[k];
+  if (L.state !== 'idle') return;
+  L.state = 'loading';
+  fetch(L.url(), { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('unavailable'); return r.json(); })
+    .then(d => {
+      const rows = L.rows(d), df = new Map();
+      let total = 0;
+      const docs = rows.map(r => {
+        const tf = new Map(); let len = 0; const hay = [];
+        for (const [txt, w] of L.text(r)) {
+          if (!txt) continue;
+          hay.push(String(txt).toLowerCase());
+          for (const t of laneTokens(txt)) { tf.set(t, (tf.get(t) || 0) + w); len += w; }
+        }
+        tf.forEach((_, t) => df.set(t, (df.get(t) || 0) + 1));
+        total += len || 1;
+        return { r, tf, len: len || 1, hay: hay.join(' \n '), date: L.date(r) };
+      });
+      L.data = { docs, df, n: docs.length, avglen: docs.length ? total / docs.length : 1 };
+      L.state = 'ready';
+      if (k === 'nih') buildNihSelects();
+      if (GLOBAL_SEARCH && backdrop.classList.contains('open')) { buildLaneChips(); renderArticles(); }
+    })
+    .catch(() => { L.state = 'unavailable'; if (GLOBAL_SEARCH && backdrop.classList.contains('open')) renderArticles(); });
+}
+// One question against one lane -> Map(doc -> {score, matched, literal, rel}),
+// or null when there is nothing to rank (an empty box, or filter tokens only).
+function laneRank(k, q) {
+  const D = LANES[k].data;
+  const words = q.split(/\s+/).filter(t => t && !t.includes(':'));
+  if (!D || !words.length) return null;
+  const stop = ASK ? ASK.stop : LANE_STOP;
+  const terms = [...new Set(words.filter(w => w.length > 2 && !stop.has(w)).map(askNorm))];
+  const k1 = 1.4, b = 0.75;
+  const hits = new Map();
+  let best = 0;
+  for (const d of D.docs) {
+    let score = 0; const matched = [];
+    for (const t of terms) {
+      const f = d.tf.get(t);
+      if (!f) continue;
+      const n = D.df.get(t) || 0;
+      score += Math.log(1 + (D.n - n + 0.5) / (n + 0.5)) * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / D.avglen));
+      matched.push(t);
+    }
+    // These rows are a title and a few names, so one common word ("therapy")
+    // would otherwise outrank a row carrying the whole question.
+    if (terms.length > 1) score *= Math.pow(matched.length / terms.length, 1.5);
+    // Every typed word present verbatim — a surname, a grant number, an
+    // assignee — always makes the list and outranks the merely related.
+    const literal = words.every(w => d.hay.includes(w));
+    if (score > 0 || literal) { hits.set(d, { score, matched, literal }); if (score > best) best = score; }
+  }
+  let top = 0;
+  hits.forEach(v => { if (v.literal) v.score += best || 1; if (v.score > top) top = v.score; });
+  hits.forEach(v => { v.rel = top ? v.score / top : 0; });
+  return { hits, terms: terms.length ? terms : words };
+}
+// ---- reading a sentence, not just keywords ----
+// "find a recent patent from Georgia" carries a place, an order and a lot of
+// filler. Pull out what is really a filter — a US state, a year or a span of
+// time, a patent status, newest / oldest / largest — and rank only the words
+// that are left. Whatever was understood is echoed above the results.
+const US_STATES = { alabama: 'AL', alaska: 'AK', arizona: 'AZ', arkansas: 'AR', california: 'CA', colorado: 'CO',
+  connecticut: 'CT', delaware: 'DE', 'district of columbia': 'DC', 'washington dc': 'DC', florida: 'FL', georgia: 'GA',
+  hawaii: 'HI', idaho: 'ID', illinois: 'IL', indiana: 'IN', iowa: 'IA', kansas: 'KS', kentucky: 'KY', louisiana: 'LA',
+  maine: 'ME', maryland: 'MD', massachusetts: 'MA', michigan: 'MI', minnesota: 'MN', mississippi: 'MS', missouri: 'MO',
+  montana: 'MT', nebraska: 'NE', nevada: 'NV', 'new hampshire': 'NH', 'new jersey': 'NJ', 'new mexico': 'NM',
+  'new york': 'NY', 'north carolina': 'NC', 'north dakota': 'ND', ohio: 'OH', oklahoma: 'OK', oregon: 'OR',
+  pennsylvania: 'PA', 'puerto rico': 'PR', 'rhode island': 'RI', 'south carolina': 'SC', 'south dakota': 'SD',
+  tennessee: 'TN', texas: 'TX', utah: 'UT', vermont: 'VT', virginia: 'VA', 'west virginia': 'WV', washington: 'WA',
+  wisconsin: 'WI', wyoming: 'WY' };
+const STATE_NAME = {};
+Object.entries(US_STATES).forEach(([n, c]) => { if (!STATE_NAME[c]) STATE_NAME[c] = n.replace(/\b[a-z]/g, m => m.toUpperCase()).replace(' Of ', ' of '); });
+const STATE_RE = new RegExp('\\b(' + Object.keys(US_STATES).sort((a, b) => b.length - a.length).join('|') + ')\\b', 'g');
+// "Georgia Tech", "University of Washington": an institution, not a place filter.
+const INSTITUTION_AFTER = /^\s+(tech|institute|state university|university|college|school|medical|health|regents|research|commonwealth)\b/;
+const INSTITUTION_BEFORE = /\b(university|college|institute|school|state) of\s+$/;
+const LANE_FILLER = new Set(('find show me give get list search any all some a an the of from in by for on about with that are is was were ' +
+  'what which who there do does did we have has i want to look up please related regarding patent patents grant grants project projects ' +
+  'funding funded fund award awards awarded nih filed filing based located state and or').split(' '));
+function isoDaysAgo(days) { const d = new Date(Date.now() - days * 864e5); return d.toISOString().slice(0, 10); }
+function laneIntent(k, q) {
+  const it = { states: new Set(), from: '', to: '', sort: '', status: new Set(), notes: [], rest: '' };
+  const keep = q.split(/\s+/).filter(t => t.includes(':'));
+  let text = ' ' + q.split(/\s+/).filter(t => !t.includes(':')).join(' ') + ' ';
+  const take = (re, fn) => { text = text.replace(re, (...m) => { const r = fn(...m); return r === false ? m[0] : ' '; }); };
+  const NUM = { one: 1, two: 2, three: 3, four: 4, five: 5, ten: 10, few: 3, couple: 2 };
+  take(/\b(?:in |over |within )?(?:the )?(?:last|past) (?:(\d+|one|two|three|four|five|ten|few|couple) )?(year|month|week)s?\b/g, (m, n, unit) => {
+    const c = n ? (NUM[n] || +n) : 1;
+    it.from = isoDaysAgo(c * (unit === 'year' ? 365 : unit === 'month' ? 30.5 : 7));
+    it.notes.push('last ' + (c > 1 ? c + ' ' + unit + 's' : unit));
+  });
+  take(/\bthis year\b/g, () => { it.from = new Date().getFullYear() + '-01-01'; it.notes.push('this year'); });
+  take(/\b(?:since|after|from) ((?:19|20)\d\d)\b/g, (m, y) => { it.from = y + '-01-01'; it.notes.push('since ' + y); });
+  take(/\b(?:before|until|prior to) ((?:19|20)\d\d)\b/g, (m, y) => { it.to = (y - 1) + '-12-31'; it.notes.push('before ' + y); });
+  take(/\b(?:(?:in|during|from) )?((?:19|20)\d\d)\b/g, (m, y) => { it.from = y + '-01-01'; it.to = y + '-12-31'; it.notes.push('in ' + y); });
+  take(STATE_RE, (m, name, off, whole) => {
+    if (INSTITUTION_AFTER.test(whole.slice(off + m.length)) || INSTITUTION_BEFORE.test(whole.slice(0, off))) return false;
+    it.states.add(US_STATES[name]);
+  });
+  take(/\b(?:from|in) ([a-z]{2})(?= )/g, (m, c) => {
+    c = c.toUpperCase();
+    if (!STATE_NAME[c]) return false;
+    it.states.add(c);
+  });
+  if (it.states.size) it.notes.unshift('from ' + [...it.states].map(c => STATE_NAME[c]).join(' or '));
+  if (k === 'patents') {
+    take(/\b(granted|issued)\b/g, () => { it.status.add('Granted'); });
+    take(/\b(pending|published|applications?)\b/g, () => { it.status.add('Application'); });
+    take(/\bprovisionals?\b/g, () => { it.status.add('Provisional'); });
+    take(/\b(pct|international)\b/g, () => { it.status.add('PCT'); });
+    if (it.status.size) it.notes.push([...it.status].join(' or ').toLowerCase());
+  } else {
+    take(/\b(largest|biggest|highest|top)\b/g, () => { it.sort = 'award-desc'; });
+  }
+  take(/\b(most recent|recently|recent|latest|newest|new)\b/g, () => { it.sort = it.sort || 'date-desc'; });
+  take(/\b(oldest|earliest)\b/g, () => { it.sort = it.sort || 'date-asc'; });
+  if (it.sort) it.notes.push(SORT_LABELS[it.sort]);
+  const words = text.split(/\s+/).filter(Boolean);
+  // Only strip filler once something was understood as a filter — otherwise a
+  // bare keyword search behaves exactly as it did.
+  const rest = it.notes.length ? words.filter(w => !LANE_FILLER.has(w)) : words;
+  it.rest = rest.concat(keep).join(' ');
+  return it;
+}
+let LANE_INTENT_SORT = '';
+function laneList(k, q) {
+  const L = LANES[k], D = L.data;
+  if (!D) return { list: [], rank: null, intent: null };
+  const intent = laneIntent(k, q);
+  q = intent.rest;
+  let list = D.docs;
+  if (intent.states.size) list = list.filter(d => intent.states.has(d.r.state));
+  if (intent.from) list = list.filter(d => d.date && d.date >= intent.from);
+  if (intent.to)   list = list.filter(d => d.date && d.date <= intent.to);
+  if (intent.status.size) list = list.filter(d => intent.status.has(patentStatus(d.r)));
+  if (activeMods.size) list = list.filter(d => (d.r.mods || []).some(m => activeMods.has(m)));
+  if (fromEl.value) list = list.filter(d => d.date && d.date >= fromEl.value);
+  if (toEl.value)   list = list.filter(d => d.date && d.date <= toEl.value);
+  if (k === 'nih') {
+    if (L.fy)  list = list.filter(d => String(d.r.fy) === L.fy);
+    if (L.ic)  list = list.filter(d => d.r.ic === L.ic);
+    if (L.min) list = list.filter(d => (d.r.award || 0) >= +L.min);
+  } else if (L.status.size) {
+    list = list.filter(d => L.status.has(patentStatus(d.r)));
+  }
+  const rank = laneRank(k, q);
+  if (rank) list = list.filter(d => rank.hits.has(d));
+  else if (list === D.docs) list = list.slice();
+  return { list, rank, intent };
+}
+function effectiveSort(ranked) {
+  let key = LANE_SORTS[ASK_LANE].includes(currentSort) ? currentSort : 'date-desc';
+  if (key === 'relevance' && !ranked) key = 'date-desc';
+  // "recent" / "oldest" / "largest" in the question sets the order, unless the
+  // reader has picked a specific sort of their own under Filters.
+  if (ASK_LANE !== 'papers' && LANE_INTENT_SORT && (currentSort === 'relevance' || currentSort === 'date-desc')) key = LANE_INTENT_SORT;
+  return key;
+}
+// The stored status strings are long and six-fold; four buckets read better.
+function patentStatus(r) {
+  const s = (r.status || '').toLowerCase();
+  if (s.startsWith('granted')) return 'Granted';
+  if (s.startsWith('pct')) return 'PCT';
+  if (s.startsWith('provisional')) return 'Provisional';
+  return 'Application';
+}
+// Where the owner is: "Atlanta, GA" for a US owner, "Oxford, GB" abroad.
+function patentPlace(r) {
+  const tail = r.state || (r.locCountry && r.locCountry !== 'US' ? r.locCountry : '');
+  return [tidyCaps(r.city), tail].filter(Boolean).join(', ');
+}
+// RePORTER and the USPTO shout. Lower-case all-caps strings for reading, keeping
+// short tokens (ASD, MRI, DNA) and anything already mixed-case as they are.
+const SMALL_WORDS = new Set('a an and as at by for from in into of on or the to via with'.split(' '));
+function tidyCaps(str) {
+  str = String(str || '');
+  if (!str || str !== str.toUpperCase()) return str;
+  return str.toLowerCase().replace(/[a-z0-9\u00c0-\u024f][a-z0-9\u00c0-\u024f']*/g, (w, i) => {
+    if (i > 0 && SMALL_WORDS.has(w)) return w;
+    if (w.length <= 3 && !SMALL_WORDS.has(w) || /\d/.test(w)) return w.toUpperCase();
+    return w[0].toUpperCase() + w.slice(1);
+  });
+}
+function money(n) {
+  if (!n) return '—';
+  return n >= 1e9 ? '$' + (n / 1e9).toFixed(2) + 'B' : n >= 1e6 ? '$' + (n / 1e6).toFixed(n >= 1e7 ? 1 : 2) + 'M' : '$' + Math.round(n / 1e3) + 'K';
+}
+function laneWhyHtml(h) {
+  if (!h) return '';
+  const pct = Math.round(h.rel * 100);
+  return `<div class="ask-why"><span class="ask-rel" title="relevance ${pct}%"><i style="width:${pct}%"></i></span><span>${
+    h.matched.length ? 'matched ' + h.matched.map(t => `<em>${escapeHtml(t)}</em>`).join(', ') : 'exact match'}${
+    h.literal && h.matched.length ? ' · every word present' : ''}</span></div>`;
+}
+function modBadges(r) {
+  return (r.mods || []).filter(k => TAGS[k]).slice(0, 3)
+    .map(k => `<span class="mod-badge">${escapeHtml(TAGS[k].label)}</span>`).join('');
+}
+function laneCardHtml(k, d, h) {
+  const r = d.r;
+  if (k === 'nih') {
+    const pis = (r.piNames && r.piNames.length ? r.piNames : r.pis || []).slice(0, 4).join(', ');
+    const place = [tidyCaps(r.city), r.state].filter(Boolean).join(', ');
+    return `
+    <a class="article lane-card" style="--priority-color: var(--gold)" href="${escapeHtml(r.url || '#')}" target="_blank" rel="noopener">
+      <div class="priority-badge" title="Award for FY ${escapeHtml(r.fy)}">${money(r.award)}</div>
+      <div class="article-title">${escapeHtml(r.title)}</div>
+      ${laneWhyHtml(h)}
+      <div class="article-meta">
+        <span class="journal">${escapeHtml(tidyCaps(r.org))}</span>
+        <span class="if-badge" title="${escapeHtml(r.icName || '')}">${escapeHtml(r.ic || '—')}</span>
+        <span class="if-badge">FY ${escapeHtml(r.fy)}</span>
+        ${modBadges(r)}
+        ${d.date ? `<span class="date">${formatDate(d.date)}</span>` : ''}
+        <span class="ext">↗ REPORTER</span>
+        <span class="authors">${pis ? 'PI: ' + escapeHtml(pis) + ' · ' : ''}${escapeHtml(r.num || '')}${place ? ' · ' + escapeHtml(place) : ''}</span>
+      </div>
+    </a>`;
+  }
+  const st = patentStatus(r);
+  const who = (r.assignees || []).map(tidyCaps).join('; ');
+  return `
+    <a class="article lane-card${st === 'Granted' ? '' : ' quiet'}" style="--priority-color: var(--neon-immuno)" href="${escapeHtml(r.url || '#')}" target="_blank" rel="noopener">
+      <div class="priority-badge" title="${escapeHtml(r.status || '')}">${st}</div>
+      <div class="article-title">${escapeHtml(tidyCaps(r.title))}</div>
+      ${laneWhyHtml(h)}
+      <div class="article-meta">
+        ${who ? `<span class="journal">${escapeHtml(who)}</span>` : ''}
+        <span class="if-badge">${escapeHtml(r.id || '')}</span>
+        ${modBadges(r)}
+        ${d.date ? `<span class="date">${formatDate(d.date)}</span>` : ''}
+        ${r.filed ? `<span class="date">filed ${formatDate(r.filed)}</span>` : ''}
+        <span class="ext">↗ PATENT</span>
+        <span class="authors">${escapeHtml((r.inventors || []).slice(0, 5).join(', '))}${(r.inventors || []).length > 5 ? ', et al.' : ''}${patentPlace(r) ? ' · ' + escapeHtml(patentPlace(r)) : ''}</span>
+      </div>
+    </a>`;
+}
+function renderLane(k, q, keepShown) {
+  const L = LANES[k];
+  if (!keepShown) LANE_SHOWN = LANE_PAGE;
+  if (L.state !== 'ready') {
+    countEl.textContent = '0';
+    listEl.innerHTML = '<div class="empty-state">' + (L.state === 'unavailable'
+      ? '// THIS LANE’S DATA COULD NOT BE LOADED' : '// LOADING…') + '</div>';
+    return false;
+  }
+  const { list, rank, intent } = laneList(k, q);
+  LANE_INTENT_SORT = intent.sort;
+  const key = effectiveSort(!!rank);
+  const byDate = (a, b) => (b.date || '').localeCompare(a.date || '');
+  switch (key) {
+    case 'relevance':  if (rank) list.sort((a, b) => rank.hits.get(b).score - rank.hits.get(a).score || byDate(a, b)); break;
+    case 'date-desc':  list.sort(byDate); break;
+    case 'date-asc':   list.sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999')); break;
+    case 'award-desc': list.sort((a, b) => (b.r.award || 0) - (a.r.award || 0) || byDate(a, b)); break;
+    case 'title-asc':  list.sort((a, b) => (a.r.title || '').localeCompare(b.r.title || '')); break;
+  }
+  countEl.textContent = list.length.toLocaleString();
+  let head = '';
+  if (rank) {
+    const what = '<span class="ask-terms">' + rank.terms.map(escapeHtml).join(', ') + '</span>';
+    head = list.length
+      ? '<b>' + list.length.toLocaleString() + '</b> of ' + L.data.n.toLocaleString() + ' ' + L.many + ' match ' + what + '.'
+      : 'No ' + L.many + ' match ' + what + '. These lanes search titles, organisations, people and identifiers — try fewer or more common words' + (activeFilterCount() ? ', or clear the filters' : '') + '.';
+  }
+  if (k === 'nih' && list.length) {
+    const sum = list.reduce((t, d) => t + (d.r.award || 0), 0);
+    head += (head ? ' ' : '') + '<b>' + money(sum) + '</b> awarded across ' + (rank ? 'them' : 'these ' + list.length.toLocaleString() + ' projects') + '.';
+  }
+  if (intent.notes.length) {
+    // Say how the sentence was read, so a surprising list can be traced to it.
+    const read = '<span class="ask-dim">Read as:</span> ' + L.many + ' ' + intent.notes.map(n => '<b>' + escapeHtml(n) + '</b>').join(', ') +
+      (rank ? '' : ' — <b>' + list.length.toLocaleString() + '</b> found') + '.' +
+      (k === 'patents' && intent.states.size ? ' <span class="ask-dim">Placed by the owner’s address — assignee, else applicant, else first inventor.</span>' : '');
+    head = read + (head ? '<br>' + head : '');
+  } else if (!list.length && !rank) head = '';
+  let html = head ? '<div class="ask-a-text ask-summary">' + head + '</div>' : '';
+  if (!list.length && !rank) html += '<div class="empty-state">// NOTHING MATCHES YOUR FILTERS</div>';
+  html += list.slice(0, LANE_SHOWN).map(d => laneCardHtml(k, d, rank && rank.hits.get(d))).join('');
+  if (list.length > LANE_SHOWN) {
+    html += '<button class="lane-more" id="lane-more">Show ' + Math.min(LANE_PAGE, list.length - LANE_SHOWN) + ' more of ' + (list.length - LANE_SHOWN).toLocaleString() + ' remaining</button>';
+  }
+  listEl.innerHTML = html;
+  const more = document.getElementById('lane-more');
+  if (more) more.addEventListener('click', () => { LANE_SHOWN += LANE_PAGE; renderLane(k, q, true); updateFilterUI(!!rank); });
+  return !!rank;
+}
+function setLane(k) {
+  ASK_LANE = k;
+  if (k !== 'papers') ensureLane(k);
+  buildModalityChips(); buildLaneChips();
+  renderArticles();
+  const body = listEl.closest('.modal-body'); if (body) body.scrollTop = 0;
+}
+function buildNihSelects() {
+  const L = LANES.nih, docs = L.data ? L.data.docs : [];
+  const fys = [...new Set(docs.map(d => d.r.fy))].filter(Boolean).sort((a, b) => b - a);
+  const ics = new Map();
+  docs.forEach(d => { if (d.r.ic) ics.set(d.r.ic, (ics.get(d.r.ic) || 0) + 1); });
+  document.getElementById('nih-fy').innerHTML = '<option value="">Any fiscal year</option>' +
+    fys.map(y => `<option value="${y}"${String(y) === L.fy ? ' selected' : ''}>FY ${y}</option>`).join('');
+  document.getElementById('nih-ic').innerHTML = '<option value="">Any institute</option>' +
+    [...ics.entries()].sort((a, b) => b[1] - a[1])
+      .map(([ic, n]) => `<option value="${escapeHtml(ic)}"${ic === L.ic ? ' selected' : ''}>${escapeHtml(ic)} (${n})</option>`).join('');
+  document.getElementById('nih-min').value = L.min;
+}
+function buildLaneChips() {
+  const el = document.getElementById('pat-filters'), L = LANES.patents;
+  while (el.children.length > 1) el.removeChild(el.lastChild);
+  const counts = {};
+  (L.data ? L.data.docs : []).forEach(d => { const s = patentStatus(d.r); counts[s] = (counts[s] || 0) + 1; });
+  const chip = (label, on, click, n) => {
+    const b = document.createElement('button');
+    b.className = 'pf-chip' + (on ? ' active' : '');
+    b.style.setProperty('--chip-color', n == null ? 'var(--ink-0)' : 'var(--ink-1)');
+    b.innerHTML = escapeHtml(label) + (n == null ? '' : ` <span class="count">${n}</span>`);
+    b.addEventListener('click', () => { click(); buildLaneChips(); renderArticles(); });
+    el.appendChild(b);
+  };
+  chip('All', L.status.size === 0, () => L.status.clear());
+  ['Granted', 'Application', 'PCT', 'Provisional'].forEach(s =>
+    chip(s, L.status.has(s), () => { L.status.has(s) ? L.status.delete(s) : L.status.add(s); }, counts[s] || 0));
+}
+
+// ---- the Filters button: one control in front of every narrowing option ----
+function setFilterPanel(open) {
+  document.getElementById('filter-panel').hidden = !open;
+  document.getElementById('filter-toggle').setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function activeFilterCount() {
+  let n = activeMods.size + (fromEl.value ? 1 : 0) + (toEl.value ? 1 : 0);
+  if (ASK_LANE === 'papers') n += activeTiers.size + activeFunders.size + (!GLOBAL_SEARCH && scopeEl.checked ? 1 : 0);
+  else if (ASK_LANE === 'nih') n += (LANES.nih.fy ? 1 : 0) + (LANES.nih.ic ? 1 : 0) + (LANES.nih.min ? 1 : 0);
+  else n += LANES.patents.status.size;
+  return n;
+}
+function syncSortButtons(ranked) {
+  if (ranked === undefined) ranked = !!(GLOBAL_SEARCH && searchEl.value.trim());
+  const key = effectiveSort(ranked);
+  document.querySelectorAll('#sort-row .sort-btn').forEach(b => {
+    const fits = b.dataset.lanes.split(' ').includes(ASK_LANE) && (b.dataset.sort !== 'relevance' || GLOBAL_SEARCH);
+    b.hidden = !fits;
+    b.classList.toggle('active', b.dataset.sort === key);
+  });
+  return key;
+}
+function updateFilterUI(ranked) {
+  const key = syncSortButtons(ranked);
+  document.getElementById('result-sort-label').textContent = '· ' + SORT_LABELS[key];
+  document.getElementById('result-count-what').textContent = ASK_LANE === 'papers' ? 'ARTICLES' : LANES[ASK_LANE].noun;
+  const n = activeFilterCount();
+  const badge = document.getElementById('filter-n');
+  badge.hidden = !n; badge.textContent = n;
+  document.getElementById('filter-toggle').classList.toggle('on', n > 0);
+  document.getElementById('filter-clear-inline').hidden = !n;
+  document.querySelectorAll('#filter-panel > [data-lanes]').forEach(row => {
+    row.hidden = !row.dataset.lanes.split(' ').includes(ASK_LANE);
+  });
+  document.getElementById('filter-tip').hidden = ASK_LANE !== 'papers';
+  if (GLOBAL_SEARCH) searchEl.setAttribute('placeholder',
+    ASK_LANE === 'patents' ? 'Ask about patents — e.g. find a recent patent from Georgia · granted oxytocin patents since 2020'
+    : ASK_LANE === 'nih' ? 'Ask about funding — e.g. largest grants in Massachusetts this year · recent microbiome projects in Texas'
+    : ASK_PLACEHOLDER);
+  document.querySelectorAll('#lane-tabs .lane-tab').forEach(t => {
+    t.classList.toggle('active', t.dataset.lane === ASK_LANE);
+    t.setAttribute('aria-selected', t.dataset.lane === ASK_LANE ? 'true' : 'false');
+  });
+}
+function resetFilters() {
+  activeMods.clear(); activeTiers.clear(); activeFunders.clear();
+  fromEl.value = ''; toEl.value = '';
+  Object.assign(LANES.nih, { fy: '', ic: '', min: '' });
+  LANES.patents.status.clear();
+  if (LANES.nih.data) buildNihSelects();
+  buildLaneChips();
+  buildPriorityChips();
+  // In library-wide search the scope toggle is hidden, so turning it off here
+  // would strand you inside one node with no visible control to get back out.
+  if (GLOBAL_SEARCH) { buildModalityChips(); buildFunderChips(); renderArticles(); return; }
+  setSearchScope(false);
 }
 
 // id -> article, rebuilt whenever the library changes size (an Agent Lab add).
@@ -3871,7 +4409,7 @@ function askSummaryHtml(ask, list) {
     : '<span class="ask-terms">' + (ask.terms.length ? ask.terms : ask.text).map(escapeHtml).join(', ') + '</span>';
   if (!list.length) {
     return '<div class="ask-a-text ask-summary">Nothing in the library matches ' + what +
-           '. Try fewer or more common words' + (activeTiers.size || activeMods.size || activeFunders.size || fromEl.value || toEl.value ? ', or clear the filters above' : '') + '.</div>';
+           '. Try fewer or more common words' + (activeTiers.size || activeMods.size || activeFunders.size || fromEl.value || toEl.value ? ', or clear the filters' : '') + '.</div>';
   }
   const per = {};
   list.forEach(a => { per[a.branch] = (per[a.branch] || 0) + 1; });
@@ -3882,7 +4420,7 @@ function askSummaryHtml(ask, list) {
   if (byBranch.length) {
     s += 'Concentrated in ' + byBranch.map(([k, v]) => '<b>' + escapeHtml(BRANCHES[k].label) + '</b> (' + v + ')').join(', ') + '. ';
   }
-  s += '<span class="ask-dim">' + (currentSort === 'relevance' ? 'Best match first.' : 'Sort by Relevance for best match first.') + '</span>';
+  s += '<span class="ask-dim">' + (effectiveSort(true) === 'relevance' ? '' : 'Choose Best match under Filters to rank them.') + '</span>';
   return '<div class="ask-a-text ask-summary">' + s + '</div>';
 }
 
@@ -3896,21 +4434,21 @@ function askMoreLike(id) {
 
 function openGlobalSearch(prefill) {
   GLOBAL_SEARCH = true;
+  ASK_LANE = 'papers';
   ensureAbstracts();
   ensureFunders();
   ensureAskIndex();
   ensureTrackedAuthors();
+  ensureLane('nih'); ensureLane('patents');
   askModeUI(true);
+  setFilterPanel(false);
   currentBranch = Object.keys(BRANCHES)[0];
   eyebrowEl.textContent = '// ASK · ALL NODES';
   eyebrowEl.style.color = 'var(--neon-immuno)';
   titleEl.textContent = 'Ask the library';
   subEl.innerHTML =
-    ARTICLES.length + ' articles across ' + Object.keys(BRANCHES).length + ' nodes. ' +
-    'Ask in plain English — every paper is ranked on its title, MeSH headings and abstract, and related MeSH vocabulary is searched too. ' +
-    'A name, journal or PMID still finds the exact paper, and an author’s name links to them in the Author Tracker. ' +
-    'Narrow by provenance with <code>is:preprint</code>, <code>is:via</code>, ' +
-    '<code>is:new</code>, <code>is:shared</code> or <code>via:name</code>.' +
+    'One question, three lanes — ' + ARTICLES.length.toLocaleString() + ' papers, NIH funding and patents. ' +
+    'Plain English works; so does a name, a journal, a PMID or a grant number.' +
     '<div class="ask-examples">' + ASK_EXAMPLES.map(q =>
       '<button class="ask-chip" data-q="' + escapeHtml(q) + '">' + escapeHtml(q) + '</button>').join('') + '</div>';
   subEl.querySelectorAll('.ask-chip').forEach(c => c.addEventListener('click', () => {
@@ -3924,7 +4462,7 @@ function openGlobalSearch(prefill) {
   scopeLabelEl.style.display = 'none';
   activeTiers.clear();
   buildPriorityChips();
-  buildModalityChips(); buildFunderChips();
+  buildModalityChips(); buildFunderChips(); buildLaneChips();
   renderArticles();
   backdrop.classList.add('open');
   setTimeout(() => searchEl.focus(), 60);
@@ -4043,6 +4581,13 @@ function buildModalityChips() {
     ? ARTICLES.slice()
     : ARTICLES.filter(a => a.branches.includes(currentBranch));
   const counts = {};
+  if (ASK_LANE !== 'papers') {
+    const D = LANES[ASK_LANE].data;
+    (D ? D.docs : []).forEach(d => (d.r.mods || []).forEach(m => counts[m] = (counts[m] || 0) + 1));
+    // Until the lane has loaded there are no counts; don't let the strip drop
+    // a modality the reader already picked in another lane.
+    if (!D) [...activeMods].forEach(m => { counts[m] = counts[m] || 1; });
+  } else
   branchArticles.forEach(a => (a.tags || []).forEach(m => counts[m] = (counts[m] || 0) + 1));
   renderModalityStrip(modEl, viewTagSet(), counts, activeMods, () => { buildModalityChips(); buildFunderChips(); renderArticles(); });
 }
@@ -4077,29 +4622,52 @@ document.getElementById('modal-close').addEventListener('click', closeModal);
 backdrop.addEventListener('click', (e) => { if (e.target === backdrop) closeModal(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
-function renderArticles() {
-  if (!currentBranch) return;
-  const q = searchEl.value.trim().toLowerCase();
+// The papers lane's result set for a question, before sorting.
+function paperList(q) {
   const fromD = fromEl.value ? new Date(fromEl.value) : null;
   const toD = toEl.value ? new Date(toEl.value) : null;
-
-  const allNodes = scopeEl.checked;
-  let list = allNodes ? ARTICLES.slice() : ARTICLES.filter(a => a.branches.includes(currentBranch));
+  let list = scopeEl.checked ? ARTICLES.slice() : ARTICLES.filter(a => a.branches.includes(currentBranch));
   if (activeTiers.size > 0) list = list.filter(a => activeTiers.has(a.priority));
   if (activeMods.size > 0) list = list.filter(a => (a.tags || []).some(m => activeMods.has(m)));
   if (activeFunders.size > 0) list = list.filter(a => a.funders && [...activeFunders].some(k => a.funders[k]));
   // Ask mode ranks the question instead of ANDing its words (see askQuery).
   const ask = (q && GLOBAL_SEARCH && ASK) ? askQuery(q) : null;
-  ASK_HITS = {};
-  if (ask) {
-    list = list.filter(a => ask.hits.has(a.id));
-    ask.hits.forEach((v, id) => { ASK_HITS[id] = v; });
-  } else if (q) list = list.filter(a => matchesQuery(a, q));
+  if (ask) list = list.filter(a => ask.hits.has(a.id));
+  else if (q) list = list.filter(a => matchesQuery(a, q));
   if (fromD) list = list.filter(a => new Date(a.date) >= fromD);
   if (toD)   list = list.filter(a => new Date(a.date) <= toD);
+  return { list, ask };
+}
+// Each lane tab carries how many rows the current question finds there, so a
+// question with nothing in the papers still shows where the answers are.
+function laneCounts(q, papersN) {
+  const out = { papers: papersN };
+  for (const k of ['nih', 'patents']) out[k] = LANES[k].state === 'ready' ? laneList(k, q).list.length : null;
+  for (const k of Object.keys(out)) {
+    document.getElementById('lane-n-' + k).textContent = out[k] == null ? '' : out[k].toLocaleString();
+  }
+  return out;
+}
+function renderArticles() {
+  if (!currentBranch) return;
+  const q = searchEl.value.trim().toLowerCase();
+  if (GLOBAL_SEARCH && ASK_LANE !== 'papers') {
+    laneCounts(q, paperList(q).list.length);
+    ASK_HITS = {}; SNIPS = {};
+    updateFilterUI(renderLane(ASK_LANE, q));
+    return;
+  }
+  updateFilterUI(renderPapers(q));
+}
+function renderPapers(q) {
+  const allNodes = scopeEl.checked;
+  const { list, ask } = paperList(q);
+  ASK_HITS = {};
+  if (ask) ask.hits.forEach((v, id) => { ASK_HITS[id] = v; });
+  const counts = GLOBAL_SEARCH ? laneCounts(q, list.length) : null;
 
   // Relevance only means something while a question is being ranked.
-  const sortKey = (currentSort === 'relevance' && !ask) ? 'priority' : currentSort;
+  const sortKey = effectiveSort(!!ask);
   switch (sortKey) {
     case 'relevance': list.sort((a, b) => ASK_HITS[b.id].score - ASK_HITS[a.id].score || b.date.localeCompare(a.date)); break;
     case 'priority': list.sort((a, b) => a.priorityRank - b.priorityRank || b.date.localeCompare(a.date)); break;
@@ -4128,9 +4696,14 @@ function renderArticles() {
         nodes.map(n => escapeHtml(n)).join(', ') + '.' +
         '<br><button onclick="setSearchScope(true)">Search all nodes</button></div>';
     } else {
-      listEl.innerHTML = authorHitsHtml(q) + (ask ? askSummaryHtml(ask, list) : '<div class="empty-state">// NO ARTICLES MATCH YOUR FILTERS</div>');
+      // Nothing in the papers, but the question may be answered by a grant
+      // or a patent — say so and offer the jump.
+      const other = !counts ? [] : ['nih', 'patents'].filter(k => counts[k])
+        .map(k => '<button class="lane-jump" onclick="setLane(\'' + k + '\')">' + counts[k].toLocaleString() + ' ' + (counts[k] === 1 ? LANES[k].one : LANES[k].many) + '</button>');
+      listEl.innerHTML = authorHitsHtml(q) + (ask ? askSummaryHtml(ask, list) : '<div class="empty-state">// NO ARTICLES MATCH YOUR FILTERS</div>') +
+        (q && other.length ? '<div class="scope-hint">Found elsewhere: ' + other.join(' · ') + '</div>' : '');
     }
-    return;
+    return !!ask;
   }
 
   // Cards that matched only in deep fields get their evidence attached.
@@ -4165,6 +4738,7 @@ function renderArticles() {
     html += renderArticleCard(a, allNodes, viewTagSet());
   }
   listEl.innerHTML = authorHitsHtml(q) + (ask ? askSummaryHtml(ask, list) : '') + funderNoteHtml(allNodes) + html;
+  return !!ask;
 }
 
 // With a funder chip on, say how far the atlas's slice falls short of Europe
@@ -4336,18 +4910,13 @@ function formatDate(iso) {
 
 [searchEl, fromEl, toEl].forEach(el => el.addEventListener('input', renderArticles));
 scopeEl.addEventListener('change', () => setSearchScope(scopeEl.checked));
-clearEl.addEventListener('click', () => {
-  activeMods.clear();
-  buildModalityChips(); buildFunderChips();
-  searchEl.value = ''; fromEl.value = ''; toEl.value = '';
-  activeTiers.clear();
-  buildPriorityChips();
-  buildModalityChips(); buildFunderChips();
-  // In library-wide search the scope toggle is hidden, so turning it off here
-  // would strand you inside one node with no visible control to get back out.
-  if (GLOBAL_SEARCH) { renderArticles(); return; }
-  setSearchScope(false);
-});
+clearEl.addEventListener('click', resetFilters);
+document.getElementById('filter-clear-inline').addEventListener('click', resetFilters);
+document.getElementById('filter-toggle').addEventListener('click', () =>
+  setFilterPanel(document.getElementById('filter-panel').hidden));
+document.querySelectorAll('#lane-tabs .lane-tab').forEach(t => t.addEventListener('click', () => setLane(t.dataset.lane)));
+[['nih-fy', 'fy'], ['nih-ic', 'ic'], ['nih-min', 'min']].forEach(([id, key]) =>
+  document.getElementById(id).addEventListener('change', e => { LANES.nih[key] = e.target.value; renderArticles(); }));
 
 document.querySelectorAll('.sort-btn').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -5802,22 +6371,23 @@ const DEMO_STEPS = [
   },
   {
     title: 'Inside a branch',
-    text: 'Every article filed under the branch, colour-coded by evidence tier, with full-text search, an all-nodes switch and a date range. The header lists the journals indexed for it and the terms it has learned from your votes.',
+    text: 'Every article filed under the branch, newest first and colour-coded by evidence tier, under one search box. Everything that narrows or reorders the list sits behind the Filters button; the header’s detail link lists the journals indexed for the branch and the terms it has learned from your votes.',
     target: () => document.getElementById('modal'),
     run() { const n = demoBigBranch(); if (n) openBranchModal(n.branch); },
   },
   {
     title: 'Priority & sorting',
-    text: 'Tier chips filter to just trials, clinical observations, translational work or reviews; sorting runs by priority, recency, title, journal impact factor or journal h-index — the demo just switched to newest-first.',
-    target: () => document.querySelector('#modal .result-count'),
-    also: '#priority-filters',
+    text: 'The Filters button opens every option in one place. Tier chips filter to just trials, clinical observations, translational work or reviews; sorting starts at newest-first and can run by priority, title, journal impact factor or journal h-index — the demo just switched to priority.',
+    target: () => document.getElementById('filter-panel'),
+    also: '#filter-toggle',
     run(state) {
+      setFilterPanel(true);
       state.timers.push(setTimeout(() => {
-        const b = document.querySelector('#modal .sort-btn[data-sort="date-desc"]');
+        const b = document.querySelector('#modal .sort-btn[data-sort="priority"]');
         if (b) b.click();
       }, 1800));
       state.undo.push(() => {
-        const b = document.querySelector('#modal .sort-btn[data-sort="priority"]');
+        const b = document.querySelector('#modal .sort-btn[data-sort="date-desc"]');
         if (b && currentBranch) b.click();
       });
     },
@@ -5827,6 +6397,8 @@ const DEMO_STEPS = [
     text: 'Each branch carries its own topic tabs, tagged from title and MeSH: Intervention shows the eight therapeutic modality lanes (gene, nucleic-acid, viral, antibody, peptide, small-molecule, device, behavioural), Neuroscience its imaging methods, Genetics its variant classes, and so on. The same eight modality lanes label press, grants, trials and the map — the demo just filtered to one.',
     target: () => document.getElementById('modality-filters'),
     run(state) {
+      setFilterPanel(true);
+      state.undo.push(() => setFilterPanel(false));
       state.timers.push(setTimeout(() => {
         const b = [...document.querySelectorAll('#modality-filters .pf-chip')]
           .find(el => !el.disabled && !el.classList.contains('active'));
@@ -5852,7 +6424,7 @@ const DEMO_STEPS = [
   },
   {
     title: 'Ask',
-    text: 'The large ⌕ Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, an author’s name adds a row that opens them in the Author Tracker — tracked or not — and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
+    text: 'The large ⌕ Ask button (or the / key) takes a plain-English question and ranks every node’s papers against it, with Funding and Patents tabs that run the same question over NIH projects and patent filings — titles, MeSH headings and abstracts, plus related MeSH vocabulary it picks up from the best hits. Each card shows a relevance bar and the words it matched; ≈ More like this finds a paper’s neighbours. A name, journal or PMID still finds the exact paper, an author’s name adds a row that opens them in the Author Tracker — tracked or not — and is:preprint, is:new, is:via and via:name narrow by provenance. The demo just asked about gut bacteria and behaviour.',
     target: () => document.getElementById('modal'),
     run(state) {
       openGlobalSearch();
