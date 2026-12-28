@@ -1,7 +1,7 @@
 {
  "_meta": {
   "schema_version": 5,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-28",
   "description": "Article store for the Autism Research Network Atlas.",
   "schema": {
    "id": "unique string id",
@@ -65,8 +65,8 @@
    "alpha": 1.0
   },
   "last_run": {
-   "at": "2026-12-21T09:26:13",
-   "added": 29,
+   "at": "2026-12-28T09:55:07",
+   "added": 32,
    "mode": "weekly"
   },
   "last_sync": "2026-10-12T11:19:05"
@@ -355,7 +355,7 @@
     "neg_events": 0,
     "updatedAt": "2026-08-05"
    },
-   "lastFetched": "2026-12-21"
+   "lastFetched": "2026-12-28"
   },
   "cytokines": {
    "color": "#ff2bd6",
@@ -364,7 +364,7 @@
    "pubmedQuery": "(\"IL-17\"[Title/Abstract] OR \"IL17\"[Title/Abstract] OR \"interleukin-17\"[Title/Abstract] OR \"interleukin 17\"[Title/Abstract] OR \"IL-17A\"[Title/Abstract] OR \"IL-17a\"[Title/Abstract] OR \"IL-17E\"[Title/Abstract] OR \"interleukin\"[Title/Abstract] OR \"interleukins\"[Title/Abstract] OR \"cytokine\"[Title/Abstract] OR \"cytokines\"[Title/Abstract] OR \"Th17\"[Title/Abstract] OR \"T helper 17\"[Title/Abstract] OR \"TNF-alpha\"[Title/Abstract] OR \"tumor necrosis factor\"[Title/Abstract] OR \"IL-6\"[Title/Abstract] OR \"IL-1\"[Title/Abstract] OR \"IL-1beta\"[Title/Abstract] OR \"IL-1β\"[Title/Abstract] OR \"IL-8\"[Title/Abstract] OR \"IL-10\"[Title/Abstract] OR \"IL-22\"[Title/Abstract] OR \"IL-33\"[Title/Abstract] OR \"neuroinflammation\"[Title/Abstract] OR \"neuroimmune\"[Title/Abstract] OR \"maternal immune activation\"[Title/Abstract] OR \"MIA\"[Title/Abstract] OR \"pro-inflammatory\"[Title/Abstract] OR \"proinflammatory\"[Title/Abstract] OR \"inflammatory\"[Title/Abstract] OR \"inflammation\"[Title/Abstract])",
    "minYear": 2021,
    "broadAutism": true,
-   "lastFetched": "2026-12-21",
+   "lastFetched": "2026-12-28",
    "learned": {
     "include": {
      "Oxytocin": {
@@ -427,7 +427,7 @@
     "neg_events": 4,
     "updatedAt": "2026-11-18"
    },
-   "lastFetched": "2026-12-21"
+   "lastFetched": "2026-12-28"
   },
   "neuroscience": {
    "color": "#ffb020",
@@ -453,7 +453,7 @@
     "neg_events": 0,
     "updatedAt": "2026-10-29"
    },
-   "lastFetched": "2026-12-21"
+   "lastFetched": "2026-12-28"
   },
   "genetics": {
    "color": "#7a5cff",
@@ -484,7 +484,7 @@
     "neg_events": 0,
     "updatedAt": "2026-09-29"
    },
-   "lastFetched": "2026-12-21"
+   "lastFetched": "2026-12-28"
   },
   "intervention": {
    "color": "#ff5757",
@@ -505,7 +505,7 @@
     "neg_events": 1,
     "updatedAt": "2026-11-18"
    },
-   "lastFetched": "2026-12-21"
+   "lastFetched": "2026-12-28"
   }
  },
  "articles": [
@@ -5986,7 +5986,7 @@
     "city": "Madison",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-39611328",
@@ -6862,7 +6862,7 @@
     "city": "",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42034056",
@@ -7016,7 +7016,7 @@
     "city": "Boston",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-41882355",
@@ -8306,7 +8306,7 @@
     "city": "Charlottesville",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-41495254",
@@ -9268,7 +9268,7 @@
     "state": "",
     "city": "Basel"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42153593",
@@ -10947,7 +10947,7 @@
     "city": "Chapel Hill",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42141307",
@@ -13880,7 +13880,7 @@
     "city": "Pittsburgh",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-41991716",
@@ -14684,7 +14684,7 @@
    "_priorityWas": "mechanistic",
    "firstAuthor": "Anderer S",
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-35131181",
@@ -15400,7 +15400,7 @@
     "city": "San Francisco",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42242209",
@@ -15440,7 +15440,7 @@
    "firstAuthor": "Cobbaert L",
    "lastAuthor": "Pavlopoulou G",
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42265894",
@@ -16104,7 +16104,7 @@
     "state": "",
     "city": "Dublin"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42365510",
@@ -16281,7 +16281,7 @@
     "city": "Aurora",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42366594",
@@ -17144,7 +17144,7 @@
     "state": "",
     "city": "Manchester"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42409184",
@@ -17355,7 +17355,7 @@
     "city": "New York",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42410084",
@@ -17440,7 +17440,7 @@
    "firstAuthor": "Zisman-Ilani Y",
    "lastAuthor": "Mandell DS",
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42430144",
@@ -17455,7 +17455,7 @@
    "_priorityWas": "mechanistic",
    "firstAuthor": "Anderer S",
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42411151",
@@ -17861,7 +17861,7 @@
     "state": "",
     "city": "Birmingham"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42449513",
@@ -17880,7 +17880,7 @@
     "state": "",
     "city": "Edinburgh"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42473297",
@@ -18185,7 +18185,7 @@
     "city": "Stanford",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42490140",
@@ -18687,7 +18687,7 @@
    "firstAuthor": "Burte B",
    "lastAuthor": "Tringali S",
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42522081",
@@ -18896,7 +18896,7 @@
     "state": "",
     "city": "Magdeburg"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42526678",
@@ -18906,7 +18906,18 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42526678/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-08-04",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Schizophrenia",
+    "Female",
+    "Cerebral Cortex",
+    "Male",
+    "Adult",
+    "Connectome",
+    "Transcriptome",
+    "Magnetic Resonance Imaging",
+    "Middle Aged"
+   ],
    "journalKey": "biol-psych",
    "alsoBranches": [
     "neuroscience"
@@ -18917,8 +18928,7 @@
     "country": "Spain",
     "state": "",
     "city": "Madrid"
-   },
-   "meshChecked": "2026-12-14"
+   }
   },
   {
    "id": "pm-42039560",
@@ -18945,7 +18955,7 @@
     "city": "Salt Lake City",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40199321",
@@ -19148,7 +19158,7 @@
     "city": "Jupiter",
     "country": "United States"
    },
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-35417672",
@@ -23675,7 +23685,7 @@
    },
    "firstAuthor": "Boxberger A",
    "lastAuthor": "Fishman I",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40885894",
@@ -25799,7 +25809,7 @@
    },
    "firstAuthor": "Saito YE",
    "lastAuthor": "Lin PI",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42545632",
@@ -25819,7 +25829,7 @@
    },
    "firstAuthor": "Sherwood KL",
    "lastAuthor": "Smith MJ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42541672",
@@ -25839,7 +25849,7 @@
    },
    "firstAuthor": "Perovic A",
    "lastAuthor": "Wexler K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42541671",
@@ -25859,7 +25869,7 @@
    },
    "firstAuthor": "Grieve CM",
    "lastAuthor": "Oosterling IJ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42525207",
@@ -25879,7 +25889,7 @@
    },
    "firstAuthor": "Chen YL",
    "lastAuthor": "Chen KL",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42501216",
@@ -25899,7 +25909,7 @@
    },
    "firstAuthor": "Egwu EO",
    "lastAuthor": "Clement A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42496859",
@@ -25919,7 +25929,7 @@
    },
    "firstAuthor": "Rivard M",
    "lastAuthor": "Forget J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42489802",
@@ -25939,7 +25949,7 @@
    },
    "firstAuthor": "Khan YT",
    "lastAuthor": "Baron-Cohen S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42189367",
@@ -26263,7 +26273,7 @@
    },
    "firstAuthor": "Martínez-García JJ",
    "lastAuthor": "Canizalez-Román A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42525206",
@@ -26283,7 +26293,7 @@
    },
    "firstAuthor": "Dueñas AD",
    "lastAuthor": "Kuperman K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42525203",
@@ -26303,7 +26313,7 @@
    },
    "firstAuthor": "Oh SJ",
    "lastAuthor": "Kim Y",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42525202",
@@ -26323,7 +26333,7 @@
    },
    "firstAuthor": "Gülle BT",
    "lastAuthor": "Ören Çelik MM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42496858",
@@ -26343,7 +26353,7 @@
    },
    "firstAuthor": "Goel A",
    "lastAuthor": "Xie Z",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42489803",
@@ -26363,7 +26373,7 @@
    },
    "firstAuthor": "Erlid C",
    "lastAuthor": "Øien RA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40120017",
@@ -26642,7 +26652,7 @@
    },
    "firstAuthor": "Martin ER",
    "lastAuthor": "Oguro-Ando A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42468411",
@@ -26696,7 +26706,7 @@
    },
    "firstAuthor": "Kaat AJ",
    "lastAuthor": "Roberts MY",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42555633",
@@ -26944,7 +26954,7 @@
    },
    "firstAuthor": "Macari SL",
    "lastAuthor": "Chawarska K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42383266",
@@ -27360,7 +27370,7 @@
    },
    "firstAuthor": "Akomolafe AF",
    "lastAuthor": "Chivese T",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42530744",
@@ -27379,7 +27389,7 @@
    },
    "firstAuthor": "Ambrose K",
    "lastAuthor": "Adams D",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42525205",
@@ -27398,7 +27408,7 @@
    },
    "firstAuthor": "Ashworth E",
    "lastAuthor": "Pavlopoulou G",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-38370801",
@@ -27507,7 +27517,7 @@
    },
    "firstAuthor": "Cirnigliaro M",
    "lastAuthor": "Geschwind DH",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-36712571",
@@ -27872,7 +27882,7 @@
    },
    "firstAuthor": "Liu R",
    "lastAuthor": "Jiang W",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42595836",
@@ -27892,7 +27902,7 @@
    },
    "firstAuthor": "Cavalier H",
    "lastAuthor": "Ghassabian A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42581194",
@@ -28006,7 +28016,7 @@
     "city": "Shanghai"
    },
    "firstAuthor": "Wang W",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42595007",
@@ -28028,7 +28038,7 @@
    },
    "firstAuthor": "Luo H",
    "lastAuthor": "Schwarzlose RF",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42592702",
@@ -28139,7 +28149,7 @@
    "geo": null,
    "firstAuthor": "Lasch C",
    "lastAuthor": "Sylvester CM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42579036",
@@ -28159,7 +28169,7 @@
    },
    "firstAuthor": "Prabhakaran N",
    "lastAuthor": "Raman V",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42572352",
@@ -28205,7 +28215,7 @@
    },
    "firstAuthor": "Hampton S",
    "lastAuthor": "Cooper K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42565926",
@@ -28225,7 +28235,7 @@
    },
    "firstAuthor": "Poiencot LM",
    "lastAuthor": "Franc I",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42595244",
@@ -28244,7 +28254,7 @@
    },
    "firstAuthor": "Griffin JW",
    "lastAuthor": "McPartland JC",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42587157",
@@ -28335,7 +28345,7 @@
    },
    "firstAuthor": "Fang C",
    "lastAuthor": "Jonson-Reid M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42599627",
@@ -28355,7 +28365,7 @@
    },
    "firstAuthor": "Anbar JS",
    "lastAuthor": "Andrews J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42599626",
@@ -28375,7 +28385,7 @@
    },
    "firstAuthor": "Alon R",
    "lastAuthor": "Catz O",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42593049",
@@ -28488,7 +28498,7 @@
    },
    "firstAuthor": "Ellis M",
    "lastAuthor": "Staton S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42573731",
@@ -28508,7 +28518,7 @@
    },
    "firstAuthor": "Stephenson KG",
    "lastAuthor": "Butter EM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42601509",
@@ -28564,7 +28574,7 @@
    },
    "firstAuthor": "Naderi Malek A",
    "lastAuthor": "Prelock P",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42330854",
@@ -28751,7 +28761,7 @@
    },
    "firstAuthor": "Yoon CD",
    "lastAuthor": "Dean DC",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42565840",
@@ -28839,7 +28849,7 @@
    },
    "firstAuthor": "So WC",
    "lastAuthor": "Li XH",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42361318",
@@ -28946,7 +28956,7 @@
     "city": "Haifa"
    },
    "firstAuthor": "Shamay-Tsoory SG",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42572330",
@@ -28991,7 +29001,7 @@
    "mesh": [],
    "geo": null,
    "firstAuthor": "Yang L",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42592704",
@@ -29104,7 +29114,7 @@
    },
    "firstAuthor": "Binsfeld CR",
    "lastAuthor": "Lopes LFD",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42565927",
@@ -29123,7 +29133,7 @@
    },
    "firstAuthor": "Aktu Y",
    "lastAuthor": "Vural B",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42612846",
@@ -29214,7 +29224,7 @@
    },
    "firstAuthor": "Gundeslioglu H",
    "lastAuthor": "Langdon PE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42627436",
@@ -29234,7 +29244,7 @@
    },
    "firstAuthor": "Eltalkhawy M",
    "lastAuthor": "Wafa MA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42625448",
@@ -29319,7 +29329,7 @@
    },
    "firstAuthor": "Kotsari K",
    "lastAuthor": "Gena A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42606785",
@@ -29339,7 +29349,7 @@
    },
    "firstAuthor": "Alasiri A",
    "lastAuthor": "Alyazidi A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42631533",
@@ -29391,7 +29401,7 @@
    },
    "firstAuthor": "Tripathi A",
    "lastAuthor": "Kumar K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42622955",
@@ -29411,7 +29421,7 @@
    },
    "firstAuthor": "Lu H",
    "lastAuthor": "Hu Z",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42622952",
@@ -29431,7 +29441,7 @@
    },
    "firstAuthor": "Barbosa de Matos M",
    "lastAuthor": "Mack JM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42613816",
@@ -29483,7 +29493,7 @@
    },
    "firstAuthor": "Shadid OH",
    "lastAuthor": "Dale RC",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42619183",
@@ -29666,7 +29676,7 @@
    },
    "firstAuthor": "Martinez Olondo P",
    "lastAuthor": "de Kerchove d'Exaerde A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42633081",
@@ -29723,7 +29733,7 @@
    },
    "firstAuthor": "Joo S",
    "lastAuthor": "Kim J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42627543",
@@ -29884,7 +29894,7 @@
    },
    "firstAuthor": "Demily C",
    "lastAuthor": "Soumier A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42631645",
@@ -30020,7 +30030,7 @@
    },
    "firstAuthor": "Meera SS",
    "lastAuthor": "Hoekstra RA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42635014",
@@ -30089,7 +30099,7 @@
    },
    "firstAuthor": "Tolegenova A",
    "lastAuthor": "Gareth Noble J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42627435",
@@ -30108,7 +30118,7 @@
    },
    "firstAuthor": "Kakoulidou M",
    "lastAuthor": "RE-STAR team",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42622953",
@@ -30127,7 +30137,7 @@
    },
    "firstAuthor": "Gürsoy S",
    "lastAuthor": "Kot M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42606786",
@@ -30146,7 +30156,7 @@
    },
    "firstAuthor": "Nikić K",
    "lastAuthor": "Koelkebeck K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42666024",
@@ -30342,7 +30352,7 @@
    },
    "firstAuthor": "Polo-Blanco I",
    "lastAuthor": "Chimoni M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42663882",
@@ -30362,7 +30372,7 @@
    },
    "firstAuthor": "Attanasio M",
    "lastAuthor": "Valenti M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42661058",
@@ -30382,7 +30392,7 @@
    },
    "firstAuthor": "Yokokura M",
    "lastAuthor": "Yamasue H",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42660854",
@@ -30433,7 +30443,7 @@
    },
    "firstAuthor": "David LW",
    "lastAuthor": "Wæhre A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42657937",
@@ -30549,7 +30559,7 @@
    },
    "firstAuthor": "Yu YT",
    "lastAuthor": "Chen KL",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42640439",
@@ -30569,7 +30579,7 @@
    },
    "firstAuthor": "Charman T",
    "lastAuthor": "BASIS/STAARS Team",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42635692",
@@ -30589,7 +30599,7 @@
    },
    "firstAuthor": "Kim J",
    "lastAuthor": "Yang S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42635691",
@@ -30609,7 +30619,7 @@
    },
    "firstAuthor": "Alba LA",
    "lastAuthor": "Salinas G",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42649243",
@@ -30629,7 +30639,7 @@
    },
    "firstAuthor": "Li P",
    "lastAuthor": "Yan Z",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42640041",
@@ -30643,7 +30653,7 @@
    "journalKey": "autism-res",
    "branchKey": "neuroscience",
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42637679",
@@ -30663,7 +30673,7 @@
    },
    "firstAuthor": "Knudsen LV",
    "lastAuthor": "Michel TM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42665438",
@@ -30717,7 +30727,7 @@
    },
    "firstAuthor": "Cervantes PE",
    "lastAuthor": "Horwitz SM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42649086",
@@ -30826,7 +30836,7 @@
    },
    "firstAuthor": "Mohammed HO",
    "lastAuthor": "Younes ER",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42660852",
@@ -30847,7 +30857,7 @@
    },
    "firstAuthor": "Dadds MR",
    "lastAuthor": "Tully L",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42661351",
@@ -30868,7 +30878,7 @@
    },
    "firstAuthor": "Adisu MA",
    "lastAuthor": "Habte TE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42653435",
@@ -30953,7 +30963,7 @@
    },
    "firstAuthor": "Larose MP",
    "lastAuthor": "Bowes L",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42657951",
@@ -31040,7 +31050,7 @@
    },
    "firstAuthor": "Yoon N",
    "lastAuthor": "Kim BN",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42668002",
@@ -31184,7 +31194,7 @@
    },
    "firstAuthor": "Gram EB",
    "lastAuthor": "Damkier P",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42665503",
@@ -31203,7 +31213,7 @@
    },
    "firstAuthor": "Evenepoel M",
    "lastAuthor": "Alaerts K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42660858",
@@ -31319,7 +31329,7 @@
    },
    "firstAuthor": "Erdal K",
    "lastAuthor": "Finnemann J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42667550",
@@ -31338,7 +31348,7 @@
    },
    "firstAuthor": "Ma B",
    "lastAuthor": "Chen O",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42663880",
@@ -31357,7 +31367,7 @@
    },
    "firstAuthor": "Chen ZY",
    "lastAuthor": "Wu SM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42640438",
@@ -31376,7 +31386,7 @@
    },
    "firstAuthor": "Desimpelaere EN",
    "lastAuthor": "Soenens B",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-39163782",
@@ -31559,7 +31569,7 @@
    },
    "firstAuthor": "Hlynsson JI",
    "lastAuthor": "Carlbring P",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42674808",
@@ -31580,7 +31590,7 @@
    },
    "firstAuthor": "Cheng JS",
    "lastAuthor": "Storch EA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42670045",
@@ -31670,7 +31680,7 @@
    },
    "firstAuthor": "Garoli A",
    "lastAuthor": "Greco A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40131682",
@@ -31795,7 +31805,7 @@
    },
    "firstAuthor": "Lai CY",
    "lastAuthor": "Behrens MM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42217685",
@@ -31926,7 +31936,7 @@
    },
    "firstAuthor": "Chen X",
    "lastAuthor": "Qi J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42696786",
@@ -32120,7 +32130,7 @@
    },
    "firstAuthor": "Zuo X",
    "lastAuthor": "Fan X",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42045433",
@@ -32211,7 +32221,7 @@
    },
    "firstAuthor": "Kim SY",
    "lastAuthor": "Mazefsky CA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40541926",
@@ -32419,7 +32429,7 @@
    },
    "firstAuthor": "Bronzuoli MR",
    "lastAuthor": "Scuderi C",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42698332",
@@ -32560,7 +32570,7 @@
    },
    "firstAuthor": "VanDaalen RA",
    "lastAuthor": "Fung LK",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42690290",
@@ -32610,7 +32620,7 @@
    },
    "firstAuthor": "Salamat M",
    "lastAuthor": "Rostami M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42730828",
@@ -32630,7 +32640,7 @@
    },
    "firstAuthor": "Keim SA",
    "lastAuthor": "Rogers LK",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42712074",
@@ -32712,7 +32722,7 @@
    },
    "firstAuthor": "Kaufmann WE",
    "lastAuthor": "FORWARD Consortium",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42730824",
@@ -32732,7 +32742,7 @@
    },
    "firstAuthor": "Safran S",
    "lastAuthor": "Hurwitz S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42728763",
@@ -32784,7 +32794,7 @@
    },
    "firstAuthor": "Cottle JJ",
    "lastAuthor": "O'Kelley SE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42721965",
@@ -32803,7 +32813,7 @@
    },
    "firstAuthor": "Zhao P",
    "lastAuthor": "Golshani P",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42720860",
@@ -33256,7 +33266,7 @@
    },
    "firstAuthor": "Dai Z",
    "lastAuthor": "Wang B",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40240531",
@@ -33310,7 +33320,7 @@
    },
    "firstAuthor": "Okewole A",
    "lastAuthor": "Warrier V",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42728317",
@@ -33330,7 +33340,7 @@
    },
    "firstAuthor": "Mendes M",
    "lastAuthor": "Scherer SW",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40240530",
@@ -33381,7 +33391,7 @@
     "country": "United States"
    },
    "firstAuthor": "Strobl EV",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42728848",
@@ -33469,7 +33479,7 @@
    },
    "firstAuthor": "Akemoğlu Y",
    "lastAuthor": "Xiong J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42714883",
@@ -33522,7 +33532,7 @@
    },
    "firstAuthor": "Uslu B",
    "lastAuthor": "Çevik FA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42708329",
@@ -33934,7 +33944,7 @@
    "geo": null,
    "firstAuthor": "Guez E",
    "lastAuthor": "Cohen D",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42708331",
@@ -33993,7 +34003,7 @@
    },
    "firstAuthor": "Bala A",
    "lastAuthor": "Hashmi A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42522558",
@@ -34097,7 +34107,19 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42730820/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-09-14",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Male",
+    "Electroencephalography",
+    "DNA Copy Number Variations",
+    "Child",
+    "Brain",
+    "Adolescent",
+    "Autism Spectrum Disorder",
+    "Autistic Disorder",
+    "Neural Inhibition"
+   ],
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
    "journalDisplay": "Journal of neural transmission (Vienna, Austria : 1996)",
@@ -34110,8 +34132,7 @@
     "country": "United States"
    },
    "firstAuthor": "Arutiunian V",
-   "lastAuthor": "Gupta AR",
-   "meshChecked": "2026-12-14"
+   "lastAuthor": "Gupta AR"
   },
   {
    "id": "pm-42721928",
@@ -34264,7 +34285,7 @@
    },
    "firstAuthor": "Sadr Z",
    "lastAuthor": "Neamatzadeh H",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-41931014",
@@ -34317,7 +34338,7 @@
    },
    "firstAuthor": "Campos GDS",
    "lastAuthor": "Passos-Bueno MR",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42715378",
@@ -34379,7 +34400,7 @@
    },
    "firstAuthor": "Miller SL",
    "lastAuthor": "Upreti R",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42627333",
@@ -34492,7 +34513,7 @@
    },
    "firstAuthor": "Minuk A",
    "lastAuthor": "D Zwicker J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42730826",
@@ -34511,7 +34532,7 @@
    },
    "firstAuthor": "Esprit JL",
    "lastAuthor": "Stephenson KG",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42726181",
@@ -34530,7 +34551,7 @@
    },
    "firstAuthor": "Kiernan B",
    "lastAuthor": "Nevill RE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42752124",
@@ -34668,7 +34689,7 @@
    },
    "firstAuthor": "Pelaez M",
    "lastAuthor": "Monlux K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42747661",
@@ -34688,7 +34709,7 @@
    },
    "firstAuthor": "Osten S",
    "lastAuthor": "Kelley E",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42744011",
@@ -34710,7 +34731,7 @@
    },
    "firstAuthor": "Davidson E",
    "lastAuthor": "Hoffman EJ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42749810",
@@ -34791,7 +34812,7 @@
    },
    "firstAuthor": "Deb W",
    "lastAuthor": "Küry S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42755238",
@@ -34844,7 +34865,7 @@
    },
    "firstAuthor": "Hendrix N",
    "lastAuthor": "Pickard K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42739309",
@@ -34865,7 +34886,7 @@
    },
    "firstAuthor": "Kablan A",
    "lastAuthor": "Işık E",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42746363",
@@ -34886,7 +34907,7 @@
    },
    "firstAuthor": "Liu T",
    "lastAuthor": "Wang Y",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42716728",
@@ -34896,7 +34917,25 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42716728/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-09-21",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "PTEN Phosphohydrolase",
+    "Female",
+    "Germ-Line Mutation",
+    "Male",
+    "Hamartoma Syndrome, Multiple",
+    "Child",
+    "Phenotype",
+    "Child, Preschool",
+    "Adult",
+    "Denmark",
+    "Genetic Association Studies",
+    "Adolescent",
+    "Infant",
+    "Young Adult",
+    "Middle Aged",
+    "Genetic Predisposition to Disease"
+   ],
    "branchKey": "genetics",
    "viaOpenVenue": true,
    "journalDisplay": "Journal of medical genetics",
@@ -34906,8 +34945,7 @@
     "city": "Copenhagen"
    },
    "firstAuthor": "Sandsdalen AL",
-   "lastAuthor": "Hansen TVO",
-   "meshChecked": "2026-12-14"
+   "lastAuthor": "Hansen TVO"
   },
   {
    "id": "pm-42747551",
@@ -35080,7 +35118,7 @@
    },
    "firstAuthor": "Menu I",
    "lastAuthor": "Thomason ME",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42751252",
@@ -35097,7 +35135,7 @@
    "geo": null,
    "firstAuthor": "Li Y",
    "lastAuthor": "Gao J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42742790",
@@ -35187,7 +35225,7 @@
    },
    "firstAuthor": "Snijder MIJ",
    "lastAuthor": "Oosterling IJ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42734950",
@@ -35272,7 +35310,7 @@
     "city": "Scunthorpe"
    },
    "firstAuthor": "Groenewald C",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42742391",
@@ -35385,7 +35423,7 @@
    },
    "firstAuthor": "Sturner R",
    "lastAuthor": "Attar S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42801470",
@@ -35439,7 +35477,7 @@
    },
    "firstAuthor": "Ayaslan Z",
    "lastAuthor": "Baykara HB",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42799971",
@@ -35459,7 +35497,7 @@
    },
    "firstAuthor": "Liu X",
    "lastAuthor": "Liu X",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42785627",
@@ -35481,7 +35519,7 @@
    },
    "firstAuthor": "Cartigny A",
    "lastAuthor": "Delorme R",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42781827",
@@ -35532,7 +35570,7 @@
    },
    "firstAuthor": "De Laet H",
    "lastAuthor": "Wiersema JR",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42773560",
@@ -35611,7 +35649,7 @@
    },
    "firstAuthor": "Bessé M",
    "lastAuthor": "Morel-Kohlmeyer S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42771127",
@@ -35631,7 +35669,7 @@
    },
    "firstAuthor": "Zhong NH",
    "lastAuthor": "Mazurek MO",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42767294",
@@ -35654,7 +35692,7 @@
    },
    "firstAuthor": "Shedd A",
    "lastAuthor": "Huber K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42765423",
@@ -35706,7 +35744,7 @@
    },
    "firstAuthor": "Roig Adam A",
    "lastAuthor": "Verhage M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42800802",
@@ -35726,7 +35764,7 @@
    },
    "firstAuthor": "Paha MJ",
    "lastAuthor": "Le Duc D",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42767215",
@@ -35779,7 +35817,7 @@
    },
    "firstAuthor": "Yeoman M",
    "lastAuthor": "Totsika V",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42788998",
@@ -35799,7 +35837,7 @@
    },
    "firstAuthor": "Tan Q",
    "lastAuthor": "Yao L",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42771129",
@@ -35819,7 +35857,7 @@
    },
    "firstAuthor": "Ghilav R",
    "lastAuthor": "Talebzadeh Shoushtari M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42771561",
@@ -35840,7 +35878,7 @@
    },
    "firstAuthor": "Cleary S",
    "lastAuthor": "Foster JA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42794651",
@@ -35927,7 +35965,7 @@
    },
    "firstAuthor": "Hu C",
    "lastAuthor": "Hao Y",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42794832",
@@ -35974,7 +36012,7 @@
    "geo": null,
    "firstAuthor": "Tanuku S",
    "lastAuthor": "Ganti L",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42476349",
@@ -36118,7 +36156,7 @@
    },
    "firstAuthor": "Silver J",
    "lastAuthor": "Carlson GA",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42771106",
@@ -36142,7 +36180,7 @@
    },
    "firstAuthor": "Hoppstock P",
    "lastAuthor": "Friedrich F",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42733661",
@@ -36163,7 +36201,7 @@
    },
    "firstAuthor": "Aaltonen A",
    "lastAuthor": "Santini E",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42768401",
@@ -36187,7 +36225,7 @@
    },
    "firstAuthor": "Rosenthal Z",
    "lastAuthor": "Palmer C",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42801973",
@@ -36241,7 +36279,7 @@
    },
    "firstAuthor": "Suggarangaiah S",
    "lastAuthor": "Duriasamy P",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42757222",
@@ -36258,7 +36296,7 @@
    "geo": null,
    "firstAuthor": "Tachibana M",
    "lastAuthor": "Sasaki T",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42782206",
@@ -36278,7 +36316,7 @@
     "city": "Kiel"
    },
    "firstAuthor": "Munz M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42781824",
@@ -36357,7 +36395,7 @@
    },
    "firstAuthor": "Jiao J",
    "lastAuthor": "Tang X",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42802218",
@@ -36376,7 +36414,7 @@
    },
    "firstAuthor": "Frazier TW",
    "lastAuthor": "Uljarevic M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42799970",
@@ -36395,7 +36433,7 @@
    },
    "firstAuthor": "Bottini S",
    "lastAuthor": "Scahill L",
-   "meshChecked": "2026-12-14",
+   "meshChecked": "2026-12-28",
    "funders": {
     "marcus": {
      "via": [
@@ -36421,7 +36459,7 @@
    },
    "firstAuthor": "Burke MM",
    "lastAuthor": "Alagozoglu E",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42788999",
@@ -36440,7 +36478,7 @@
    },
    "firstAuthor": "Chen Z",
    "lastAuthor": "Ma Y",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-33790466",
@@ -36537,7 +36575,7 @@
    },
    "firstAuthor": "Szalkay K",
    "lastAuthor": "Farkas K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42833502",
@@ -36559,7 +36597,7 @@
    },
    "firstAuthor": "Hubbard JA",
    "lastAuthor": "Bauman MD",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40272731",
@@ -36644,7 +36682,7 @@
    },
    "firstAuthor": "Chen X",
    "lastAuthor": "Yan D",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42830616",
@@ -36764,7 +36802,7 @@
    },
    "firstAuthor": "Doruk O",
    "lastAuthor": "Elgörmüş MN",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42821188",
@@ -36784,7 +36822,7 @@
    },
    "firstAuthor": "Reichow B",
    "lastAuthor": "Song J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42815954",
@@ -36806,7 +36844,7 @@
    },
    "firstAuthor": "Zeng Y",
    "lastAuthor": "Cao Q",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42813421",
@@ -37038,7 +37076,7 @@
    },
    "firstAuthor": "Diao Y",
    "lastAuthor": "Wu K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42815470",
@@ -37057,7 +37095,7 @@
    },
    "firstAuthor": "Chen X",
    "lastAuthor": "Yang Y",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42805187",
@@ -37108,7 +37146,7 @@
    },
    "firstAuthor": "Fury B",
    "lastAuthor": "Shakeshaft A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42815469",
@@ -37127,7 +37165,7 @@
    },
    "firstAuthor": "Ouellette J",
    "lastAuthor": "Lacoste B",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40327233",
@@ -37172,7 +37210,7 @@
    },
    "firstAuthor": "Gundeslioglu H",
    "lastAuthor": "Langdon PE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42832008",
@@ -37192,7 +37230,7 @@
    },
    "firstAuthor": "Gardner L",
    "lastAuthor": "Campbell J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42826765",
@@ -37211,7 +37249,7 @@
    },
    "firstAuthor": "Shaw KA",
    "lastAuthor": "Maenner MJ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42817233",
@@ -37696,7 +37734,20 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42839350/",
    "priority": "translational",
    "addedBy": "agent-2026-10-07",
-   "mesh": [],
+   "mesh": [
+    "Animals",
+    "Isothiocyanates",
+    "Sulfoxides",
+    "Female",
+    "Male",
+    "Autism Spectrum Disorder",
+    "Mice, Inbred C57BL",
+    "Disease Models, Animal",
+    "Mice",
+    "Behavior, Animal",
+    "Cytokines",
+    "Oxidative Stress"
+   ],
    "branchKey": "cytokines",
    "viaOpenVenue": true,
    "journalDisplay": "British journal of pharmacology",
@@ -37706,8 +37757,7 @@
     "city": "Foggia"
    },
    "firstAuthor": "Sikora V",
-   "lastAuthor": "Trabace L",
-   "meshChecked": "2026-12-14"
+   "lastAuthor": "Trabace L"
   },
   {
    "id": "pm-42806658",
@@ -38035,7 +38085,7 @@
    },
    "firstAuthor": "Wang Z",
    "lastAuthor": "Li S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42320287",
@@ -38117,7 +38167,7 @@
    "mesh": [],
    "geo": null,
    "firstAuthor": "Anderer S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42815847",
@@ -38136,7 +38186,7 @@
    },
    "firstAuthor": "Chang JC",
    "lastAuthor": "Lan TH",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42686321",
@@ -38149,7 +38199,7 @@
    "addedBy": "agent-2026-10-07",
    "mesh": [],
    "geo": null,
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42686319",
@@ -38167,7 +38217,7 @@
     "country": "United States"
    },
    "firstAuthor": "Werling DM",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42839619",
@@ -38220,7 +38270,7 @@
    },
    "firstAuthor": "Takagi A",
    "lastAuthor": "Kashino M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42828590",
@@ -38239,7 +38289,7 @@
    },
    "firstAuthor": "Kılınç Tulum GE",
    "lastAuthor": "Özenoğlu A",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42828588",
@@ -38258,7 +38308,7 @@
    },
    "firstAuthor": "Liao X",
    "lastAuthor": "Lei X",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42821190",
@@ -38277,7 +38327,7 @@
    },
    "firstAuthor": "Shivers CM",
    "lastAuthor": "Lee CE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42844313",
@@ -38297,7 +38347,7 @@
    "lastAuthor": "Gur TL",
    "journalKey": "mol-psych",
    "branchKey": "cytokines",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42872382",
@@ -38317,7 +38367,7 @@
    "lastAuthor": "Waddington H",
    "journalKey": "autism",
    "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42869120",
@@ -38339,7 +38389,7 @@
    "alsoBranches": [
     "neuroscience"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42867737",
@@ -38359,7 +38409,7 @@
    "lastAuthor": "Du JQ",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42862433",
@@ -38379,7 +38429,7 @@
    "lastAuthor": "Woynaroski TG",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "neuroscience",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42862432",
@@ -38399,7 +38449,7 @@
    "lastAuthor": "Scott L",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42860767",
@@ -38451,7 +38501,7 @@
    },
    "firstAuthor": "Swanepoel A",
    "journalKey": "jcpp",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42848294",
@@ -38474,7 +38524,7 @@
    "alsoBranches": [
     "behavioral"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42844592",
@@ -38561,7 +38611,7 @@
     "genetics",
     "neuroscience"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42869119",
@@ -38580,7 +38630,7 @@
    "firstAuthor": "Starnawska A",
    "lastAuthor": "Demontis D",
    "journalKey": "biol-psych",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42859211",
@@ -38600,7 +38650,7 @@
    "lastAuthor": "Geng Y",
    "journalKey": "mol-psych",
    "branchKey": "genetics",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42854690",
@@ -38653,7 +38703,7 @@
    "lastAuthor": "Hamitoglu A",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42862434",
@@ -38673,7 +38723,7 @@
    "lastAuthor": "Loftin R",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42861636",
@@ -38687,7 +38737,7 @@
    "geo": null,
    "journalKey": "autism-res",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42859339",
@@ -38707,7 +38757,7 @@
    "lastAuthor": "Peters BC",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42851035",
@@ -38745,7 +38795,20 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42874702/",
    "priority": "review",
    "addedBy": "agent-2026-10-15",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Autistic Disorder",
+    "Epigenesis, Genetic",
+    "Brain",
+    "Female",
+    "Pregnancy",
+    "Autoimmunity",
+    "Autoantibodies",
+    "Folate Receptor 1",
+    "Animals",
+    "Folic Acid",
+    "Folic Acid Deficiency"
+   ],
    "geo": {
     "country": "Belgium",
     "state": "",
@@ -38755,8 +38818,7 @@
    "lastAuthor": "Quadros EV",
    "branchKey": "immunology",
    "viaOpenVenue": true,
-   "journalDisplay": "Biochimie",
-   "meshChecked": "2026-12-14"
+   "journalDisplay": "Biochimie"
   },
   {
    "id": "pm-42867752",
@@ -38906,7 +38968,7 @@
    "branchKey": "behavioral",
    "viaOpenVenue": true,
    "journalDisplay": "Applied neuropsychology. Adult",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42433021",
@@ -39049,7 +39111,25 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42869260/",
    "priority": "translational",
    "addedBy": "agent-2026-10-15",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Pregnancy",
+    "Biomarkers",
+    "Adult",
+    "COVID-19",
+    "Pregnancy Complications, Infectious",
+    "Pentraxins",
+    "Fetal Blood",
+    "SARS-CoV-2",
+    "Case-Control Studies",
+    "Infant, Newborn",
+    "C-Reactive Protein",
+    "Serum Amyloid P-Component",
+    "Prenatal Exposure Delayed Effects",
+    "tau Proteins",
+    "DNA Methylation"
+   ],
    "geo": {
     "country": "Italy",
     "state": "",
@@ -39059,8 +39139,7 @@
    "lastAuthor": "Menna E",
    "branchKey": "cytokines",
    "viaOpenVenue": true,
-   "journalDisplay": "Pharmacological research",
-   "meshChecked": "2026-12-14"
+   "journalDisplay": "Pharmacological research"
   },
   {
    "id": "pm-42361859",
@@ -39176,7 +39255,7 @@
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
    "journalDisplay": "Cognitive neurodynamics",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42865690",
@@ -39283,7 +39362,18 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42841398/",
    "priority": "clinical-trial",
    "addedBy": "agent-2026-10-15",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Autism Spectrum Disorder",
+    "Child, Preschool",
+    "Male",
+    "Female",
+    "India",
+    "Parents",
+    "Prospective Studies",
+    "Outcome Assessment, Health Care",
+    "Family Therapy"
+   ],
    "geo": {
     "country": "India",
     "state": "",
@@ -39293,8 +39383,7 @@
    "lastAuthor": "Prajapati J",
    "branchKey": "intervention",
    "viaOpenVenue": true,
-   "journalDisplay": "Journal of developmental and behavioral pediatrics : JDBP",
-   "meshChecked": "2026-12-14"
+   "journalDisplay": "Journal of developmental and behavioral pediatrics : JDBP"
   },
   {
    "id": "pm-42854201",
@@ -39351,7 +39440,7 @@
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "The American journal of occupational therapy : official publication of the American Occupational Therapy Association",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42487254",
@@ -39439,7 +39528,7 @@
    },
    "firstAuthor": "Giannakopoulos G",
    "lastAuthor": "Papanikolaou K",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42844649",
@@ -39458,7 +39547,7 @@
    },
    "firstAuthor": "Girolamo T",
    "lastAuthor": "Suhrheinrich J",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42856069",
@@ -39477,7 +39566,7 @@
    },
    "firstAuthor": "Wood JJ",
    "lastAuthor": "Crowell SE",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42850942",
@@ -39496,7 +39585,7 @@
    },
    "firstAuthor": "Ho LC",
    "lastAuthor": "Wei LC",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42862435",
@@ -39515,7 +39604,7 @@
    },
    "firstAuthor": "Wu Z",
    "lastAuthor": "To CKS",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42842175",
@@ -39534,7 +39623,7 @@
    },
    "firstAuthor": "Chua SJS",
    "lastAuthor": "Henry JD",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42842174",
@@ -39553,7 +39642,7 @@
    },
    "firstAuthor": "Agyapong M",
    "lastAuthor": "STAARS Team",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42892634",
@@ -39576,7 +39665,7 @@
    "alsoBranches": [
     "intervention"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42919820",
@@ -39586,7 +39675,21 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42919820/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-10-24",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Female",
+    "Male",
+    "Cross-Sectional Studies",
+    "Child",
+    "Affective Symptoms",
+    "Adolescent",
+    "Cognitive Flexibility",
+    "Attention Deficit Disorder with Hyperactivity",
+    "United Kingdom",
+    "Avoidance Learning",
+    "Autistic Disorder",
+    "Neurodevelopmental Disorders"
+   ],
    "geo": {
     "country": "United Kingdom",
     "state": "",
@@ -39595,8 +39698,7 @@
    "firstAuthor": "Lack O",
    "lastAuthor": "Simonoff E",
    "journalKey": "autism-res",
-   "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "branchKey": "behavioral"
   },
   {
    "id": "pm-42911481",
@@ -39616,7 +39718,7 @@
    "lastAuthor": "Parish-Morris J",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42911479",
@@ -39639,7 +39741,7 @@
    "alsoBranches": [
     "intervention"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42911478",
@@ -39659,7 +39761,7 @@
    "lastAuthor": "Melia R",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42897683",
@@ -39744,7 +39846,7 @@
    },
    "firstAuthor": "Sukhodolsky DG",
    "journalKey": "jaacap",
-   "meshChecked": "2026-12-14",
+   "meshChecked": "2026-12-28",
    "_priorityWas": "other"
   },
   {
@@ -39765,7 +39867,7 @@
    "lastAuthor": "Cantero-García M",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42886451",
@@ -39785,7 +39887,7 @@
    "lastAuthor": "Krainer D",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42886448",
@@ -39808,7 +39910,7 @@
    "alsoBranches": [
     "intervention"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42886447",
@@ -39828,7 +39930,7 @@
    "lastAuthor": "Zimic M",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42881350",
@@ -39848,7 +39950,7 @@
    "lastAuthor": "Kim SH",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42901987",
@@ -39899,7 +40001,7 @@
    "alsoBranches": [
     "genetics"
    ],
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42914007",
@@ -39918,7 +40020,7 @@
    "firstAuthor": "Findling RL",
    "lastAuthor": "Smith E",
    "journalKey": "jaacap",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42911480",
@@ -39938,7 +40040,7 @@
    "lastAuthor": "Lerner MD",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42911477",
@@ -39958,7 +40060,7 @@
    "lastAuthor": "Keim SA",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42885320",
@@ -40008,7 +40110,7 @@
    "lastAuthor": "Koth K",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42888366",
@@ -40029,7 +40131,7 @@
    "branchKey": "genetics",
    "viaOpenVenue": true,
    "journalDisplay": "Current topics in behavioral neurosciences",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42905887",
@@ -40085,7 +40187,7 @@
    "branchKey": "genetics",
    "viaOpenVenue": true,
    "journalDisplay": "Balkan journal of medical genetics : BJMG",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42480870",
@@ -40136,7 +40238,7 @@
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "Movement disorders clinical practice",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42886150",
@@ -40157,7 +40259,7 @@
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "Journal of the American Dental Association (1939)",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42907297",
@@ -40212,7 +40314,7 @@
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "The American journal of occupational therapy : official publication of the American Occupational Therapy Association",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42898978",
@@ -40229,7 +40331,7 @@
    "branchKey": "immunology",
    "viaOpenVenue": true,
    "journalDisplay": "MedComm",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42914764",
@@ -40239,7 +40341,24 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42914764/",
    "priority": "clinical-observation",
    "addedBy": "agent-2026-10-24",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Male",
+    "Female",
+    "Child",
+    "Autism Spectrum Disorder",
+    "Child, Preschool",
+    "Biomarkers",
+    "Prospective Studies",
+    "Brain",
+    "Phosphopyruvate Hydratase",
+    "Haptoglobins",
+    "Cytokines",
+    "Brain-Gut Axis",
+    "Protein Precursors",
+    "Magnetic Resonance Imaging",
+    "Feces"
+   ],
    "geo": {
     "country": "Uzbekistan",
     "state": "",
@@ -40249,8 +40368,7 @@
    "lastAuthor": "Abramyan A",
    "branchKey": "cytokines",
    "viaOpenVenue": true,
-   "journalDisplay": "Brain & development",
-   "meshChecked": "2026-12-14"
+   "journalDisplay": "Brain & development"
   },
   {
    "id": "pm-42892189",
@@ -40335,7 +40453,7 @@
    "branchKey": "neuroscience",
    "viaOpenVenue": true,
    "journalDisplay": "IEEE transactions on bio-medical engineering",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42918308",
@@ -40382,7 +40500,7 @@
    "branchKey": "behavioral",
    "viaOpenVenue": true,
    "journalDisplay": "L'Encephale",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42888940",
@@ -40464,7 +40582,7 @@
    },
    "firstAuthor": "Aguado-Gracia J",
    "lastAuthor": "Calvo Escalona R",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42909747",
@@ -40483,7 +40601,7 @@
    },
    "firstAuthor": "Babalola TT",
    "lastAuthor": "Botting N",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42909746",
@@ -40502,7 +40620,7 @@
    },
    "firstAuthor": "Cardelle-Pérez F",
    "lastAuthor": "Leal-Hernández M",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42557909",
@@ -42326,7 +42444,7 @@
    "lastAuthor": "Tchanturia K",
    "journalKey": "autism",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43007544",
@@ -42346,7 +42464,7 @@
    "lastAuthor": "de Araújo MFM",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43004024",
@@ -42366,7 +42484,7 @@
    "lastAuthor": "Durrleman S",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42993448",
@@ -42386,7 +42504,7 @@
    "lastAuthor": "Bond C",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42992474",
@@ -42396,7 +42514,20 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42992474/",
    "priority": "unclassified",
    "addedBy": "agent-2026-11-12",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Attention",
+    "Male",
+    "Cues",
+    "Female",
+    "Eye-Tracking Technology",
+    "Autistic Disorder",
+    "Child, Preschool",
+    "Child",
+    "Fixation, Ocular",
+    "Social Behavior",
+    "Eye Movements"
+   ],
    "geo": {
     "country": "Spain",
     "state": "",
@@ -42405,8 +42536,7 @@
    "firstAuthor": "Antolí A",
    "lastAuthor": "Vacas J",
    "journalKey": "autism-res",
-   "branchKey": "behavioral",
-   "meshChecked": "2026-12-14"
+   "branchKey": "behavioral"
   },
   {
    "id": "pm-43014310",
@@ -42425,7 +42555,7 @@
    "firstAuthor": "Chen CM",
    "lastAuthor": "Chiu SL",
    "journalKey": "neuron",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42987799",
@@ -42473,7 +42603,7 @@
    "firstAuthor": "Pantazakos T",
    "lastAuthor": "Vanaken GJ",
    "journalKey": "lancet-psych",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43013228",
@@ -42493,7 +42623,7 @@
    "lastAuthor": "Cuesta Gómez JL",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43004955",
@@ -42513,7 +42643,7 @@
    "lastAuthor": "Mitra M",
    "journalKey": "autism",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43004025",
@@ -42533,7 +42663,7 @@
    "lastAuthor": "Donnelly JP",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42998191",
@@ -42553,7 +42683,7 @@
    "lastAuthor": "das Neves JAM",
    "journalKey": "j-autism-dev-disord",
    "branchKey": "intervention",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43002898",
@@ -42561,9 +42691,22 @@
    "date": "2026-11-03",
    "authors": "Yu X, He J, Liu M",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43002898/",
-   "priority": "translational",
+   "priority": "review",
    "addedBy": "agent-2026-11-12",
-   "mesh": [],
+   "mesh": [
+    "Animals",
+    "Humans",
+    "Brain",
+    "Brain-Gut Axis",
+    "Dysbiosis",
+    "Fecal Microbiota Transplantation",
+    "Gastrointestinal Microbiome",
+    "Neurodegenerative Diseases",
+    "Neurodevelopmental Disorders",
+    "Probiotics",
+    "Translational Research, Biomedical",
+    "Molecular Targeted Therapy"
+   ],
    "geo": {
     "country": "China",
     "state": "",
@@ -42574,7 +42717,7 @@
    "branchKey": "immunology",
    "viaOpenVenue": true,
    "journalDisplay": "Journal of neuroimmunology",
-   "meshChecked": "2026-12-14"
+   "_priorityWas": "translational"
   },
   {
    "id": "pm-43015107",
@@ -42756,7 +42899,7 @@
    "branchKey": "genetics",
    "viaOpenVenue": true,
    "journalDisplay": "Biological psychiatry global open science",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-40222638",
@@ -42912,7 +43055,7 @@
    "branchKey": "behavioral",
    "viaOpenVenue": true,
    "journalDisplay": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42998664",
@@ -42933,7 +43076,7 @@
    "branchKey": "behavioral",
    "viaOpenVenue": true,
    "journalDisplay": "Adapted physical activity quarterly : APAQ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42970011",
@@ -42954,7 +43097,7 @@
    "branchKey": "behavioral",
    "viaOpenVenue": true,
    "journalDisplay": "Child psychiatry and human development",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42971337",
@@ -43042,7 +43185,7 @@
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "The Journal of pediatrics",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42813699",
@@ -43100,7 +43243,7 @@
    "branchKey": "intervention",
    "viaOpenVenue": true,
    "journalDisplay": "Journal of psychopharmacology (Oxford, England)",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-42995225",
@@ -43114,7 +43257,7 @@
    "mesh": [],
    "geo": null,
    "firstAuthor": "Faial T",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43012119",
@@ -43133,7 +43276,7 @@
    },
    "firstAuthor": "Wang R",
    "lastAuthor": "Yokota S",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43010192",
@@ -43152,7 +43295,7 @@
    },
    "firstAuthor": "Matthews NL",
    "lastAuthor": "Smith CJ",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43001612",
@@ -43161,9 +43304,20 @@
    "date": "2026-11-09",
    "authors": "Orefice C, Cardillo R, D'Antrassi P, et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43001612/",
-   "priority": "unclassified",
+   "priority": "clinical-observation",
    "addedBy": "agent-2026-11-12",
-   "mesh": [],
+   "mesh": [
+    "Humans",
+    "Handwriting",
+    "Child",
+    "Female",
+    "Biomechanical Phenomena",
+    "Male",
+    "Adolescent",
+    "Autism Spectrum Disorder",
+    "Autistic Disorder",
+    "Psychomotor Performance"
+   ],
    "geo": {
     "country": "Italy",
     "state": "",
@@ -43171,7 +43325,7 @@
    },
    "firstAuthor": "Orefice C",
    "lastAuthor": "Mammarella IC",
-   "meshChecked": "2026-12-14"
+   "_priorityWas": "unclassified"
   },
   {
    "id": "pm-43004023",
@@ -43190,7 +43344,7 @@
    },
    "firstAuthor": "So WC",
    "lastAuthor": "Li XH",
-   "meshChecked": "2026-12-14"
+   "meshChecked": "2026-12-28"
   },
   {
    "id": "pm-43043611",
@@ -48253,6 +48407,677 @@
    "firstAuthor": "Enav Y",
    "lastAuthor": "Refaeli LB",
    "meshChecked": "2026-12-22"
+  },
+  {
+   "id": "pm-43240766",
+   "title": "Adhesion dysfunction links microglial impairment to autism-like phenotypes.",
+   "date": "2026-12-24",
+   "authors": "Dudiki T, Zhevlakova I, Nascimento D, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240766/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "OH",
+    "city": "Cleveland",
+    "country": "United States"
+   },
+   "firstAuthor": "Dudiki T",
+   "lastAuthor": "Byzova TV",
+   "journalKey": "bbi",
+   "alsoBranches": [
+    "behavioral"
+   ]
+  },
+  {
+   "id": "pm-43242548",
+   "title": "'Who Cares for Autistic Parents?' Lived Experiences of Autistic Parents Raising Autistic Children.",
+   "date": "2026-12-26",
+   "authors": "Farooq A, Mason R, Sclafani V, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242548/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Lincoln"
+   },
+   "firstAuthor": "Farooq A",
+   "lastAuthor": "Kargas N",
+   "journalKey": "autism",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43231085",
+   "title": "Repetitive Behaviors, Inattention, and Living \"In One's Own World\": Distinguishing Autism Symptoms From a Proposed Daydreaming Condition.",
+   "date": "2026-12-23",
+   "authors": "Holland J, Walton K",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231085/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "OH",
+    "city": "",
+    "country": "United States"
+   },
+   "firstAuthor": "Holland J",
+   "lastAuthor": "Walton K",
+   "journalKey": "autism",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43229004",
+   "title": "Beyond Risk: Substance Use, Gambling, and Self-Regulatory Digital Behaviors Among Autistic Adolescents-A Mixed-Methods Study.",
+   "date": "2026-12-22",
+   "authors": "Wieczorek Ł, Dąbrowska K",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229004/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "Poland",
+    "state": "",
+    "city": "Warsaw"
+   },
+   "firstAuthor": "Wieczorek Ł",
+   "lastAuthor": "Dąbrowska K",
+   "journalKey": "autism",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43225977",
+   "title": "Atypical Somatosensory Adaptation in Adults on the Autism Spectrum: A High-Density Electrophysiological (EEG) Mapping Study.",
+   "date": "2026-12-22",
+   "authors": "Isenstein EL, Lang ER, Freedman EG, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225977/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "NY",
+    "city": "Rochester",
+    "country": "United States"
+   },
+   "firstAuthor": "Isenstein EL",
+   "lastAuthor": "Foxe JJ",
+   "journalKey": "autism-res",
+   "branchKey": "behavioral"
+  },
+  {
+   "id": "pm-43223250",
+   "title": "Shared Genetic and Environmental Influences Between the Broad Avoidant/Restrictive Food Intake Disorder Phenotype and Neurodevelopmental Traits: A Twin Study.",
+   "date": "2026-12-21",
+   "authors": "Qi B, Hog L, Lichtenstein P, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223250/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "NC",
+    "city": "",
+    "country": "United States"
+   },
+   "firstAuthor": "Qi B",
+   "lastAuthor": "Dinkler L",
+   "journalKey": "jaacap"
+  },
+  {
+   "id": "pm-43230433",
+   "title": "Eyes-Closed Resting State EEG Reveals Clearer and More Stable Group Differences Between Autistic and Neurotypical Individuals.",
+   "date": "2026-12-23",
+   "authors": "Xiao W, Jones M, Milne E, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230433/",
+   "priority": "translational",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Sheffield"
+   },
+   "firstAuthor": "Xiao W",
+   "lastAuthor": "Dede AJO",
+   "journalKey": "autism-res",
+   "branchKey": "neuroscience"
+  },
+  {
+   "id": "pm-43228968",
+   "title": "Protocol of the Netherlands Autism Register: Methodologies and Data Collection Within a Co-Creation Framework.",
+   "date": "2026-12-22",
+   "authors": "Jonkman KM, Van der Burg E, Scheeren AM, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228968/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "Netherlands",
+    "state": "",
+    "city": "Amsterdam"
+   },
+   "firstAuthor": "Jonkman KM",
+   "lastAuthor": "Begeer S",
+   "journalKey": "autism",
+   "branchKey": "neuroscience"
+  },
+  {
+   "id": "pm-43237233",
+   "title": "Determinants of Clinicians' Intentions to Deliver Autism-Informed Mental Health Care.",
+   "date": "2026-12-24",
+   "authors": "Katakis P, Kirk J, McLeod HJ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237233/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Inverness"
+   },
+   "firstAuthor": "Katakis P",
+   "lastAuthor": "McLeod HJ",
+   "journalKey": "autism",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43235960",
+   "title": "Sex Differences in the Association of Neonatal Thyroid Stimulating Hormone and Autism Spectrum Disorder.",
+   "date": "2026-12-24",
+   "authors": "Sharma V, Croen LA, Anderson M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235960/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "CA",
+    "city": "Berkeley",
+    "country": "United States"
+   },
+   "firstAuthor": "Sharma V",
+   "lastAuthor": "Ames JL",
+   "journalKey": "autism-res",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43226579",
+   "title": "Retraction Notice: Autism Prevalence associated with Higher-Intensity Childhood Vaccination Schedules: Cross-Country Evidence.",
+   "date": "2026-12-22",
+   "authors": "N/A",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226579/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": null,
+   "journalKey": "autism",
+   "branchKey": "intervention"
+  },
+  {
+   "id": "pm-43241833",
+   "title": "Local Administration of S1647 in the Medial Prefrontal Cortex Attenuates Selected Autism-Relevant Behavioral and Neurobiological Abnormalities in Prenatally Valproate-Exposed Mice.",
+   "date": "2026-12-25",
+   "authors": "Bai C, Zhang Z, Wang Q, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241833/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Jinan"
+   },
+   "firstAuthor": "Bai C",
+   "lastAuthor": "Jin T",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "Brain research bulletin"
+  },
+  {
+   "id": "pm-43229378",
+   "title": "Mitochondrial quality control in sleep deprivation: redox dysregulation, neuroinflammation, and cognitive dysfunction.",
+   "date": "2026-12-22",
+   "authors": "Li Y, Zhu X, Yu M, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229378/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [
+    "Sleep Deprivation",
+    "Humans",
+    "Mitochondria",
+    "Oxidation-Reduction",
+    "Animals",
+    "Cognitive Dysfunction",
+    "Neuroinflammatory Diseases",
+    "Oxidative Stress",
+    "Inflammation",
+    "Brain",
+    "Reactive Oxygen Species",
+    "DNA, Mitochondrial"
+   ],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Zhenjiang"
+   },
+   "firstAuthor": "Li Y",
+   "lastAuthor": "Xu Y",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "Redox report : communications in free radical research",
+   "alsoBranches": [
+    "immunology"
+   ]
+  },
+  {
+   "id": "pm-43230578",
+   "title": "Establishment and Characterization of an Intestinal Organoid Model System Derived from Children with Autism Spectrum Disorder and Gastrointestinal Symptoms.",
+   "date": "2026-12-23",
+   "authors": "Figuereo YF, Pandolfi GP, Simon T, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230578/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "NC",
+    "city": "Winston-Salem",
+    "country": "United States"
+   },
+   "firstAuthor": "Figuereo YF",
+   "lastAuthor": "Walker SJ",
+   "branchKey": "cytokines",
+   "viaOpenVenue": true,
+   "journalDisplay": "American journal of physiology. Gastrointestinal and liver physiology",
+   "alsoBranches": [
+    "behavioral"
+   ]
+  },
+  {
+   "id": "pm-43244635",
+   "title": "Understanding parents' perceptions of applied behavior analysis in Autism Spectrum Disorder.",
+   "date": "2026-12-16",
+   "authors": "Housos M, Karaivazoglou K, Gourzis P",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244635/",
+   "priority": "clinical-observation",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "Greece",
+    "state": "",
+    "city": "Patras"
+   },
+   "firstAuthor": "Housos M",
+   "lastAuthor": "Gourzis P",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "Psychiatrike = Psychiatriki"
+  },
+  {
+   "id": "pm-43192465",
+   "title": "JASPER therapy for improving social skills in children with autism spectrum disorder: A systematic review and meta-analysis.",
+   "date": "2026-12-15",
+   "authors": "Meng Z, Qiao X, Shi Y, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192465/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Jiamusi"
+   },
+   "firstAuthor": "Meng Z",
+   "lastAuthor": "Zhou X",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "Research in developmental disabilities",
+   "alsoBranches": [
+    "behavioral"
+   ]
+  },
+  {
+   "id": "pm-43188400",
+   "title": "Crossing Borders: International Efforts to Provide ECT for Catatonia in an Autistic Adolescent.",
+   "date": "2026-12-15",
+   "authors": "Usta S, Maiworm M, Plum P, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188400/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": null,
+   "firstAuthor": "Usta S",
+   "lastAuthor": "Ullrich H",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "The journal of ECT"
+  },
+  {
+   "id": "pm-43236654",
+   "title": "A Narrative Review of Frameworks Guiding Multidisciplinary Care for Children with Neurodevelopmental Disorders.",
+   "date": "2026-12-19",
+   "authors": "Hines A, Morgan C, Badawi N",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236654/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "Australia",
+    "state": "",
+    "city": "Sydney"
+   },
+   "firstAuthor": "Hines A",
+   "lastAuthor": "Badawi N",
+   "branchKey": "intervention",
+   "viaOpenVenue": true,
+   "journalDisplay": "Journal of multidisciplinary healthcare"
+  },
+  {
+   "id": "pm-43226052",
+   "title": "Phenotypic Spectrum and Implications of Chromosome 17q12 Copy Number Variants.",
+   "date": "2026-12-17",
+   "authors": "Woon Y, Meyer M, Trujillo J, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226052/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [
+    "Humans",
+    "Chromosomes, Human, Pair 17",
+    "Phenotype",
+    "DNA Copy Number Variations",
+    "Ireland",
+    "Female",
+    "Male",
+    "Child",
+    "Developmental Disabilities",
+    "Child, Preschool",
+    "Chromosome Deletion",
+    "Neurodevelopmental Disorders"
+   ],
+   "geo": null,
+   "firstAuthor": "Woon Y",
+   "lastAuthor": "Green A",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "Irish medical journal"
+  },
+  {
+   "id": "pm-43153388",
+   "title": "Molecular interactions of CHD8 in mouse brain highlight a role in chromatin-associated RNA processing.",
+   "date": "2026-12-08",
+   "authors": "Smith EM, Canales CP, Kenaston MW, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153388/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [
+    "Animals",
+    "Humans",
+    "HEK293 Cells",
+    "Mice",
+    "Chromatin",
+    "Brain",
+    "DNA-Binding Proteins",
+    "Transcription Factors",
+    "Protein Binding",
+    "Chromatin Assembly and Disassembly",
+    "RNA Processing, Post-Transcriptional",
+    "Prosencephalon"
+   ],
+   "geo": {
+    "state": "CA",
+    "city": "Davis",
+    "country": "United States"
+   },
+   "firstAuthor": "Smith EM",
+   "lastAuthor": "Nord AS",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "Cell reports"
+  },
+  {
+   "id": "pm-43217902",
+   "title": "Discovering additional genetic loci associated with six psychiatric disorders/traits via FDR regression model, leveraging external genetic and biological data.",
+   "date": "2026-12-20",
+   "authors": "Rao ST, Qiu JH, Zhi YQ, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217902/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Fuzhou"
+   },
+   "firstAuthor": "Rao ST",
+   "lastAuthor": "So HC",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "EBioMedicine"
+  },
+  {
+   "id": "pm-43228329",
+   "title": "Integrative In Silico and In Vivo Investigation of p-Cresol-Associated Neurobehavioral Alterations and Serotonergic Signaling in Zebrafish.",
+   "date": "2026-12-22",
+   "authors": "Chambiyal A, Dabral S, Dwivedi S",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228329/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "India",
+    "state": "",
+    "city": "Dehradun"
+   },
+   "firstAuthor": "Chambiyal A",
+   "lastAuthor": "Dwivedi S",
+   "branchKey": "genetics",
+   "viaOpenVenue": true,
+   "journalDisplay": "Neurotoxicology",
+   "alsoBranches": [
+    "behavioral"
+   ]
+  },
+  {
+   "id": "pm-43223424",
+   "title": "Topo-SHAP: A geometry-driven framework for stable attributions in multisite autism spectrum disorder rs-fMRI.",
+   "date": "2026-12-21",
+   "authors": "M S SP, A ST",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223424/",
+   "priority": "clinical-trial",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "India",
+    "state": "",
+    "city": "Mangalore"
+   },
+   "firstAuthor": "M S SP",
+   "lastAuthor": "A ST",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "Journal of neuroscience methods"
+  },
+  {
+   "id": "pm-42918319",
+   "title": "Dynamic multi-scale topology learning and cross-modal graph fusion for autism spectrum disorder diagnosis.",
+   "date": "2026-10-23",
+   "authors": "Zhang H, Zhao J, Wu S, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42918319/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [
+    "Humans",
+    "Magnetic Resonance Imaging",
+    "Autism Spectrum Disorder",
+    "Brain",
+    "Graph Neural Networks"
+   ],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Jinan"
+   },
+   "firstAuthor": "Zhang H",
+   "lastAuthor": "Qiao J",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "Neuroscience"
+  },
+  {
+   "id": "pm-43223998",
+   "title": "BRIEF: brain-inspired network connection search with extensive temporal feature fusion enhances disease classification.",
+   "date": "2026-12-19",
+   "authors": "Cui X, Zhao M, Zhi D, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43223998/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "China",
+    "state": "",
+    "city": "Beijing"
+   },
+   "firstAuthor": "Cui X",
+   "lastAuthor": "Sui J",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "NPJ digital medicine"
+  },
+  {
+   "id": "pm-42906839",
+   "title": "Diagnostic classification of ASD improves with positively sparsified DTI inter-regional correlation and graph-theoretical artificial intelligence.",
+   "date": "2026-10-21",
+   "authors": "Ratnaik R, P SK, Selvaganesh L, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42906839/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [
+    "Humans",
+    "Diffusion Tensor Imaging",
+    "Autism Spectrum Disorder",
+    "Artificial Intelligence",
+    "White Matter",
+    "Brain",
+    "Male",
+    "Female",
+    "Support Vector Machine",
+    "Child",
+    "Convolutional Neural Networks",
+    "Random Forest",
+    "Boosting Machine Learning Algorithms"
+   ],
+   "geo": {
+    "country": "India",
+    "state": "",
+    "city": "Uttar Pradesh"
+   },
+   "firstAuthor": "Ratnaik R",
+   "lastAuthor": "Ronickom JFA",
+   "branchKey": "neuroscience",
+   "viaOpenVenue": true,
+   "journalDisplay": "Neuroscience"
+  },
+  {
+   "id": "pm-43242456",
+   "title": "When the Real Treasure Is the Friends Made Along the Way: Co-Presence With Likeminded Others Drives the Social Benefits of TTRPGs for Autistic Individuals.",
+   "journalKey": "autism",
+   "date": "2026-12-26",
+   "authors": "van Mulukom V, Turner-Fussell WJ",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242456/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Oxford"
+   },
+   "firstAuthor": "van Mulukom V",
+   "lastAuthor": "Turner-Fussell WJ"
+  },
+  {
+   "id": "pm-43242439",
+   "title": "Participant Demographics in Early Childhood Autism Intervention Research: A Project AIM Systematic Review and Metascientific Analysis.",
+   "journalKey": "autism",
+   "date": "2026-12-26",
+   "authors": "Magnuson JE, Feldman JI, Millager RA, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242439/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "TN",
+    "city": "Nashville",
+    "country": "United States"
+   },
+   "firstAuthor": "Magnuson JE",
+   "lastAuthor": "Woynaroski TG"
+  },
+  {
+   "id": "pm-43237307",
+   "title": "Beyond Pooled Agreement: Making Stakeholder Perspectives Visible in Autism Delphi Research.",
+   "journalKey": "autism",
+   "date": "2026-12-24",
+   "authors": "Hira F, Hira S",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237307/",
+   "priority": "other",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": null,
+   "firstAuthor": "Hira F",
+   "lastAuthor": "Hira S"
+  },
+  {
+   "id": "pm-43231102",
+   "title": "'It's About Knowing Your Child': Piloting a Neurodiversity Affirming, Culturally Responsive Support for Young Autistic Children and Their Families.",
+   "journalKey": "autism",
+   "date": "2026-12-23",
+   "authors": "Wallace C, Tupou J, Patrick L, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231102/",
+   "priority": "unclassified",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "New Zealand",
+    "state": "",
+    "city": "Wellington"
+   },
+   "firstAuthor": "Wallace C",
+   "lastAuthor": "Waddington H"
+  },
+  {
+   "id": "pm-43228961",
+   "title": "School Non-attendance Among Autistic Girls: A Scoping Review of the International Evidence Base.",
+   "journalKey": "autism",
+   "date": "2026-12-22",
+   "authors": "Eddy CG, Parsons S, Kovshoff H",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228961/",
+   "priority": "review",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "country": "United Kingdom",
+    "state": "",
+    "city": "Southampton"
+   },
+   "firstAuthor": "Eddy CG",
+   "lastAuthor": "Kovshoff H"
+  },
+  {
+   "id": "pm-43225980",
+   "title": "Social Attention Predicts Autistic Adults' Social Comprehension of a Narrative Video.",
+   "journalKey": "autism-res",
+   "date": "2026-12-22",
+   "authors": "Byrge L, Burns-Yocum TM, Keles U, et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225980/",
+   "priority": "mechanistic",
+   "addedBy": "agent-2026-12-28",
+   "mesh": [],
+   "geo": {
+    "state": "FL",
+    "city": "Jacksonville",
+    "country": "United States"
+   },
+   "firstAuthor": "Byrge L",
+   "lastAuthor": "Kennedy DP"
   }
  ]
 }
