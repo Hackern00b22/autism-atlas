@@ -1351,7 +1351,7 @@
  },
  "pcn reports : psychiatry and clinical neurosciences": {
   "name": "PCN reports : psychiatry and clinical neurosciences",
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-30"
  },
  "the australian and new zealand journal of psychiatry": {
   "name": "The Australian and New Zealand journal of psychiatry",
@@ -1435,7 +1435,7 @@
  },
  "hgg advances": {
   "name": "HGG advances",
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-30"
  },
  "international medical case reports journal": {
   "name": "International medical case reports journal",
@@ -1479,7 +1479,7 @@
  },
  "zhonghua yi xue yi chuan xue za zhi = zhonghua yixue yichuanxue zazhi = chinese journal of medical genetics": {
   "name": "Zhonghua yi xue yi chuan xue za zhi = Zhonghua yixue yichuanxue zazhi = Chinese journal of medical genetics",
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-30"
  },
  "balkan journal of medical genetics : bjmg": {
   "name": "Balkan journal of medical genetics : BJMG",
@@ -1553,7 +1553,7 @@
  },
  "proceedings of the national academy of sciences of the united states of america": {
   "name": "Proceedings of the National Academy of Sciences of the United States of America",
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-30"
  },
  "american journal of medical genetics. part a": {
   "name": "American journal of medical genetics. Part A",
@@ -1707,7 +1707,7 @@
  },
  "canadian journal of psychiatry. revue canadienne de psychiatrie": {
   "name": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-30"
  },
  "child psychiatry and human development": {
   "name": "Child psychiatry and human development",
@@ -1731,7 +1731,7 @@
  },
  "journal of the formosan medical association = taiwan yi zhi": {
   "name": "Journal of the Formosan Medical Association = Taiwan yi zhi",
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-30"
  },
  "sleep": {
   "name": "Sleep",
@@ -2172,5 +2172,89 @@
   "worksCount": 3841,
   "hIndex": 74,
   "citedness2y": 2.13
+ },
+ "american journal of physiology. gastrointestinal and liver physiology": {
+  "name": "American journal of physiology. Gastrointestinal and liver physiology",
+  "fetched": "2026-12-30",
+  "openalexId": "S34136372",
+  "openalexName": "American Journal of Physiology-Gastrointestinal and Liver Physiology",
+  "type": "journal",
+  "worksCount": 11228,
+  "hIndex": 252,
+  "citedness2y": 3.26
+ },
+ "ebiomedicine": {
+  "name": "EBioMedicine",
+  "fetched": "2026-12-30",
+  "openalexId": "S2531685872",
+  "openalexName": "EBioMedicine",
+  "type": "journal",
+  "worksCount": 6534,
+  "hIndex": 195,
+  "citedness2y": 12.37
+ },
+ "irish medical journal": {
+  "name": "Irish medical journal",
+  "fetched": "2026-12-30",
+  "openalexId": "S1826027",
+  "openalexName": "Irish medical journal",
+  "type": "journal",
+  "worksCount": 174,
+  "hIndex": 11,
+  "citedness2y": 0.0
+ },
+ "journal of multidisciplinary healthcare": {
+  "name": "Journal of multidisciplinary healthcare",
+  "fetched": "2026-12-30",
+  "openalexId": "S2764580016",
+  "openalexName": "Journal of Multidisciplinary Healthcare",
+  "type": "journal",
+  "worksCount": 3518,
+  "hIndex": 98,
+  "citedness2y": 5.01
+ },
+ "journal of neuroscience methods": {
+  "name": "Journal of neuroscience methods",
+  "fetched": "2026-12-30",
+  "openalexId": "S132751470",
+  "openalexName": "Journal of Neuroscience Methods",
+  "type": "journal",
+  "worksCount": 11304,
+  "hIndex": 245,
+  "citedness2y": 3.36
+ },
+ "neurotoxicology": {
+  "name": "Neurotoxicology",
+  "fetched": "2026-12-30",
+  "openalexId": "S115834843",
+  "openalexName": "NeuroToxicology",
+  "type": "journal",
+  "worksCount": 3985,
+  "hIndex": 152,
+  "citedness2y": 4.14
+ },
+ "npj digital medicine": {
+  "name": "NPJ digital medicine",
+  "fetched": "2026-12-30",
+  "openalexId": "S4210195431",
+  "openalexName": "npj Digital Medicine",
+  "type": "journal",
+  "worksCount": 3556,
+  "hIndex": 204,
+  "citedness2y": 28.63
+ },
+ "psychiatrike = psychiatriki": {
+  "name": "Psychiatrike = Psychiatriki",
+  "fetched": "2026-12-30"
+ },
+ "redox report : communications in free radical research": {
+  "name": "Redox report : communications in free radical research",
+  "fetched": "2026-12-30",
+  "openalexId": "S183535129",
+  "openalexName": "Redox Report",
+  "type": "journal",
+  "worksCount": 1392,
+  "hIndex": 99,
+  "citedness2y": 8.01
  }
 }
